@@ -1,0 +1,25 @@
+plugins { id 'com.android.application' }
+android {
+ namespace 'com.hizir.mutfak'
+ compileSdk 35
+ defaultConfig {
+  applicationId 'com.hizir.mutfak'
+  minSdk 26
+  targetSdk 35
+  versionCode 8
+  versionName '0.5.3'
+  testInstrumentationRunner 'com.hizir.mutfak.smoke.HizirSmoke'
+ }
+ compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
+dependencies {
+ implementation 'androidx.webkit:webkit:1.12.1'
+ implementation 'androidx.core:core:1.1.0'
+ implementation 'com.google.zxing:core:3.5.3'
+}
+def copyWeb = tasks.register('copyWeb', Copy) {
+ from(rootProject.projectDir.parentFile) { include 'index.html','style.css','data.js','engine.js','integration.js','app.js','upgrade.js','release.js','theme.js','cart.js','connected.js','icon-192.png','icon-512.png','manifest.webmanifest','sw.js' }
+ into layout.buildDirectory.dir('generated/webAssets')
+}
+android.sourceSets.main.assets.srcDir(layout.buildDirectory.dir('generated/webAssets'))
+tasks.named('preBuild').configure { dependsOn copyWeb }

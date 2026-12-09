@@ -1,0 +1,4 @@
+const CACHE='hizir-mutfak-v0.5.3';const ASSETS=['./','./index.html','./style.css','./data.js','./engine.js','./app.js','./upgrade.js','./release.js','./theme.js','./cart.js','./connected.js','./integration.js','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
+self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting())));
+self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('hizir-mutfak-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
+self.addEventListener('fetch',e=>{const url=new URL(e.request.url);if(e.request.method!=='GET'||url.origin!==self.location.origin||url.pathname.startsWith('/api/')||url.pathname.startsWith('/auth/'))return;e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request).catch(err=>e.request.mode==='navigate'?caches.match('./index.html'):Promise.reject(err))))});

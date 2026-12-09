@@ -1,0 +1,658 @@
+{
+  "egg": {
+    "fdcId": 171287,
+    "description": "Egg, whole, raw, fresh",
+    "dataType": "SR Legacy",
+    "values": {
+      "k": 143,
+      "p": 12.6,
+      "c": 0.72,
+      "f": 9.5,
+      "fi": 0,
+      "na": 142
+    },
+    "source": "https://tools.myfooddata.com/nutrition-facts/171287/100g/1",
+    "official": "https://fdc.nal.usda.gov/food-details/171287/nutrients",
+    "method": "USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"
+  },
+  "oats": {
+    "fdcId": 173904,
+    "description": "Cereals, oats, regular and quick, not fortified, dry",
+    "dataType": "SR Legacy",
+    "values": {
+      "k": 379,
+      "p": 13.2,
+      "c": 67.7,
+      "f": 6.5,
+      "fi": 10.1,
+      "na": 6
+    },
+    "source": "https://foodfactsmaker.com/usda-ingredient-nutrition-data",
+    "official": "https://fdc.nal.usda.gov/food-details/173904/nutrients",
+    "method": "USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"
+  },
+  "milk": {
+    "fdcId": 171265,
+    "description": "Milk, whole, 3.25% milkfat, with added vitamin D",
+    "dataType": "SR Legacy",
+    "values": {
+      "k": 61,
+      "p": 3.2,
+      "c": 4.8,
+      "f": 3.3,
+      "fi": 0,
+      "na": 43
+    },
+    "source": "https://foodfactsmaker.com/usda-ingredient-nutrition-data",
+    "official": "https://fdc.nal.usda.gov/food-details/171265/nutrients",
+    "method": "USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"
+  },
+  "yogurt": {
+    "fdcId": 171284,
+    "description": "Yogurt, plain, whole milk",
+    "dataType": "SR Legacy",
+    "values": {
+      "k": 61,
+      "p": 3.5,
+      "c": 4.7,
+      "f": 3.3,
+      "fi": 0,
+      "na": 46
+    },
+    "source": "https://foodfactsmaker.com/usda-ingredient-nutrition-data",
+    "official": "https://fdc.nal.usda.gov/food-details/171284/nutrients",
+    "method": "USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"
+  },
+  "cheese": {
+    "fdcId": 173420,
+    "description": "Cheese, feta",
+    "dataType": "SR Legacy",
+    "values": {
+      "k": 265,
+      "p": 14.21,
+      "c": 3.88,
+      "f": 21.49,
+      "fi": 0,
+      "na": 1139
+    },
+    "source": "https://tastemeridian.com/nutrition/cheese-feta-173420/",
+    "official": "https://fdc.nal.usda.gov/food-details/173420/nutrients",
+    "method": "USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"
+  },
+  "bread": {
+    "fdcId": 172688,
+    "description": "Bread, whole-wheat, commercially prepared",
+    "dataType": "SR Legacy",
+    "values": {
+      "k": 252,
+      "p": 12.4,
+      "c": 42.7,
+      "f": 3.5,
+      "fi": 6,
+      "na": 455
+    },
+    "source": "https://batchbase.com.au/usda-foods/172688",
+    "official": "https://fdc.nal.usda.gov/food-details/172688/nutrients",
+    "method": "USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"
+  },
+  "tomato": {
+    "fdcId": 170457,
+    "description": "Tomatoes, red, ripe, raw, year round average",
+    "dataType": "SR Legacy",
+    "values": {
+      "k": 18,
+      "p": 0.9,
+      "c": 3.9,
+      "f": 0.2,
+      "fi": 1.2,
+      "na": 5
+    },
+    "source": "https://foodfactsmaker.com/usda-ingredient-nutrition-data",
+    "official": "https://fdc.nal.usda.gov/food-details/170457/nutrients",
+    "method": "USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"
+  },
+  "pepper": {
+    "fdcId": 170427,
+    "description": "Peppers, sweet, green, raw",
+    "dataType": "SR Legacy",
+    "values": {
+      "k": 20,
+      "p": 0.9,
+      "c": 4.6,
+      "f": 0.2,
+      "fi": 1.7,
+      "na": 3
+    },
+    "source": "https://foodfactsmaker.com/usda-ingredient-nutrition-data",
+    "official": "https://fdc.nal.usda.gov/food-details/170427/nutrients",
+    "method": "USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"
+  },
+  "onion": {
+    "fdcId": 170000,
+    "description": "Onions, raw",
+    "dataType": "SR Legacy",
+    "values": {
+      "k": 40,
+      "p": 1.1,
+      "c": 9.3,
+      "f": 0.1,
+      "fi": 1.7,
+      "na": 4
+    },
+    "source": "https://foodfactsmaker.com/usda-ingredient-nutrition-data",
+    "official": "https://fdc.nal.usda.gov/food-details/170000/nutrients",
+    "method": "USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"
+  },
+  "oil": {
+    "fdcId": 171413,
+    "description": "Oil, olive, salad or cooking",
+    "dataType": "SR Legacy",
+    "values": {
+      "k": 884,
+      "p": 0,
+      "c": 0,
+      "f": 100,
+      "fi": 0,
+      "na": 2
+    },
+    "source": "https://tools.myfooddata.com/nutrition-facts/171413/100g/1",
+    "official": "https://fdc.nal.usda.gov/food-details/171413/nutrients",
+    "method": "USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"
+  },
+  "banana": {
+    "fdcId": 173944,
+    "description": "Bananas, raw",
+    "dataType": "SR Legacy",
+    "values": {
+      "k": 89,
+      "p": 1.1,
+      "c": 22.8,
+      "f": 0.3,
+      "fi": 2.6,
+      "na": 1
+    },
+    "source": "https://foodfactsmaker.com/usda-ingredient-nutrition-data",
+    "official": "https://fdc.nal.usda.gov/food-details/173944/nutrients",
+    "method": "USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"
+  },
+  "apple": {
+    "fdcId": 171688,
+    "description": "Apples, raw, with skin",
+    "dataType": "SR Legacy",
+    "values": {
+      "k": 52,
+      "p": 0.3,
+      "c": 13.8,
+      "f": 0.2,
+      "fi": 2.4,
+      "na": 1
+    },
+    "source": "https://foodfactsmaker.com/usda-ingredient-nutrition-data",
+    "official": "https://fdc.nal.usda.gov/food-details/171688/nutrients",
+    "method": "USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"
+  },
+  "walnut": {
+    "fdcId": 170187,
+    "description": "Nuts, walnuts, english",
+    "dataType": "SR Legacy",
+    "values": {
+      "k": 654,
+      "p": 15.2,
+      "c": 13.7,
+      "f": 65.2,
+      "fi": 6.7,
+      "na": 2
+    },
+    "source": "https://foodfactsmaker.com/usda-ingredient-nutrition-data",
+    "official": "https://fdc.nal.usda.gov/food-details/170187/nutrients",
+    "method": "USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"
+  },
+  "chicken": {
+    "fdcId": 171077,
+    "description": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",
+    "dataType": "SR Legacy",
+    "values": {
+      "k": 120,
+      "p": 22.5,
+      "c": 0,
+      "f": 2.6,
+      "fi": 0,
+      "na": 45
+    },
+    "source": "https://tools.myfooddata.com/nutrition-facts/171077/100g/1",
+    "official": "https://fdc.nal.usda.gov/food-details/171077/nutrients",
+    "method": "USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"
+  },
+  "beef": {
+    "fdcId": 174030,
+    "description": "Beef, ground, 90% lean meat / 10% fat, raw",
+    "dataType": "SR Legacy",
+    "values": {
+      "k": 176,
+      "p": 20,
+      "c": 0,
+      "f": 10,
+      "fi": 0,
+      "na": 66
+    },
+    "source": "https://batchbase.com.au/usda-foods/174030",
+    "official": "https://fdc.nal.usda.gov/food-details/174030/nutrients",
+    "method": "USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"
+  },
+  "fish": {
+    "fdcId": 175167,
+    "description": "Fish, salmon, Atlantic, farmed, raw",
+    "dataType": "SR Legacy",
+    "values": {
+      "k": 208,
+      "p": 20.4,
+      "c": 0,
+      "f": 13.4,
+      "fi": 0,
+      "na": 59
+    },
+    "source": "https://foodfactsmaker.com/usda-ingredient-nutrition-data",
+    "official": "https://fdc.nal.usda.gov/food-details/175167/nutrients",
+    "method": "USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"
+  },
+  "tuna": {
+    "fdcId": 173709,
+    "description": "Fish, tuna, light, canned in water, drained solids",
+    "dataType": "SR Legacy",
+    "values": {
+      "k": 86,
+      "p": 19.4,
+      "c": 0,
+      "f": 1,
+      "fi": 0,
+      "na": 247
+    },
+    "source": "https://foodfactsmaker.com/usda-ingredient-nutrition-data",
+    "official": "https://fdc.nal.usda.gov/food-details/173709/nutrients",
+    "method": "USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"
+  },
+  "rice": {
+    "fdcId": 169756,
+    "description": "Rice, white, long-grain, regular, raw, unenriched",
+    "dataType": "SR Legacy",
+    "values": {
+      "k": 365,
+      "p": 7.1,
+      "c": 80,
+      "f": 0.7,
+      "fi": 1.3,
+      "na": 5
+    },
+    "source": "https://foodfactsmaker.com/usda-ingredient-nutrition-data",
+    "official": "https://fdc.nal.usda.gov/food-details/169756/nutrients",
+    "method": "USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"
+  },
+  "bulgur": {
+    "fdcId": 170688,
+    "description": "Bulgur, dry",
+    "dataType": "SR Legacy",
+    "values": {
+      "k": 342,
+      "p": 12.3,
+      "c": 75.9,
+      "f": 1.33,
+      "fi": 12.5,
+      "na": 17
+    },
+    "source": "https://batchbase.com.au/usda-foods/170688",
+    "official": "https://fdc.nal.usda.gov/food-details/170688/nutrients",
+    "method": "USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"
+  },
+  "pasta": {
+    "fdcId": 169736,
+    "description": "Pasta, dry, enriched",
+    "dataType": "SR Legacy",
+    "values": {
+      "k": 371,
+      "p": 13,
+      "c": 74.7,
+      "f": 1.5,
+      "fi": 3.2,
+      "na": 6
+    },
+    "source": "https://foodfactsmaker.com/usda-ingredient-nutrition-data",
+    "official": "https://fdc.nal.usda.gov/food-details/169736/nutrients",
+    "method": "USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"
+  },
+  "lentil": {
+    "fdcId": 172420,
+    "description": "Lentils, raw",
+    "dataType": "SR Legacy",
+    "values": {
+      "k": 352,
+      "p": 24.6,
+      "c": 63.4,
+      "f": 1.1,
+      "fi": 10.7,
+      "na": 6
+    },
+    "source": "https://foodfactsmaker.com/usda-ingredient-nutrition-data",
+    "official": "https://fdc.nal.usda.gov/food-details/172420/nutrients",
+    "method": "USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"
+  },
+  "chickpea": {
+    "fdcId": 173756,
+    "description": "Chickpeas, mature seeds, raw",
+    "dataType": "SR Legacy",
+    "values": {
+      "k": 378,
+      "p": 20.5,
+      "c": 63,
+      "f": 6,
+      "fi": 12.2,
+      "na": 24
+    },
+    "source": "https://foodfactsmaker.com/usda-ingredient-nutrition-data",
+    "official": "https://fdc.nal.usda.gov/food-details/173756/nutrients",
+    "method": "USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"
+  },
+  "beans": {
+    "fdcId": 175202,
+    "description": "Beans, white, mature seeds, raw",
+    "dataType": "SR Legacy",
+    "values": {
+      "k": 333,
+      "p": 23.4,
+      "c": 60.3,
+      "f": 0.85,
+      "fi": 15.2,
+      "na": 16
+    },
+    "source": "https://batchbase.com.au/usda-foods/175202",
+    "official": "https://fdc.nal.usda.gov/food-details/175202/nutrients",
+    "method": "USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"
+  },
+  "potato": {
+    "fdcId": 170026,
+    "description": "Potatoes, flesh and skin, raw",
+    "dataType": "SR Legacy",
+    "values": {
+      "k": 77,
+      "p": 2.1,
+      "c": 17.5,
+      "f": 0.1,
+      "fi": 2.1,
+      "na": 6
+    },
+    "source": "https://foodfactsmaker.com/usda-ingredient-nutrition-data",
+    "official": "https://fdc.nal.usda.gov/food-details/170026/nutrients",
+    "method": "USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"
+  },
+  "carrot": {
+    "fdcId": 170393,
+    "description": "Carrots, raw",
+    "dataType": "SR Legacy",
+    "values": {
+      "k": 41,
+      "p": 0.9,
+      "c": 9.6,
+      "f": 0.2,
+      "fi": 2.8,
+      "na": 69
+    },
+    "source": "https://foodfactsmaker.com/usda-ingredient-nutrition-data",
+    "official": "https://fdc.nal.usda.gov/food-details/170393/nutrients",
+    "method": "USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"
+  },
+  "zucchini": {
+    "fdcId": 169291,
+    "description": "Squash, summer, zucchini, includes skin, raw",
+    "dataType": "SR Legacy",
+    "values": {
+      "k": 17,
+      "p": 1.2,
+      "c": 3.1,
+      "f": 0.3,
+      "fi": 1,
+      "na": 8
+    },
+    "source": "https://foodfactsmaker.com/usda-ingredient-nutrition-data",
+    "official": "https://fdc.nal.usda.gov/food-details/169291/nutrients",
+    "method": "USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"
+  },
+  "broccoli": {
+    "fdcId": 170379,
+    "description": "Broccoli, raw",
+    "dataType": "SR Legacy",
+    "values": {
+      "k": 34,
+      "p": 2.8,
+      "c": 6.6,
+      "f": 0.4,
+      "fi": 2.6,
+      "na": 33
+    },
+    "source": "https://foodfactsmaker.com/usda-ingredient-nutrition-data",
+    "official": "https://fdc.nal.usda.gov/food-details/170379/nutrients",
+    "method": "USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"
+  },
+  "spinach": {
+    "fdcId": 168462,
+    "description": "Spinach, raw",
+    "dataType": "SR Legacy",
+    "values": {
+      "k": 23,
+      "p": 2.9,
+      "c": 3.6,
+      "f": 0.4,
+      "fi": 2.2,
+      "na": 79
+    },
+    "source": "https://foodfactsmaker.com/usda-ingredient-nutrition-data",
+    "official": "https://fdc.nal.usda.gov/food-details/168462/nutrients",
+    "method": "USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"
+  },
+  "cucumber": {
+    "fdcId": 168409,
+    "description": "Cucumber, with peel, raw",
+    "dataType": "SR Legacy",
+    "values": {
+      "k": 15,
+      "p": 0.7,
+      "c": 3.6,
+      "f": 0.1,
+      "fi": 0.5,
+      "na": 2
+    },
+    "source": "https://foodfactsmaker.com/usda-ingredient-nutrition-data",
+    "official": "https://fdc.nal.usda.gov/food-details/168409/nutrients",
+    "method": "USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"
+  },
+  "lettuce": {
+    "fdcId": 169249,
+    "description": "Lettuce, green leaf, raw",
+    "dataType": "SR Legacy",
+    "values": {
+      "k": 15,
+      "p": 1.36,
+      "c": 2.87,
+      "f": 0.15,
+      "fi": 1.3,
+      "na": 28
+    },
+    "source": "https://batchbase.com.au/usda-foods/169249",
+    "official": "https://fdc.nal.usda.gov/food-details/169249/nutrients",
+    "method": "USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"
+  },
+  "eggplant": {
+    "fdcId": 169228,
+    "description": "Eggplant, raw",
+    "dataType": "SR Legacy",
+    "values": {
+      "k": 25,
+      "p": 1,
+      "c": 5.9,
+      "f": 0.2,
+      "fi": 3,
+      "na": 2
+    },
+    "source": "https://foodfactsmaker.com/usda-ingredient-nutrition-data",
+    "official": "https://fdc.nal.usda.gov/food-details/169228/nutrients",
+    "method": "USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"
+  },
+  "mushroom": {
+    "fdcId": 169251,
+    "description": "Mushrooms, white, raw",
+    "dataType": "SR Legacy",
+    "values": {
+      "k": 22,
+      "p": 3.1,
+      "c": 3.3,
+      "f": 0.3,
+      "fi": 1,
+      "na": 5
+    },
+    "source": "https://foodfactsmaker.com/usda-ingredient-nutrition-data",
+    "official": "https://fdc.nal.usda.gov/food-details/169251/nutrients",
+    "method": "USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"
+  },
+  "lemon": {
+    "fdcId": 167747,
+    "description": "Lemon juice, raw",
+    "dataType": "SR Legacy",
+    "values": {
+      "k": 22,
+      "p": 0.4,
+      "c": 6.9,
+      "f": 0.2,
+      "fi": 0.3,
+      "na": 1
+    },
+    "source": "https://foodfactsmaker.com/usda-ingredient-nutrition-data",
+    "official": "https://fdc.nal.usda.gov/food-details/167747/nutrients",
+    "method": "USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"
+  },
+  "paste": {
+    "fdcId": 170459,
+    "description": "Tomato products, canned, paste, without salt added",
+    "dataType": "SR Legacy",
+    "values": {
+      "k": 82,
+      "p": 4.3,
+      "c": 18.9,
+      "f": 0.5,
+      "fi": 4.1,
+      "na": 59
+    },
+    "source": "https://foodfactsmaker.com/usda-ingredient-nutrition-data",
+    "official": "https://fdc.nal.usda.gov/food-details/170459/nutrients",
+    "method": "USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"
+  },
+  "flour": {
+    "fdcId": 168893,
+    "description": "Wheat flour, whole-grain",
+    "dataType": "SR Legacy",
+    "values": {
+      "k": 340,
+      "p": 13.2,
+      "c": 72,
+      "f": 2.5,
+      "fi": 10.7,
+      "na": 2
+    },
+    "source": "https://foodfactsmaker.com/usda-ingredient-nutrition-data",
+    "official": "https://fdc.nal.usda.gov/food-details/168893/nutrients",
+    "method": "USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"
+  },
+  "tahini": {
+    "fdcId": 170189,
+    "description": "Seeds, sesame butter, tahini, from roasted and toasted kernels",
+    "dataType": "SR Legacy",
+    "values": {
+      "k": 595,
+      "p": 17,
+      "c": 21.2,
+      "f": 53.8,
+      "fi": 9.3,
+      "na": 115
+    },
+    "source": "https://foodfactsmaker.com/usda-ingredient-nutrition-data",
+    "official": "https://fdc.nal.usda.gov/food-details/170189/nutrients",
+    "method": "USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"
+  },
+  "peas": {
+    "fdcId": 170419,
+    "description": "Peas, green, raw",
+    "dataType": "SR Legacy",
+    "values": {
+      "k": 81,
+      "p": 5.4,
+      "c": 14.4,
+      "f": 0.4,
+      "fi": 5.7,
+      "na": 5
+    },
+    "source": "https://foodfactsmaker.com/usda-ingredient-nutrition-data",
+    "official": "https://fdc.nal.usda.gov/food-details/170419/nutrients",
+    "method": "USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"
+  },
+  "orange": {
+    "fdcId": 169097,
+    "description": "Oranges, raw, all commercial varieties",
+    "dataType": "SR Legacy",
+    "values": {
+      "k": 47,
+      "p": 0.9,
+      "c": 11.8,
+      "f": 0.1,
+      "fi": 2.4,
+      "na": 0
+    },
+    "source": "https://foodfactsmaker.com/usda-ingredient-nutrition-data",
+    "official": "https://fdc.nal.usda.gov/food-details/169097/nutrients",
+    "method": "USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"
+  },
+  "almond": {
+    "fdcId": 170567,
+    "description": "Nuts, almonds",
+    "dataType": "SR Legacy",
+    "values": {
+      "k": 579,
+      "p": 21.1,
+      "c": 21.6,
+      "f": 49.9,
+      "fi": 12.5,
+      "na": 1
+    },
+    "source": "https://foodfactsmaker.com/usda-ingredient-nutrition-data",
+    "official": "https://fdc.nal.usda.gov/food-details/170567/nutrients",
+    "method": "USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"
+  },
+  "salt": {
+    "fdcId": 173468,
+    "description": "Salt, table",
+    "dataType": "SR Legacy",
+    "values": {
+      "k": 0,
+      "p": 0,
+      "c": 0,
+      "f": 0,
+      "fi": 0,
+      "na": 38760
+    },
+    "source": "https://getfoodfacts.com/food/salt-table-173468",
+    "official": "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+    "method": "USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"
+  },
+  "water": {
+    "fdcId": 174158,
+    "description": "Water, bottled, generic",
+    "dataType": "SR Legacy",
+    "values": {
+      "k": 0,
+      "p": 0,
+      "c": 0,
+      "f": 0,
+      "fi": 0,
+      "na": 2
+    },
+    "source": "https://foodfactsmaker.com/usda-ingredient-nutrition-data",
+    "official": "https://fdc.nal.usda.gov/food-details/174158/nutrients",
+    "method": "USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"
+  }
+}

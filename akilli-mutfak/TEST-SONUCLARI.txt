@@ -1,0 +1,62 @@
+PASS Tarif veri bütünlüğü
+PASS Porsiyon katsayısı
+PASS 7 günlük plan / 28 öğün
+PASS 30 günlük plan
+PASS Vegan filtresi
+PASS Alerjen ve yasaklı gıda
+PASS Uygun tarif yoksa boş bırakma
+PASS Alışveriş stok, porsiyon, paket yuvarlama
+PASS Geçmiş stok ve fiyat hariç
+PASS Pişirince stok düşümü ve tekrar düşmeme
+PASS Karma markette en düşük paket fiyatı
+11 test başarılı; 96 tarif; 41 gıda.
+PASS Aile hedefleri ve ortak alerjen filtresi
+PASS Aile toplam alışveriş miktarı
+PASS Gelecek tarihli fiyat kullanılmaz
+14 toplam motor testi başarılı.
+PASS FDC explicit zero
+PASS FDC missing nutrient rejected
+PASS FDC wrong unit rejected
+PASS Price valid
+PASS Price bad date and source rejected
+PASS Price different region excluded
+PASS Photo quantities discarded
+PASS Unknown photo code rejected
+PASS Fallback only quota/server errors
+PASS AES-GCM encryption round trip
+PASS incorrect password rejected
+PASS fresh random salt and nonce
+PASS unauthorized rejected
+PASS revision write
+PASS stale revision rejected
+PASS opaque encrypted blob retrieval
+PASS origin rejected
+PASS 41 search hints cover all food codes
+PASS batch FDC unique valid rows
+PASS batch duplicate rejected
+PASS receipt missing fields remain missing
+PASS receipt verified save, duplicate protection
+PASS receipt invalid and future dates rejected
+PASS sync unchanged and one-sided changes
+PASS sync conflicts stop
+PASS move swaps without changing totals
+PASS move cooked meal blocked
+PASS latest price supersedes stale cheap price
+PASS family UI and plan
+PASS family individual edit
+PASS family backup validation + simulated storage
+PASS mocked barcode lookup + user confirmed stock
+PASS mocked Gemini + key not saved + escaped response
+PASS new recipe search
+PASS mobile home no overflow
+PASS FDC fixture mapping + nutrition update
+PASS price import and selected area
+PASS mocked 429 fallback
+PASS stock draft user-entered grams
+PASS move meal UI
+PASS receipt review and expense UI
+PASS reviewed batch import UI
+
+PASS USDA CSV importer synthetic fixture (1 candidate, 40 unresolved)
+57 successful checks total (including simulated browser/API/storage tests).
+NOT RUN: Android build/device, live data/API, actual browser persistence, end-to-end automatic sync.

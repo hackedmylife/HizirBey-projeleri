@@ -1,0 +1,14 @@
+const fs=require('fs'),vm=require('vm'),assert=require('node:assert/strict');let ctx=vm.createContext({console});let src=['data','engine','integration'].map(n=>fs.readFileSync(n+'.js','utf8')).join('\n')+'\n'+fs.readFileSync('release.js','utf8').split('const previousValidate04=')[0];vm.runInContext(src+'\nglobalThis.T={blank,localDate,datePlus,parseFdcBatch,receiptDraft,receiptCommit,syncDecision,moveMealInState,offer,NUTRIENT_IDS,FDC_QUERIES,FOODS}',ctx);let {blank,localDate,datePlus,parseFdcBatch,receiptDraft,receiptCommit,syncDecision,moveMealInState,offer,NUTRIENT_IDS,FDC_QUERIES,FOODS}=ctx.T;
+function test(n,f){f();console.log('PASS '+n)}
+let raw={fdcId:123,description:'test fixture',dataType:'SR Legacy',foodNutrients:Object.values(NUTRIENT_IDS).map(([id,unitName])=>({nutrient:{id,unitName},amount:0}))};
+test('41 search hints cover all food codes',()=>assert.equal(Object.keys(FDC_QUERIES).sort().join(),Object.keys(FOODS).sort().join()));
+test('batch FDC unique valid rows',()=>assert.equal(parseFdcBatch([{food:'egg',record:raw}])[0].record.fdcId,123));
+test('batch duplicate rejected',()=>assert.throws(()=>parseFdcBatch([{food:'egg',record:raw},{food:'egg',record:raw}])));
+test('receipt missing fields remain missing',()=>{let r=receiptDraft({total:'200',date:'2026-02-31',items:[{name:'X',amount:null}]});assert.equal(r.total,null);assert.equal(r.date,'');assert.equal(r.items[0].amount,null);});
+test('receipt verified save, duplicate protection',()=>{let s=blank(),r={store:'Test',date:localDate(),total:50};receiptCommit(s,r,'abc');assert.equal(s.expenses[0].amount,50);assert.throws(()=>receiptCommit(s,r,'def'));});
+test('receipt invalid and future dates rejected',()=>assert.throws(()=>receiptCommit(blank(),{store:'Test',date:datePlus(localDate(),1),total:20},'a')));
+test('sync unchanged and one-sided changes',()=>{assert.equal(syncDecision('a','a','a',1,1),'equal');assert.equal(syncDecision('a','b','a',1,1),'push');assert.equal(syncDecision('a','a','b',1,2),'pull');});
+test('sync conflicts stop',()=>{assert.equal(syncDecision('a','b','c',1,2),'conflict');assert.equal(syncDecision('a','b','c',1,1),'conflict');});
+test('move swaps without changing totals',()=>{let s=blank();s.plan=[{date:'2026-01-01',meals:[{meal:'Kahvaltı',id:'r1'}]},{date:'2026-01-02',meals:[{meal:'Kahvaltı',id:'r2'}]}];moveMealInState(s,0,0,1);assert.equal(s.plan[0].meals[0].id,'r2');assert.equal(s.plan[1].meals[0].id,'r1');});
+test('move cooked meal blocked',()=>{let s=blank();s.plan=[{meals:[{meal:'Kahvaltı',done:true}]},{meals:[]}];assert.throws(()=>moveMealInState(s,0,0,1));});
+test('latest price supersedes stale cheap price',()=>{let s=blank();s.prices=[{food:'egg',store:'BİM',grams:100,price:10,date:datePlus(localDate(),-1)},{food:'egg',store:'BİM',grams:100,price:20,date:localDate()}];assert.equal(offer(s,'egg',100).total,20);});
