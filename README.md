@@ -4,7 +4,7 @@ Projelerin son erişilebilir kaynak sürümleri ve kurulum paketleri. Güncellem
 
 | Proje | Sürüm / durum | Dosyalar |
 |---|---|---|
-| Hızır Bey Akıllı Mutfak | 0.5.5; Android’de Gmail için canlı sunucu bağlantısı, yerel sepet ve imzalı güncelleme kanalı | [Kaynak](akilli-mutfak/) · [APK](paketler/Hizir-Bey-Akilli-Mutfak-v0.5.5-debug.apk) · [Çevrimdışı HTML](paketler/Hizir-Bey-Akilli-Mutfak-v0.5.5.html) · [Güncelleme kanalı](akilli-mutfak/deploy/) |
+| Hızır Bey Akıllı Mutfak | 0.5.6; 652 tarif, tarif ve malzeme fotoğrafları, Google Drive eşitlemesi | [Kaynak](akilli-mutfak/) · [APK](paketler/Hizir-Bey-Akilli-Mutfak-v0.5.6-debug.apk) · [Çevrimdışı HTML](paketler/Hizir-Bey-Akilli-Mutfak-v0.5.6.html) · [Güncelleme kanalı](akilli-mutfak/deploy/) |
 | Yerel Dikte | 0.4.3; tek taşınabilir EXE, koyu / altın panel, durdurunca otomatik kopyalama ve kutuyu temizleme, temel noktalama ve tamamen kapatan X | [Kaynak ve kullanım](workspaces-dikte/) · [Tek EXE](paketler/Hizir-Bey-WorkSpaces-Dikte-0.4.3.exe) · [Kaynak ZIP](paketler/Hizir-Bey-WorkSpaces-Dikte-0.4.3.zip) |
 | Mini Dikte | 0.1.1; 212 × 100 piksel, durdurunca kopyalama ve temizleme, hızlı yeniden başlatmada boş taslak; 145 Windows kontrolü geçti | [Kaynak ve kullanım](workspaces-dikte-mini/) · [Tek EXE](paketler/Hizir-Bey-WorkSpaces-Dikte-Mini-0.1.1.exe) |
 | Filtreli Dikte | 0.1.0; deneysel CPU ses profili filtresi + yerel Win+H paneli; VB-CABLE bir kez ayrı kurulur | [Kurulum ve sınırlar](filtreli-dikte/) · [Tek EXE](paketler/Hizir-Bey-Filtreli-Dikte-0.1.0.exe) · [Kaynak ZIP](paketler/Hizir-Bey-Filtreli-Dikte-0.1.0-kaynak.zip) |

@@ -44,7 +44,7 @@ async function connectedFetch(path, data) {
   if (!base) throw Error('Bu sürümde hesap girişi henüz etkin değil.');
   const headers = mobileToken ? {Authorization: 'Bearer ' + mobileToken} : {};
   const options = {headers, credentials: isAndroidApp ? 'omit' : 'same-origin',
-    signal: AbortSignal.timeout(connectionReady ? 18000 : 75000), cache: 'no-store'};
+    signal: AbortSignal.timeout(path==='/api/assistant' ? 100000 : path==='/api/drive' ? 65000 : connectionReady ? 18000 : 75000), cache: 'no-store'};
   if (data !== undefined) {
     Object.assign(options, {method: 'POST', body: JSON.stringify(data)});
     headers['Content-Type'] = 'application/json';
@@ -52,7 +52,7 @@ async function connectedFetch(path, data) {
   const response = await fetch(base + path, options);
   if (!response.headers.get('Content-Type')?.startsWith('application/json')) throw Error('Hesap sunucusuna ulaşılamadı.');
   const reply = await response.json();
-  if (!response.ok) throw Error(reply.error || 'Bağlantı tamamlanamadı.');
+  if (!response.ok) throw Object.assign(Error(reply.error || 'Bağlantı tamamlanamadı.'),{status:response.status});
   return reply;
 }
 

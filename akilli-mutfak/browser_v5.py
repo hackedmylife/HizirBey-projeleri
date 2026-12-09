@@ -9,7 +9,7 @@ from playwright.sync_api import sync_playwright
 
 
 ROOT = Path(__file__).resolve().parent
-ALLOWED = {path.name for path in ROOT.iterdir() if path.suffix in {".js", ".css", ".png", ".webmanifest"}}
+ALLOWED = {path.name for path in ROOT.iterdir() if path.suffix in {".js", ".css", ".png", ".webp", ".webmanifest"}}
 ALLOWED.add("index.html")
 
 

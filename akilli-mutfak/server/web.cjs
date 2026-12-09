@@ -4,22 +4,25 @@ const fs = require('node:fs/promises');
 const path = require('node:path');
 const {createAccounts, random} = require('./accounts.cjs');
 const {createRetail} = require('./retail.cjs');
+const {createFeatures, maxBackup} = require('./features.cjs');
 
 const androidOrigin = 'https://appassets.androidplatform.net';
 const assets = new Set(('index.html style.css data.js engine.js integration.js app.js upgrade.js release.js '
-  + 'theme.js cart.js connected.js manifest.webmanifest sw.js icon-192.png icon-512.png').split(' '));
+  + 'theme.js cart.js connected.js catalog-data.js catalog-view.js account-cloud.js '
+  + 'catalog-regional.webp catalog-world.webp catalog-ingredients.webp manifest.webmanifest sw.js icon-192.png icon-512.png').split(' '));
 const types = {'.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8',
-  '.js': 'application/javascript; charset=utf-8', '.png': 'image/png', '.webmanifest': 'application/manifest+json'};
+  '.js': 'application/javascript; charset=utf-8', '.png': 'image/png', '.webp': 'image/webp',
+  '.webmanifest': 'application/manifest+json'};
 const err = (status, message) => Object.assign(Error(message), {status});
 
-async function body(req) {
+async function body(req, limit = 16000) {
   if (!/^application\/json(?:;|$)/i.test(req.headers['content-type'] || '')) throw err(415, 'JSON isteği gerekli.');
-  if (Number(req.headers['content-length']) > 16000) throw err(413, 'İstek çok büyük.');
+  if (Number(req.headers['content-length']) > limit) throw err(413, 'İstek çok büyük.');
   const chunks = [];
   let bytes = 0;
   for await (const chunk of req) {
     bytes += chunk.length;
-    if (bytes > 16000) throw err(413, 'İstek çok büyük.');
+    if (bytes > limit) throw err(413, 'İstek çok büyük.');
     chunks.push(chunk);
   }
   try {
@@ -38,10 +41,11 @@ function publicOrigin(value) {
   return url.origin;
 }
 
-function createWeb({origin, env, config, accountRequest, retailRequest}) {
+function createWeb({origin, env, config, accountRequest, retailRequest, featureRequest}) {
   origin = publicOrigin(origin);
   const accounts = createAccounts({origin, env, request: accountRequest});
   const retail = createRetail({config, env, request: retailRequest});
+  const features = createFeatures({env,request:featureRequest});
   const rates = new Map();
   return http.createServer(async (req, res) => {
     const source = req.headers.origin;
@@ -100,9 +104,29 @@ function createWeb({origin, env, config, accountRequest, retailRequest}) {
       }
       const session = accounts.session(req, mobile);
       if (name === '/api/session' && req.method === 'GET') {
-        return send(200, {providers: accounts.providerIds, account: session?.account || null, stores: retail.catalog});
+        return send(200, {providers: accounts.providerIds, account: session?.account || null, stores: retail.catalog,
+          ...features.info, driveAuthorized:!!session?.drive});
+      }
+      if (name === '/api/drive' && (req.method === 'GET' || req.method === 'POST')) {
+        if (!features.info.drive || session?.account.provider !== 'google')
+          throw err(403,'Eşitleme için Gmail ile giriş yap.');
+        const token = await accounts.driveToken(session.id);
+        if (req.method === 'GET') {
+          const {revision,state} = await features.readBackup(token);
+          return send(200,{revision,state});
+        }
+        const {revision,state} = await body(req,maxBackup+2000);
+        return send(200,await features.writeBackup(token,session.account.storageId,revision,state));
       }
       if (req.method !== 'POST') return send(404, {error: 'İşlem bulunamadı.'});
+      if (name === '/api/assistant') {
+        if (!session) throw err(401,'Canlı asistan için Gmail ile giriş yap.');
+        return send(200,await features.assistant(await body(req,6700000),session.account));
+      }
+      if (name === '/api/video') {
+        const {recipe} = await body(req);
+        return send(200,await features.recipeVideo(recipe,key));
+      }
       if (name === '/api/mobile/prepare' && mobile) {
         const ticket = accounts.prepare((await body(req)).provider);
         return ticket ? send(200, ticket) : send(409, {error: 'Hesap sağlayıcısı yapılandırılmamış.'});

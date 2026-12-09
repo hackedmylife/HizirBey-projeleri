@@ -654,5 +654,4272 @@
     "source": "https://foodfactsmaker.com/usda-ingredient-nutrition-data",
     "official": "https://fdc.nal.usda.gov/food-details/174158/nutrients",
     "method": "USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"
+  },
+  "allspice": {
+    "fdcId": 171315,
+    "description": "Spices, allspice, ground",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 263,
+      "p": 6.09,
+      "c": 72.12,
+      "f": 8.69,
+      "fi": 21.6,
+      "na": 77.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/171315/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/171315/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "almondsliced": {
+    "fdcId": 170567,
+    "description": "Nuts, almonds",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 579,
+      "p": 21.15,
+      "c": 21.55,
+      "f": 49.93,
+      "fi": 12.5,
+      "na": 1.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/170567/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/170567/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "anchovy": {
+    "fdcId": 174182,
+    "description": "Fish, anchovy, european, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 131,
+      "p": 20.35,
+      "c": 0,
+      "f": 4.84,
+      "fi": 0,
+      "na": 104.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/174182/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/174182/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "anchovycanned": {
+    "fdcId": 174183,
+    "description": "Fish, anchovy, european, canned in oil, drained solids",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 210,
+      "p": 28.89,
+      "c": 0,
+      "f": 9.71,
+      "fi": 0,
+      "na": 3668.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/174183/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/174183/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "applecider": {
+    "fdcId": 173469,
+    "description": "Vinegar, cider",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 21,
+      "p": 0,
+      "c": 0.93,
+      "f": 0,
+      "fi": 0,
+      "na": 5.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/173469/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/173469/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "applesauce": {
+    "fdcId": 167772,
+    "description": "Applesauce, canned, unsweetened, with added ascorbic acid",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 42,
+      "p": 0.17,
+      "c": 11.27,
+      "f": 0.1,
+      "fi": 1.1,
+      "na": 2.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/167772/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/167772/nutrients",
+    "method": "Yakın gıda için 100 g karşılaştırma referansı",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "artichoke": {
+    "fdcId": 169205,
+    "description": "Artichokes, (globe or french), raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 47,
+      "p": 3.27,
+      "c": 10.51,
+      "f": 0.15,
+      "fi": 5.4,
+      "na": 94.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/169205/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/169205/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "avocado": {
+    "fdcId": 171705,
+    "description": "Avocados, raw, all commercial varieties",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 160,
+      "p": 2,
+      "c": 8.53,
+      "f": 14.66,
+      "fi": 6.7,
+      "na": 7.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/171705/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/171705/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "bacon": {
+    "fdcId": 168277,
+    "description": "Pork, cured, bacon, unprepared",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 393,
+      "p": 13.66,
+      "c": 0,
+      "f": 37.13,
+      "fi": 0,
+      "na": 751.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/168277/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/168277/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "baguette": {
+    "fdcId": 172675,
+    "description": "Bread, french or vienna (includes sourdough)",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 272,
+      "p": 10.75,
+      "c": 51.88,
+      "f": 2.42,
+      "fi": 2.2,
+      "na": 602.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/172675/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/172675/nutrients",
+    "method": "Yakın gıda için 100 g karşılaştırma referansı",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "bakingpowder": {
+    "fdcId": 172804,
+    "description": "Leavening agents, baking powder, double-acting, straight phosphate",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 51,
+      "p": 0.1,
+      "c": 24.1,
+      "f": 0,
+      "fi": 0.2,
+      "na": 7892.8
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/172804/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/172804/nutrients",
+    "method": "Yakın gıda için 100 g karşılaştırma referansı",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "bakingsoda": {
+    "fdcId": 175040,
+    "description": "Leavening agents, baking soda",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 0,
+      "p": 0,
+      "c": 0,
+      "f": 0,
+      "fi": 0,
+      "na": 27360.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/175040/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/175040/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "bamboo": {
+    "fdcId": 169212,
+    "description": "Bamboo shoots, canned, drained solids",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 19,
+      "p": 1.72,
+      "c": 3.22,
+      "f": 0.4,
+      "fi": 1.4,
+      "na": 7.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/169212/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/169212/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "barbecue": {
+    "fdcId": 174523,
+    "description": "Sauce, barbecue",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 172,
+      "p": 0.82,
+      "c": 40.77,
+      "f": 0.63,
+      "fi": 0.9,
+      "na": 1027.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/174523/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/174523/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "basil": {
+    "fdcId": 172232,
+    "description": "Basil, fresh",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 23,
+      "p": 3.15,
+      "c": 2.65,
+      "f": 0.64,
+      "fi": 1.6,
+      "na": 4.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/172232/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/172232/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "bay": {
+    "fdcId": 170917,
+    "description": "Spices, bay leaf",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 313,
+      "p": 7.61,
+      "c": 74.97,
+      "f": 8.36,
+      "fi": 26.3,
+      "na": 22.8
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/170917/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/170917/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "beansprout": {
+    "fdcId": 169957,
+    "description": "Mung beans, mature seeds, sprouted, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 30,
+      "p": 3.04,
+      "c": 5.94,
+      "f": 0.18,
+      "fi": 1.8,
+      "na": 6.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/169957/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/169957/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "beefliver": {
+    "fdcId": 169451,
+    "description": "Beef, variety meats and by-products, liver, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 135,
+      "p": 20.36,
+      "c": 3.89,
+      "f": 3.63,
+      "fi": 0,
+      "na": 69.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/169451/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/169451/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "beefshank": {
+    "fdcId": 169441,
+    "description": "Beef, shank crosscuts, separable lean only, trimmed to 1/4\" fat, choice, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 128,
+      "p": 21.75,
+      "c": 0,
+      "f": 3.85,
+      "fi": 0,
+      "na": 63.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/169441/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/169441/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "beefsteak": {
+    "fdcId": 2727574,
+    "description": "Beef, top sirloin steak, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 146.16307,
+      "p": 21.975,
+      "c": 0.218,
+      "f": 5.708,
+      "fi": 0,
+      "na": 42.8
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/2727574/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/2727574/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "beefstock": {
+    "fdcId": 172883,
+    "description": "Soup, stock, beef, home-prepared",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 13,
+      "p": 1.97,
+      "c": 1.2,
+      "f": 0.09,
+      "fi": 0,
+      "na": 198.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/172883/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/172883/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "beer": {
+    "fdcId": 168746,
+    "description": "Alcoholic beverage, beer, regular, all",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 43,
+      "p": 0.46,
+      "c": 3.55,
+      "f": 0,
+      "fi": 0,
+      "na": 4.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/168746/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/168746/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "beet": {
+    "fdcId": 2685576,
+    "description": "Beets, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 40.965255,
+      "p": 1.6875,
+      "c": 8.787,
+      "f": 0.3025,
+      "fi": 3.119,
+      "na": 111.6
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/2685576/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/2685576/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "blackbean": {
+    "fdcId": 173734,
+    "description": "Beans, black, mature seeds, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 341,
+      "p": 21.6,
+      "c": 62.36,
+      "f": 1.42,
+      "fi": 15.5,
+      "na": 5.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/173734/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/173734/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "blackbeancanned": {
+    "fdcId": 175238,
+    "description": "Beans, black, mature seeds, canned, low sodium",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 91,
+      "p": 6.03,
+      "c": 16.55,
+      "f": 0.29,
+      "fi": 6.9,
+      "na": 138.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/175238/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/175238/nutrients",
+    "method": "Yakın gıda için 100 g karşılaştırma referansı",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "blackeyedpea": {
+    "fdcId": 173758,
+    "description": "Cowpeas, common (blackeyes, crowder, southern), mature seeds, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 336,
+      "p": 23.52,
+      "c": 60.03,
+      "f": 1.26,
+      "fi": 10.6,
+      "na": 16.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/173758/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/173758/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "blackgrape": {
+    "fdcId": 173040,
+    "description": "Grapes, muscadine, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 57,
+      "p": 0.81,
+      "c": 13.93,
+      "f": 0.47,
+      "fi": 3.9,
+      "na": 1.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/173040/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/173040/nutrients",
+    "method": "Yakın gıda için 100 g karşılaştırma referansı",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "blackpepper": {
+    "fdcId": 170931,
+    "description": "Spices, pepper, black",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 251,
+      "p": 10.39,
+      "c": 63.95,
+      "f": 3.26,
+      "fi": 25.3,
+      "na": 20.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/170931/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/170931/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "bloodsausage": {
+    "fdcId": 171618,
+    "description": "Blood sausage",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 379,
+      "p": 14.6,
+      "c": 1.29,
+      "f": 34.5,
+      "fi": 0,
+      "na": 680.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/171618/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/171618/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "blueberry": {
+    "fdcId": 2263889,
+    "description": "Blueberries, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 57.384621,
+      "p": 0.703125,
+      "c": 14.571775,
+      "f": 0.3063,
+      "fi": 0,
+      "na": 0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/2263889/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/2263889/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "bokchoy": {
+    "fdcId": 170390,
+    "description": "Cabbage, chinese (pak-choi), raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 13,
+      "p": 1.5,
+      "c": 2.18,
+      "f": 0.2,
+      "fi": 1,
+      "na": 65.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/170390/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/170390/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "breadcrumbs": {
+    "fdcId": 174928,
+    "description": "Bread, crumbs, dry, grated, plain",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 395,
+      "p": 13.35,
+      "c": 71.98,
+      "f": 5.3,
+      "fi": 4.5,
+      "na": 732.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/174928/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/174928/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "brokenrice": {
+    "fdcId": 169756,
+    "description": "Rice, white, long-grain, regular, raw, unenriched",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 365,
+      "p": 7.13,
+      "c": 79.95,
+      "f": 0.66,
+      "fi": 1.3,
+      "na": 5.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/169756/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/169756/nutrients",
+    "method": "Yakın gıda için 100 g karşılaştırma referansı",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "brown": {
+    "fdcId": 168833,
+    "description": "Sugars, brown",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 380,
+      "p": 0.12,
+      "c": 98.09,
+      "f": 0,
+      "fi": 0,
+      "na": 28.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/168833/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/168833/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "burgerbun": {
+    "fdcId": 172796,
+    "description": "Rolls, hamburger or hotdog, plain",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 279,
+      "p": 9.77,
+      "c": 50.12,
+      "f": 3.91,
+      "fi": 1.8,
+      "na": 494.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/172796/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/172796/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "butter": {
+    "fdcId": 173430,
+    "description": "Butter, without salt",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 717,
+      "p": 0.85,
+      "c": 0.06,
+      "f": 81.11,
+      "fi": 0,
+      "na": 10.8
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/173430/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/173430/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "buttermilk": {
+    "fdcId": 170874,
+    "description": "Milk, buttermilk, fluid, cultured, lowfat",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 40,
+      "p": 3.31,
+      "c": 4.79,
+      "f": 1.07,
+      "fi": 0,
+      "na": 148.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/170874/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/170874/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "cabbage": {
+    "fdcId": 169975,
+    "description": "Cabbage, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 25,
+      "p": 1.28,
+      "c": 5.8,
+      "f": 0.1,
+      "fi": 2.5,
+      "na": 18.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/169975/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/169975/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "capers": {
+    "fdcId": 172238,
+    "description": "Capers, canned",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 23,
+      "p": 2.36,
+      "c": 4.89,
+      "f": 0.86,
+      "fi": 3.2,
+      "na": 2348.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/172238/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/172238/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "caraway": {
+    "fdcId": 170918,
+    "description": "Spices, caraway seed",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 333,
+      "p": 19.77,
+      "c": 49.9,
+      "f": 14.59,
+      "fi": 38,
+      "na": 17.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/170918/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/170918/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "cardamom": {
+    "fdcId": 170919,
+    "description": "Spices, cardamom",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 311,
+      "p": 10.76,
+      "c": 68.47,
+      "f": 6.7,
+      "fi": 28,
+      "na": 18.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/170919/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/170919/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "cashew": {
+    "fdcId": 2515374,
+    "description": "Nuts, cashew nuts, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 533.47799,
+      "p": 17.4423,
+      "c": 36.2887,
+      "f": 38.86,
+      "fi": 4.104,
+      "na": 4.8
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/2515374/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/2515374/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "cauliflower": {
+    "fdcId": 2685573,
+    "description": "Cauliflower, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 22.85237775,
+      "p": 1.640625,
+      "c": 4.723075,
+      "f": 0.2375,
+      "fi": 1.948,
+      "na": 20.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/2685573/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/2685573/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "cayenne": {
+    "fdcId": 170932,
+    "description": "Spices, pepper, red or cayenne",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 318,
+      "p": 12.01,
+      "c": 56.63,
+      "f": 17.27,
+      "fi": 27.2,
+      "na": 30.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/170932/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/170932/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "celery": {
+    "fdcId": 2346405,
+    "description": "Celery, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 14.83215875,
+      "p": 0.4921875,
+      "c": 3.3165125,
+      "f": 0.1625,
+      "fi": 0,
+      "na": 97.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/2346405/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/2346405/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "celeryroot": {
+    "fdcId": 170400,
+    "description": "Celeriac, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 42,
+      "p": 1.5,
+      "c": 9.2,
+      "f": 0.3,
+      "fi": 1.8,
+      "na": 100.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/170400/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/170400/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "celeryseed": {
+    "fdcId": 170920,
+    "description": "Spices, celery seed",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 392,
+      "p": 18.07,
+      "c": 41.35,
+      "f": 25.27,
+      "fi": 11.8,
+      "na": 160.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/170920/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/170920/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "chard": {
+    "fdcId": 169991,
+    "description": "Chard, swiss, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 19,
+      "p": 1.8,
+      "c": 3.74,
+      "f": 0.2,
+      "fi": 1.6,
+      "na": 213.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/169991/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/169991/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "cheddar": {
+    "fdcId": 328637,
+    "description": "Cheese, cheddar",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 408,
+      "p": 23.3,
+      "c": 2.44,
+      "f": 34,
+      "fi": 0,
+      "na": 654.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/328637/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/328637/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "cherry": {
+    "fdcId": 171719,
+    "description": "Cherries, sweet, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 63,
+      "p": 1.06,
+      "c": 16.01,
+      "f": 0.2,
+      "fi": 2.1,
+      "na": 0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/171719/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/171719/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "chickenmince": {
+    "fdcId": 171116,
+    "description": "Chicken, ground, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 143,
+      "p": 17.44,
+      "c": 0.04,
+      "f": 8.1,
+      "fi": 0,
+      "na": 60.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/171116/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/171116/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "chickenstock": {
+    "fdcId": 172884,
+    "description": "Soup, stock, chicken, home-prepared",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 36,
+      "p": 2.52,
+      "c": 3.53,
+      "f": 1.2,
+      "fi": 0,
+      "na": 143.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/172884/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/172884/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "chickenwing": {
+    "fdcId": 172390,
+    "description": "Chicken, broilers or fryers, wing, meat and skin, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 191,
+      "p": 17.52,
+      "c": 0,
+      "f": 12.85,
+      "fi": 0,
+      "na": 84.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/172390/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/172390/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "chickpeaflour": {
+    "fdcId": 174288,
+    "description": "Chickpea flour (besan)",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 387,
+      "p": 22.39,
+      "c": 57.82,
+      "f": 6.69,
+      "fi": 10.8,
+      "na": 64.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/174288/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/174288/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "chili": {
+    "fdcId": 170932,
+    "description": "Spices, pepper, red or cayenne",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 318,
+      "p": 12.01,
+      "c": 56.63,
+      "f": 17.27,
+      "fi": 27.2,
+      "na": 30.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/170932/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/170932/nutrients",
+    "method": "Yakın gıda için 100 g karşılaştırma referansı",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "chinesecabbage": {
+    "fdcId": 169979,
+    "description": "Cabbage, chinese (pe-tsai), raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 16,
+      "p": 1.2,
+      "c": 3.23,
+      "f": 0.2,
+      "fi": 1.2,
+      "na": 9.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/169979/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/169979/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "chives": {
+    "fdcId": 169994,
+    "description": "Chives, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 30,
+      "p": 3.27,
+      "c": 4.35,
+      "f": 0.73,
+      "fi": 2.5,
+      "na": 3.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/169994/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/169994/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "cilantro": {
+    "fdcId": 169997,
+    "description": "Coriander (cilantro) leaves, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 23,
+      "p": 2.13,
+      "c": 3.67,
+      "f": 0.52,
+      "fi": 2.8,
+      "na": 46.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/169997/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/169997/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "cinnamon": {
+    "fdcId": 171320,
+    "description": "Spices, cinnamon, ground",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 247,
+      "p": 3.99,
+      "c": 80.59,
+      "f": 1.24,
+      "fi": 53.1,
+      "na": 10.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/171320/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/171320/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "clam": {
+    "fdcId": 174214,
+    "description": "Mollusks, clam, mixed species, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 86,
+      "p": 14.67,
+      "c": 3.57,
+      "f": 0.96,
+      "fi": 0,
+      "na": 601.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/174214/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/174214/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "clarifiedbutter": {
+    "fdcId": 173412,
+    "description": "Butter oil, anhydrous",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 876,
+      "p": 0.28,
+      "c": 0,
+      "f": 99.48,
+      "fi": 0,
+      "na": 2.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/173412/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/173412/nutrients",
+    "method": "Yakın gıda için 100 g karşılaştırma referansı",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "clottedcream": {
+    "fdcId": 170859,
+    "description": "Cream, fluid, heavy whipping",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 340,
+      "p": 2.84,
+      "c": 2.84,
+      "f": 36.08,
+      "fi": 0,
+      "na": 27.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/170859/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/170859/nutrients",
+    "method": "Yakın gıda için 100 g karşılaştırma referansı",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "clove": {
+    "fdcId": 171321,
+    "description": "Spices, cloves, ground",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 274,
+      "p": 5.97,
+      "c": 65.53,
+      "f": 13,
+      "fi": 33.9,
+      "na": 277.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/171321/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/171321/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "cocoa": {
+    "fdcId": 169593,
+    "description": "Cocoa, dry powder, unsweetened",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 228,
+      "p": 19.6,
+      "c": 57.9,
+      "f": 13.7,
+      "fi": 37,
+      "na": 21.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/169593/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/169593/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "coconut": {
+    "fdcId": 170170,
+    "description": "Nuts, coconut meat, dried (desiccated), not sweetened",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 660,
+      "p": 6.88,
+      "c": 23.65,
+      "f": 64.53,
+      "fi": 16.3,
+      "na": 37.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/170170/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/170170/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "coconutfresh": {
+    "fdcId": 170169,
+    "description": "Nuts, coconut meat, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 354,
+      "p": 3.33,
+      "c": 15.23,
+      "f": 33.49,
+      "fi": 9,
+      "na": 20.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/170169/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/170169/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "coconutmilk": {
+    "fdcId": 170173,
+    "description": "Nuts, coconut milk, canned (liquid expressed from grated meat and water)",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 197,
+      "p": 2.02,
+      "c": 2.81,
+      "f": 21.33,
+      "fi": 0,
+      "na": 13.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/170173/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/170173/nutrients",
+    "method": "Yakın gıda için 100 g karşılaştırma referansı",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "cod": {
+    "fdcId": 171955,
+    "description": "Fish, cod, Atlantic, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 82,
+      "p": 17.81,
+      "c": 0,
+      "f": 0.67,
+      "fi": 0,
+      "na": 54.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/171955/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/171955/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "coffee": {
+    "fdcId": 171890,
+    "description": "Beverages, coffee, brewed, prepared with tap water",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 1,
+      "p": 0.12,
+      "c": 0,
+      "f": 0.02,
+      "fi": 0,
+      "na": 2.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/171890/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/171890/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "collards": {
+    "fdcId": 2685574,
+    "description": "Collards, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 38.7580825,
+      "p": 2.96875,
+      "c": 7.02225,
+      "f": 0.77,
+      "fi": 3.816,
+      "na": 18.4
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/2685574/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/2685574/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "condensedmilk": {
+    "fdcId": 171275,
+    "description": "Milk, canned, condensed, sweetened",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 321,
+      "p": 7.91,
+      "c": 54.4,
+      "f": 8.7,
+      "fi": 0,
+      "na": 127.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/171275/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/171275/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "coriander": {
+    "fdcId": 170922,
+    "description": "Spices, coriander seed",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 298,
+      "p": 12.37,
+      "c": 54.99,
+      "f": 17.77,
+      "fi": 41.9,
+      "na": 35.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/170922/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/170922/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "corn": {
+    "fdcId": 169998,
+    "description": "Corn, sweet, yellow, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 86,
+      "p": 3.27,
+      "c": 18.7,
+      "f": 1.35,
+      "fi": 2,
+      "na": 15.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/169998/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/169998/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "cornmeal": {
+    "fdcId": 169697,
+    "description": "Cornmeal, whole-grain, yellow",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 362,
+      "p": 8.12,
+      "c": 76.89,
+      "f": 3.59,
+      "fi": 7.3,
+      "na": 35.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/169697/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/169697/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "cornstarch": {
+    "fdcId": 169698,
+    "description": "Cornstarch",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 381,
+      "p": 0.26,
+      "c": 91.27,
+      "f": 0.05,
+      "fi": 0.9,
+      "na": 9.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/169698/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/169698/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "cornwrap": {
+    "fdcId": 175036,
+    "description": "Tortillas, ready-to-bake or -fry, corn",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 218,
+      "p": 5.7,
+      "c": 44.64,
+      "f": 2.85,
+      "fi": 6.3,
+      "na": 44.8
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/175036/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/175036/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "couscous": {
+    "fdcId": 169699,
+    "description": "Couscous, dry",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 376,
+      "p": 12.76,
+      "c": 77.43,
+      "f": 0.64,
+      "fi": 5,
+      "na": 10.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/169699/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/169699/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "cream": {
+    "fdcId": 170859,
+    "description": "Cream, fluid, heavy whipping",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 340,
+      "p": 2.84,
+      "c": 2.84,
+      "f": 36.08,
+      "fi": 0,
+      "na": 27.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/170859/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/170859/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "creamcheese": {
+    "fdcId": 173418,
+    "description": "Cheese, cream",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 350,
+      "p": 6.15,
+      "c": 5.52,
+      "f": 34.44,
+      "fi": 0,
+      "na": 314.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/173418/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/173418/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "cucumberpickle": {
+    "fdcId": 324653,
+    "description": "Pickles, cucumber, dill or kosher dill",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 12,
+      "p": 0.48,
+      "c": 1.99,
+      "f": 0.43,
+      "fi": 1,
+      "na": 808.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/324653/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/324653/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "cumin": {
+    "fdcId": 170923,
+    "description": "Spices, cumin seed",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 375,
+      "p": 17.81,
+      "c": 44.24,
+      "f": 22.27,
+      "fi": 10.5,
+      "na": 168.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/170923/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/170923/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "curd": {
+    "fdcId": 323444,
+    "description": "Cheese, ricotta, whole milk",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 157,
+      "p": 7.81,
+      "c": 6.86,
+      "f": 11,
+      "fi": 0,
+      "na": 105.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/323444/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/323444/nutrients",
+    "method": "Yakın gıda için 100 g karşılaştırma referansı",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "currants": {
+    "fdcId": 171724,
+    "description": "Currants, zante, dried",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 290,
+      "p": 3.43,
+      "c": 76.98,
+      "f": 0.22,
+      "fi": 4.4,
+      "na": 42.8
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/171724/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/171724/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "curry": {
+    "fdcId": 170924,
+    "description": "Spices, curry powder",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 325,
+      "p": 14.29,
+      "c": 55.83,
+      "f": 14.01,
+      "fi": 53.2,
+      "na": 52.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/170924/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/170924/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "daikon": {
+    "fdcId": 168451,
+    "description": "Radishes, oriental, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 18,
+      "p": 0.6,
+      "c": 4.1,
+      "f": 0.1,
+      "fi": 1.6,
+      "na": 21.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/168451/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/168451/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "dandelion": {
+    "fdcId": 169226,
+    "description": "Dandelion greens, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 45,
+      "p": 2.7,
+      "c": 9.2,
+      "f": 0.7,
+      "fi": 3.5,
+      "na": 76.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/169226/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/169226/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "darkchocolate": {
+    "fdcId": 170273,
+    "description": "Chocolate, dark, 70-85% cacao solids",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 598,
+      "p": 7.79,
+      "c": 45.9,
+      "f": 42.63,
+      "fi": 10.9,
+      "na": 20.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/170273/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/170273/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "dates": {
+    "fdcId": 171726,
+    "description": "Dates, deglet noor",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 282,
+      "p": 2.45,
+      "c": 75.03,
+      "f": 0.39,
+      "fi": 8,
+      "na": 2.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/171726/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/171726/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "dill": {
+    "fdcId": 172233,
+    "description": "Dill weed, fresh",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 43,
+      "p": 3.46,
+      "c": 7.02,
+      "f": 1.12,
+      "fi": 2.1,
+      "na": 61.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/172233/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/172233/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "driedapricot": {
+    "fdcId": 173941,
+    "description": "Apricots, dried, sulfured, uncooked",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 241,
+      "p": 3.39,
+      "c": 62.64,
+      "f": 0.51,
+      "fi": 7.3,
+      "na": 10.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/173941/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/173941/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "driedchili": {
+    "fdcId": 170932,
+    "description": "Spices, pepper, red or cayenne",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 318,
+      "p": 12.01,
+      "c": 56.63,
+      "f": 17.27,
+      "fi": 27.2,
+      "na": 30.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/170932/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/170932/nutrients",
+    "method": "Yakın gıda için 100 g karşılaştırma referansı",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "dulce": {
+    "fdcId": 173461,
+    "description": "Dulce de Leche",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 315,
+      "p": 6.84,
+      "c": 55.35,
+      "f": 7.35,
+      "fi": 0,
+      "na": 129.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/173461/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/173461/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "eggnoodle": {
+    "fdcId": 169731,
+    "description": "Noodles, egg, dry, enriched",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 384,
+      "p": 14.16,
+      "c": 71.27,
+      "f": 4.44,
+      "fi": 3.3,
+      "na": 21.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/169731/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/169731/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "eggwhite": {
+    "fdcId": 172183,
+    "description": "Egg, white, raw, fresh",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 52,
+      "p": 10.9,
+      "c": 0.73,
+      "f": 0.17,
+      "fi": 0,
+      "na": 166.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/172183/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/172183/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "eggyolk": {
+    "fdcId": 172184,
+    "description": "Egg, yolk, raw, fresh",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 322,
+      "p": 15.86,
+      "c": 3.59,
+      "f": 26.54,
+      "fi": 0,
+      "na": 48.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/172184/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/172184/nutrients",
+    "method": "Yakın gıda için 100 g karşılaştırma referansı",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "emmental": {
+    "fdcId": 326135,
+    "description": "Cheese, swiss",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 393,
+      "p": 27,
+      "c": 1.44,
+      "f": 31,
+      "fi": 0,
+      "na": 185.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/326135/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/326135/nutrients",
+    "method": "Yakın gıda için 100 g karşılaştırma referansı",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "evaporatedmilk": {
+    "fdcId": 171276,
+    "description": "Milk, canned, evaporated, with added vitamin D and without added vitamin A",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 134,
+      "p": 6.81,
+      "c": 10.04,
+      "f": 7.56,
+      "fi": 0,
+      "na": 106.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/171276/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/171276/nutrients",
+    "method": "Yakın gıda için 100 g karşılaştırma referansı",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "fava": {
+    "fdcId": 175205,
+    "description": "Broadbeans (fava beans), mature seeds, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 341,
+      "p": 26.12,
+      "c": 58.29,
+      "f": 1.53,
+      "fi": 25,
+      "na": 13.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/175205/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/175205/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "favawhite": {
+    "fdcId": 174252,
+    "description": "Lima beans, large, mature seeds, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 338,
+      "p": 21.46,
+      "c": 63.38,
+      "f": 0.69,
+      "fi": 19,
+      "na": 18.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/174252/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/174252/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "fennel": {
+    "fdcId": 2747655,
+    "description": "Fennel, bulb, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 26.8924,
+      "p": 0.921875,
+      "c": 5.486225,
+      "f": 0.14,
+      "fi": 2.046,
+      "na": 49.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/2747655/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/2747655/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "fennelseed": {
+    "fdcId": 171323,
+    "description": "Spices, fennel seed",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 345,
+      "p": 15.8,
+      "c": 52.29,
+      "f": 14.87,
+      "fi": 39.8,
+      "na": 88.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/171323/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/171323/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "fenugreekseed": {
+    "fdcId": 171324,
+    "description": "Spices, fenugreek seed",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 323,
+      "p": 23,
+      "c": 58.35,
+      "f": 6.41,
+      "fi": 24.6,
+      "na": 67.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/171324/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/171324/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "fig": {
+    "fdcId": 326905,
+    "description": "Figs, dried, uncooked",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 249,
+      "p": 3.3,
+      "c": 63.9,
+      "f": 0.92,
+      "fi": 9.8,
+      "na": 10.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/326905/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/326905/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "finebulgur": {
+    "fdcId": 170688,
+    "description": "Bulgur, dry",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 342,
+      "p": 12.29,
+      "c": 75.87,
+      "f": 1.33,
+      "fi": 12.5,
+      "na": 17.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/170688/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/170688/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "fishsauce": {
+    "fdcId": 174531,
+    "description": "Sauce, fish, ready-to-serve",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 35,
+      "p": 5.06,
+      "c": 3.64,
+      "f": 0.01,
+      "fi": 0,
+      "na": 7851.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/174531/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/174531/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "flatbread": {
+    "fdcId": 174915,
+    "description": "Bread, pita, white, enriched",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 275,
+      "p": 9.1,
+      "c": 55.7,
+      "f": 1.2,
+      "fi": 2.2,
+      "na": 536.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/174915/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/174915/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "freshchili": {
+    "fdcId": 170106,
+    "description": "Peppers, hot chili, red, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 40,
+      "p": 1.87,
+      "c": 8.81,
+      "f": 0.44,
+      "fi": 1.5,
+      "na": 9.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/170106/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/170106/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "garlic": {
+    "fdcId": 1104647,
+    "description": "Garlic, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 143,
+      "p": 6.62,
+      "c": 28.2,
+      "f": 0.38,
+      "fi": 2.7,
+      "na": 0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/1104647/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/1104647/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "gelatin": {
+    "fdcId": 169599,
+    "description": "Gelatins, dry powder, unsweetened",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 335,
+      "p": 85.6,
+      "c": 0,
+      "f": 0.1,
+      "fi": 0,
+      "na": 196.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/169599/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/169599/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "ghee": {
+    "fdcId": 173412,
+    "description": "Butter oil, anhydrous",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 876,
+      "p": 0.28,
+      "c": 0,
+      "f": 99.48,
+      "fi": 0,
+      "na": 2.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/173412/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/173412/nutrients",
+    "method": "Yakın gıda için 100 g karşılaştırma referansı",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "ginger": {
+    "fdcId": 169231,
+    "description": "Ginger root, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 80,
+      "p": 1.82,
+      "c": 17.77,
+      "f": 0.75,
+      "fi": 2,
+      "na": 13.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/169231/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/169231/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "glassnoodle": {
+    "fdcId": 174258,
+    "description": "Noodles, chinese, cellophane or long rice (mung beans), dehydrated",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 351,
+      "p": 0.16,
+      "c": 86.09,
+      "f": 0.06,
+      "fi": 0.5,
+      "na": 10.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/174258/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/174258/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "greenbean": {
+    "fdcId": 2346400,
+    "description": "Beans, snap, green, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 33.5679465,
+      "p": 1.96875,
+      "c": 7.41245,
+      "f": 0.275,
+      "fi": 3.011,
+      "na": 0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/2346400/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/2346400/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "gruyere": {
+    "fdcId": 171242,
+    "description": "Cheese, gruyere",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 413,
+      "p": 29.81,
+      "c": 0.36,
+      "f": 32.34,
+      "fi": 0,
+      "na": 714.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/171242/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/171242/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "hardcheese": {
+    "fdcId": 325036,
+    "description": "Cheese, parmesan, grated",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 421,
+      "p": 29.6,
+      "c": 12.4,
+      "f": 28,
+      "fi": 0,
+      "na": 1750.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/325036/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/325036/nutrients",
+    "method": "Yakın gıda için 100 g karşılaştırma referansı",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "hazelnut": {
+    "fdcId": 170581,
+    "description": "Nuts, hazelnuts or filberts",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 628,
+      "p": 14.95,
+      "c": 16.7,
+      "f": 60.75,
+      "fi": 9.7,
+      "na": 0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/170581/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/170581/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "hoisin": {
+    "fdcId": 172886,
+    "description": "Sauce, hoisin, ready-to-serve",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 220,
+      "p": 3.31,
+      "c": 44.08,
+      "f": 3.39,
+      "fi": 2.8,
+      "na": 1614.8
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/172886/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/172886/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "hominy": {
+    "fdcId": 169701,
+    "description": "Hominy, canned, white",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 72,
+      "p": 1.48,
+      "c": 14.26,
+      "f": 0.88,
+      "fi": 2.5,
+      "na": 267.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/169701/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/169701/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "honey": {
+    "fdcId": 169640,
+    "description": "Honey",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 304,
+      "p": 0.3,
+      "c": 82.4,
+      "f": 0,
+      "fi": 0.2,
+      "na": 4.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/169640/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/169640/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "ice": {
+    "fdcId": 174158,
+    "description": "Water, bottled, generic",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 0,
+      "p": 0,
+      "c": 0,
+      "f": 0,
+      "fi": 0,
+      "na": 2.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/174158/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/174158/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "icecream": {
+    "fdcId": 167575,
+    "description": "Ice creams, vanilla",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 207,
+      "p": 3.5,
+      "c": 23.6,
+      "f": 11,
+      "fi": 0.7,
+      "na": 80.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/167575/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/167575/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "jackfruit": {
+    "fdcId": 174687,
+    "description": "Jackfruit, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 95,
+      "p": 1.72,
+      "c": 23.25,
+      "f": 0.64,
+      "fi": 1.5,
+      "na": 2.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/174687/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/174687/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "jute": {
+    "fdcId": 168419,
+    "description": "Jute, potherb, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 34,
+      "p": 4.65,
+      "c": 5.8,
+      "f": 0.25,
+      "fi": 0,
+      "na": 8.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/168419/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/168419/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "kale": {
+    "fdcId": 323505,
+    "description": "Kale, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 35,
+      "p": 2.92,
+      "c": 4.42,
+      "f": 1.49,
+      "fi": 4.1,
+      "na": 53.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/323505/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/323505/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "ketchup": {
+    "fdcId": 168556,
+    "description": "Catsup",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 101,
+      "p": 1.04,
+      "c": 27.4,
+      "f": 0.1,
+      "fi": 0.3,
+      "na": 907.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/168556/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/168556/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "kidneycanned": {
+    "fdcId": 174285,
+    "description": "Beans, kidney, red, mature seeds, canned, drained solids",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 124,
+      "p": 7.98,
+      "c": 21.49,
+      "f": 1.05,
+      "fi": 5.5,
+      "na": 231.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/174285/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/174285/nutrients",
+    "method": "Yakın gıda için 100 g karşılaştırma referansı",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "kimchi": {
+    "fdcId": 170392,
+    "description": "Cabbage, kimchi",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 15,
+      "p": 1.1,
+      "c": 2.4,
+      "f": 0.5,
+      "fi": 1.6,
+      "na": 498.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/170392/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/170392/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "kiwi": {
+    "fdcId": 327046,
+    "description": "Kiwifruit, green, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 58,
+      "p": 1.06,
+      "c": 14,
+      "f": 0.44,
+      "fi": 3,
+      "na": 5.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/327046/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/327046/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "ladyfinger": {
+    "fdcId": 172821,
+    "description": "Cookies, ladyfingers, without lemon juice and rind",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 363,
+      "p": 10.6,
+      "c": 59.7,
+      "f": 9.1,
+      "fi": 1,
+      "na": 147.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/172821/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/172821/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "lamb": {
+    "fdcId": 2727570,
+    "description": "Lamb, ground, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 241.727079,
+      "p": 17.4625,
+      "c": 0,
+      "f": 18.64,
+      "fi": 0,
+      "na": 53.6
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/2727570/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/2727570/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "lambmince": {
+    "fdcId": 2727570,
+    "description": "Lamb, ground, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 241.727079,
+      "p": 17.4625,
+      "c": 0,
+      "f": 18.64,
+      "fi": 0,
+      "na": 53.6
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/2727570/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/2727570/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "lasagna": {
+    "fdcId": 169736,
+    "description": "Pasta, dry, enriched",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 371,
+      "p": 13.04,
+      "c": 74.67,
+      "f": 1.51,
+      "fi": 3.2,
+      "na": 6.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/169736/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/169736/nutrients",
+    "method": "Yakın gıda için 100 g karşılaştırma referansı",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "leek": {
+    "fdcId": 169246,
+    "description": "Leeks, (bulb and lower leaf-portion), raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 61,
+      "p": 1.5,
+      "c": 14.15,
+      "f": 0.3,
+      "fi": 1.8,
+      "na": 20.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/169246/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/169246/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "lemongrass": {
+    "fdcId": 168573,
+    "description": "Lemon grass (citronella), raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 99,
+      "p": 1.82,
+      "c": 25.31,
+      "f": 0.49,
+      "fi": 0,
+      "na": 6.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/168573/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/168573/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "lemonzest": {
+    "fdcId": 167749,
+    "description": "Lemon peel, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 47,
+      "p": 1.5,
+      "c": 16,
+      "f": 0.3,
+      "fi": 10.6,
+      "na": 6.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/167749/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/167749/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "lime": {
+    "fdcId": 168156,
+    "description": "Lime juice, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 25,
+      "p": 0.42,
+      "c": 8.42,
+      "f": 0.07,
+      "fi": 0.4,
+      "na": 2.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/168156/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/168156/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "mackerel": {
+    "fdcId": 175119,
+    "description": "Fish, mackerel, Atlantic, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 205,
+      "p": 18.6,
+      "c": 0,
+      "f": 13.89,
+      "fi": 0,
+      "na": 90.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/175119/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/175119/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "mango": {
+    "fdcId": 169910,
+    "description": "Mangos, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 60,
+      "p": 0.82,
+      "c": 14.98,
+      "f": 0.38,
+      "fi": 1.6,
+      "na": 1.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/169910/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/169910/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "maple": {
+    "fdcId": 169661,
+    "description": "Syrups, maple",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 260,
+      "p": 0.04,
+      "c": 67.04,
+      "f": 0.06,
+      "fi": 0,
+      "na": 12.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/169661/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/169661/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "marjoram": {
+    "fdcId": 170928,
+    "description": "Spices, marjoram, dried",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 271,
+      "p": 12.66,
+      "c": 60.56,
+      "f": 7.04,
+      "fi": 40.3,
+      "na": 77.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/170928/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/170928/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "mayonnaise": {
+    "fdcId": 171009,
+    "description": "Salad dressing, mayonnaise, regular",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 680,
+      "p": 0.96,
+      "c": 0.57,
+      "f": 74.85,
+      "fi": 0,
+      "na": 635.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/171009/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/171009/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "meltcheese": {
+    "fdcId": 329370,
+    "description": "Cheese, mozzarella, low moisture, part-skim",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 298,
+      "p": 23.7,
+      "c": 4.44,
+      "f": 20.4,
+      "fi": 0,
+      "na": 698.8
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/329370/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/329370/nutrients",
+    "method": "Yakın gıda için 100 g karşılaştırma referansı",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "miso": {
+    "fdcId": 172442,
+    "description": "Miso",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 198,
+      "p": 12.79,
+      "c": 25.37,
+      "f": 6.01,
+      "fi": 5.4,
+      "na": 3728.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/172442/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/172442/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "mozzarella": {
+    "fdcId": 170845,
+    "description": "Cheese, mozzarella, whole milk",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 299,
+      "p": 22.17,
+      "c": 2.4,
+      "f": 22.14,
+      "fi": 0,
+      "na": 486.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/170845/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/170845/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "mungdal": {
+    "fdcId": 174256,
+    "description": "Mung beans, mature seeds, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 347,
+      "p": 23.86,
+      "c": 62.62,
+      "f": 1.15,
+      "fi": 16.3,
+      "na": 15.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/174256/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/174256/nutrients",
+    "method": "Yakın gıda için 100 g karşılaştırma referansı",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "mussel": {
+    "fdcId": 174216,
+    "description": "Mollusks, mussel, blue, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 86,
+      "p": 11.9,
+      "c": 3.69,
+      "f": 2.24,
+      "fi": 0,
+      "na": 286.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/174216/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/174216/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "mustard": {
+    "fdcId": 326698,
+    "description": "Mustard, prepared, yellow",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 61,
+      "p": 4.25,
+      "c": 5.3,
+      "f": 3.38,
+      "fi": 4.3,
+      "na": 1100.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/326698/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/326698/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "mustardseed": {
+    "fdcId": 170929,
+    "description": "Spices, mustard seed, ground",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 508,
+      "p": 26.08,
+      "c": 28.09,
+      "f": 36.24,
+      "fi": 12.2,
+      "na": 13.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/170929/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/170929/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "nutmeg": {
+    "fdcId": 171326,
+    "description": "Spices, nutmeg, ground",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 525,
+      "p": 5.84,
+      "c": 49.29,
+      "f": 36.31,
+      "fi": 20.8,
+      "na": 16.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/171326/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/171326/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "octopus": {
+    "fdcId": 174218,
+    "description": "Mollusks, octopus, common, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 82,
+      "p": 14.91,
+      "c": 2.2,
+      "f": 1.04,
+      "fi": 0,
+      "na": 230.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/174218/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/174218/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "okra": {
+    "fdcId": 169260,
+    "description": "Okra, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 33,
+      "p": 1.93,
+      "c": 7.45,
+      "f": 0.19,
+      "fi": 3.2,
+      "na": 7.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/169260/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/169260/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "olives": {
+    "fdcId": 169094,
+    "description": "Olives, ripe, canned (small-extra large)",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 116,
+      "p": 0.84,
+      "c": 6.04,
+      "f": 10.9,
+      "fi": 1.6,
+      "na": 735.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/169094/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/169094/nutrients",
+    "method": "Yakın gıda için 100 g karşılaştırma referansı",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "orangejuice": {
+    "fdcId": 169098,
+    "description": "Orange juice, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 45,
+      "p": 0.7,
+      "c": 10.4,
+      "f": 0.2,
+      "fi": 0.2,
+      "na": 1.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/169098/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/169098/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "orangezest": {
+    "fdcId": 169103,
+    "description": "Orange peel, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 97,
+      "p": 1.5,
+      "c": 25,
+      "f": 0.2,
+      "fi": 10.6,
+      "na": 3.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/169103/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/169103/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "oregano": {
+    "fdcId": 171328,
+    "description": "Spices, oregano, dried",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 265,
+      "p": 9,
+      "c": 68.92,
+      "f": 4.28,
+      "fi": 42.5,
+      "na": 25.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/171328/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/171328/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "orzo": {
+    "fdcId": 169736,
+    "description": "Pasta, dry, enriched",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 371,
+      "p": 13.04,
+      "c": 74.67,
+      "f": 1.51,
+      "fi": 3.2,
+      "na": 6.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/169736/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/169736/nutrients",
+    "method": "Yakın gıda için 100 g karşılaştırma referansı",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "oystersauce": {
+    "fdcId": 174529,
+    "description": "Sauce, oyster, ready-to-serve",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 51,
+      "p": 1.35,
+      "c": 10.92,
+      "f": 0.25,
+      "fi": 0.3,
+      "na": 2733.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/174529/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/174529/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "palmoil": {
+    "fdcId": 171015,
+    "description": "Oil, palm",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 884,
+      "p": 0,
+      "c": 0,
+      "f": 100,
+      "fi": 0,
+      "na": 0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/171015/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/171015/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "paprika": {
+    "fdcId": 171329,
+    "description": "Spices, paprika",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 282,
+      "p": 14.14,
+      "c": 53.99,
+      "f": 12.89,
+      "fi": 34.9,
+      "na": 68.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/171329/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/171329/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "parsley": {
+    "fdcId": 170416,
+    "description": "Parsley, fresh",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 36,
+      "p": 2.97,
+      "c": 6.33,
+      "f": 0.79,
+      "fi": 3.3,
+      "na": 56.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/170416/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/170416/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "parsnip": {
+    "fdcId": 2747659,
+    "description": "Parsnips, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 87.0745,
+      "p": 1.265625,
+      "c": 19.292275,
+      "f": 0.5381,
+      "fi": 5.351,
+      "na": 0.4
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/2747659/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/2747659/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "peanut": {
+    "fdcId": 173806,
+    "description": "Peanuts, all types, dry-roasted, without salt",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 587,
+      "p": 24.35,
+      "c": 21.26,
+      "f": 49.66,
+      "fi": 8.4,
+      "na": 6.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/173806/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/173806/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "peanutbutter": {
+    "fdcId": 172470,
+    "description": "Peanut butter, smooth style, without salt",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 598,
+      "p": 22.21,
+      "c": 22.31,
+      "f": 51.36,
+      "fi": 5,
+      "na": 17.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/172470/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/172470/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "pear": {
+    "fdcId": 169118,
+    "description": "Pears, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 57,
+      "p": 0.36,
+      "c": 15.23,
+      "f": 0.14,
+      "fi": 3.1,
+      "na": 1.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/169118/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/169118/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "pecorino": {
+    "fdcId": 171249,
+    "description": "Cheese, romano",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 387,
+      "p": 31.8,
+      "c": 3.63,
+      "f": 26.94,
+      "fi": 0,
+      "na": 1433.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/171249/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/171249/nutrients",
+    "method": "Yakın gıda için 100 g karşılaştırma referansı",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "phyllo": {
+    "fdcId": 172791,
+    "description": "Phyllo dough",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 299,
+      "p": 7.1,
+      "c": 52.6,
+      "f": 6,
+      "fi": 1.9,
+      "na": 483.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/172791/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/172791/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "pickledbeet": {
+    "fdcId": 170480,
+    "description": "Beets, pickled, canned, solids and liquids",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 65,
+      "p": 0.8,
+      "c": 16.28,
+      "f": 0.08,
+      "fi": 0.8,
+      "na": 149.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/170480/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/170480/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "pide": {
+    "fdcId": 174915,
+    "description": "Bread, pita, white, enriched",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 275,
+      "p": 9.1,
+      "c": 55.7,
+      "f": 1.2,
+      "fi": 2.2,
+      "na": 536.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/174915/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/174915/nutrients",
+    "method": "Yakın gıda için 100 g karşılaştırma referansı",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "pineapple": {
+    "fdcId": 169124,
+    "description": "Pineapple, raw, all varieties",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 50,
+      "p": 0.54,
+      "c": 13.12,
+      "f": 0.12,
+      "fi": 1.4,
+      "na": 1.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/169124/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/169124/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "pinenut": {
+    "fdcId": 170591,
+    "description": "Nuts, pine nuts, dried",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 673,
+      "p": 13.69,
+      "c": 13.08,
+      "f": 68.37,
+      "fi": 3.7,
+      "na": 2.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/170591/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/170591/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "pintocanned": {
+    "fdcId": 175201,
+    "description": "Beans, pinto, mature seeds, canned, solids and liquids",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 82,
+      "p": 4.6,
+      "c": 15.18,
+      "f": 0.56,
+      "fi": 4.6,
+      "na": 268.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/175201/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/175201/nutrients",
+    "method": "Yakın gıda için 100 g karşılaştırma referansı",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "pistachio": {
+    "fdcId": 2515379,
+    "description": "Nuts, pistachio nuts, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 560.68798,
+      "p": 20.5057,
+      "c": 27.6943,
+      "f": 45.02,
+      "fi": 6.969,
+      "na": 0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/2515379/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/2515379/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "plantain": {
+    "fdcId": 2710817,
+    "description": "Plantains, ripe, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 122.789661,
+      "p": 1.15625,
+      "c": 30.95215,
+      "f": 0.8933,
+      "fi": 2.125,
+      "na": 0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/2710817/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/2710817/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "pomegranateseed": {
+    "fdcId": 169134,
+    "description": "Pomegranates, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 83,
+      "p": 1.67,
+      "c": 18.7,
+      "f": 1.17,
+      "fi": 4,
+      "na": 3.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/169134/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/169134/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "pork": {
+    "fdcId": 167829,
+    "description": "Pork, fresh, loin, center loin (chops), bone-in, separable lean only, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 127,
+      "p": 21.99,
+      "c": 0,
+      "f": 3.71,
+      "fi": 0,
+      "na": 58.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/167829/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/167829/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "porkbelly": {
+    "fdcId": 167812,
+    "description": "Pork, fresh, belly, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 518,
+      "p": 9.34,
+      "c": 0,
+      "f": 53.01,
+      "fi": 0,
+      "na": 32.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/167812/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/167812/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "porkjowl": {
+    "fdcId": 168277,
+    "description": "Pork, cured, bacon, unprepared",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 393,
+      "p": 13.66,
+      "c": 0,
+      "f": 37.13,
+      "fi": 0,
+      "na": 751.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/168277/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/168277/nutrients",
+    "method": "Yakın gıda için 100 g karşılaştırma referansı",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "porkmince": {
+    "fdcId": 167902,
+    "description": "Pork, fresh, ground, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 263,
+      "p": 16.88,
+      "c": 0,
+      "f": 21.19,
+      "fi": 0,
+      "na": 56.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/167902/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/167902/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "porksausage": {
+    "fdcId": 173859,
+    "description": "Sausage, pork, chorizo, link or ground, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 296,
+      "p": 13.63,
+      "c": 3.78,
+      "f": 25.1,
+      "fi": 0,
+      "na": 788.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/173859/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/173859/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "prunes": {
+    "fdcId": 168162,
+    "description": "Plums, dried (prunes), uncooked",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 240,
+      "p": 2.18,
+      "c": 63.88,
+      "f": 0.38,
+      "fi": 7.1,
+      "na": 2.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/168162/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/168162/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "puffpastry": {
+    "fdcId": 172790,
+    "description": "Puff pastry, frozen, ready-to-bake",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 551,
+      "p": 7.3,
+      "c": 45.1,
+      "f": 38.1,
+      "fi": 1.5,
+      "na": 249.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/172790/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/172790/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "pumpkin": {
+    "fdcId": 168448,
+    "description": "Pumpkin, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 26,
+      "p": 1,
+      "c": 6.5,
+      "f": 0.1,
+      "fi": 0.5,
+      "na": 1.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/168448/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/168448/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "quince": {
+    "fdcId": 168163,
+    "description": "Quinces, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 57,
+      "p": 0.4,
+      "c": 15.3,
+      "f": 0.1,
+      "fi": 1.9,
+      "na": 4.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/168163/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/168163/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "rabbit": {
+    "fdcId": 172521,
+    "description": "Game meat, rabbit, domesticated, composite of cuts, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 136,
+      "p": 20.05,
+      "c": 0,
+      "f": 5.55,
+      "fi": 0,
+      "na": 41.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/172521/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/172521/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "radish": {
+    "fdcId": 169276,
+    "description": "Radishes, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 16,
+      "p": 0.68,
+      "c": 3.4,
+      "f": 0.1,
+      "fi": 1.6,
+      "na": 39.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/169276/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/169276/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "raisins": {
+    "fdcId": 168165,
+    "description": "Raisins, dark, seedless",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 299,
+      "p": 3.3,
+      "c": 79.32,
+      "f": 0.25,
+      "fi": 4.5,
+      "na": 26.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/168165/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/168165/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "redlentil": {
+    "fdcId": 172420,
+    "description": "Lentils, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 352,
+      "p": 24.63,
+      "c": 63.35,
+      "f": 1.06,
+      "fi": 10.7,
+      "na": 6.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/172420/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/172420/nutrients",
+    "method": "Yakın gıda için 100 g karşılaştırma referansı",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "redonion": {
+    "fdcId": 170000,
+    "description": "Onions, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 40,
+      "p": 1.1,
+      "c": 9.34,
+      "f": 0.1,
+      "fi": 1.7,
+      "na": 4.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/170000/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/170000/nutrients",
+    "method": "Yakın gıda için 100 g karşılaştırma referansı",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "redpepper": {
+    "fdcId": 170108,
+    "description": "Peppers, sweet, red, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 26,
+      "p": 0.99,
+      "c": 6.03,
+      "f": 0.3,
+      "fi": 2.1,
+      "na": 4.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/170108/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/170108/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "riceflour": {
+    "fdcId": 169714,
+    "description": "Rice flour, white, unenriched",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 366,
+      "p": 5.95,
+      "c": 80.13,
+      "f": 1.42,
+      "fi": 2.4,
+      "na": 0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/169714/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/169714/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "ricenoodle": {
+    "fdcId": 169742,
+    "description": "Rice noodles, dry",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 364,
+      "p": 5.95,
+      "c": 80.18,
+      "f": 0.56,
+      "fi": 1.6,
+      "na": 182.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/169742/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/169742/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "ricotta": {
+    "fdcId": 323444,
+    "description": "Cheese, ricotta, whole milk",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 157,
+      "p": 7.81,
+      "c": 6.86,
+      "f": 11,
+      "fi": 0,
+      "na": 105.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/323444/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/323444/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "risottorice": {
+    "fdcId": 168931,
+    "description": "Rice, white, short-grain, raw, unenriched",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 358,
+      "p": 6.5,
+      "c": 79.15,
+      "f": 0.52,
+      "fi": 0,
+      "na": 1.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/168931/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/168931/nutrients",
+    "method": "Yakın gıda için 100 g karşılaştırma referansı",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "rosemary": {
+    "fdcId": 173473,
+    "description": "Rosemary, fresh",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 131,
+      "p": 3.31,
+      "c": 20.7,
+      "f": 5.86,
+      "fi": 14.1,
+      "na": 26.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/173473/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/173473/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "ryebread": {
+    "fdcId": 172684,
+    "description": "Bread, rye",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 259,
+      "p": 8.5,
+      "c": 48.3,
+      "f": 3.3,
+      "fi": 5.8,
+      "na": 602.8
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/172684/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/172684/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "saffron": {
+    "fdcId": 170934,
+    "description": "Spices, saffron",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 310,
+      "p": 11.43,
+      "c": 65.37,
+      "f": 5.85,
+      "fi": 3.9,
+      "na": 148.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/170934/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/170934/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "sauerkraut": {
+    "fdcId": 169279,
+    "description": "Sauerkraut, canned, solids and liquids",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 19,
+      "p": 0.91,
+      "c": 4.28,
+      "f": 0.14,
+      "fi": 2.9,
+      "na": 661.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/169279/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/169279/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "scallion": {
+    "fdcId": 170005,
+    "description": "Onions, spring or scallions (includes tops and bulb), raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 32,
+      "p": 1.83,
+      "c": 7.34,
+      "f": 0.19,
+      "fi": 2.6,
+      "na": 16.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/170005/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/170005/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "seabass": {
+    "fdcId": 175142,
+    "description": "Fish, sea bass, mixed species, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 97,
+      "p": 18.43,
+      "c": 0,
+      "f": 2,
+      "fi": 0,
+      "na": 68.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/175142/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/175142/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "semolina": {
+    "fdcId": 168933,
+    "description": "Semolina, unenriched",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 360,
+      "p": 12.68,
+      "c": 72.83,
+      "f": 1.05,
+      "fi": 3.9,
+      "na": 1.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/168933/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/168933/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "sesame": {
+    "fdcId": 170150,
+    "description": "Seeds, sesame seeds, whole, dried",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 573,
+      "p": 17.73,
+      "c": 23.45,
+      "f": 49.67,
+      "fi": 11.8,
+      "na": 10.8
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/170150/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/170150/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "sesameoil": {
+    "fdcId": 171016,
+    "description": "Oil, sesame, salad or cooking",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 884,
+      "p": 0,
+      "c": 0,
+      "f": 100,
+      "fi": 0,
+      "na": 0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/171016/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/171016/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "sesamepaste": {
+    "fdcId": 170189,
+    "description": "Seeds, sesame butter, tahini, from roasted and toasted kernels (most common type)",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 595,
+      "p": 17,
+      "c": 21.19,
+      "f": 53.76,
+      "fi": 9.3,
+      "na": 115.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/170189/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/170189/nutrients",
+    "method": "Yakın gıda için 100 g karşılaştırma referansı",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "shallot": {
+    "fdcId": 170499,
+    "description": "Shallots, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 72,
+      "p": 2.5,
+      "c": 16.8,
+      "f": 0.1,
+      "fi": 3.2,
+      "na": 12.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/170499/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/170499/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "shaoxing": {
+    "fdcId": 167723,
+    "description": "Alcoholic beverage, rice (sake)",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 134,
+      "p": 0.5,
+      "c": 5,
+      "f": 0,
+      "fi": 0,
+      "na": 2.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/167723/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/167723/nutrients",
+    "method": "Yakın gıda için 100 g karşılaştırma referansı",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "shiitake": {
+    "fdcId": 169242,
+    "description": "Mushrooms, shiitake, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 34,
+      "p": 2.24,
+      "c": 6.79,
+      "f": 0.49,
+      "fi": 2.5,
+      "na": 9.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/169242/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/169242/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "shrimp": {
+    "fdcId": 174210,
+    "description": "Crustaceans, shrimp, mixed species, raw (may contain additives to retain moisture)",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 71,
+      "p": 13.61,
+      "c": 0.91,
+      "f": 1.01,
+      "fi": 0,
+      "na": 566.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/174210/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/174210/nutrients",
+    "method": "Yakın gıda için 100 g karşılaştırma referansı",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "silkentofu": {
+    "fdcId": 172449,
+    "description": "Tofu, soft, prepared with calcium sulfate and magnesium chloride (nigari)",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 61,
+      "p": 7.17,
+      "c": 1.18,
+      "f": 3.69,
+      "fi": 0.2,
+      "na": 8.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/172449/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/172449/nutrients",
+    "method": "Yakın gıda için 100 g karşılaştırma referansı",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "smokedhaddock": {
+    "fdcId": 174199,
+    "description": "Fish, haddock, smoked",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 116,
+      "p": 25.23,
+      "c": 0,
+      "f": 0.96,
+      "fi": 0,
+      "na": 763.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/174199/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/174199/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "soba": {
+    "fdcId": 168906,
+    "description": "Noodles, japanese, soba, dry",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 336,
+      "p": 14.38,
+      "c": 74.62,
+      "f": 0.71,
+      "fi": 0,
+      "na": 792.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/168906/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/168906/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "sourcream": {
+    "fdcId": 171257,
+    "description": "Cream, sour, cultured",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 198,
+      "p": 2.44,
+      "c": 4.63,
+      "f": 19.35,
+      "fi": 0,
+      "na": 31.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/171257/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/171257/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "soybeansprout": {
+    "fdcId": 169284,
+    "description": "Soybeans, mature seeds, sprouted, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 122,
+      "p": 13.09,
+      "c": 9.57,
+      "f": 6.7,
+      "fi": 1.1,
+      "na": 14.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/169284/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/169284/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "soysauce": {
+    "fdcId": 174277,
+    "description": "Soy sauce made from soy and wheat (shoyu)",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 53,
+      "p": 8.14,
+      "c": 4.93,
+      "f": 0.57,
+      "fi": 0.8,
+      "na": 5493.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/174277/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/174277/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "squid": {
+    "fdcId": 174223,
+    "description": "Mollusks, squid, mixed species, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 92,
+      "p": 15.58,
+      "c": 3.08,
+      "f": 1.38,
+      "fi": 0,
+      "na": 44.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/174223/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/174223/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "stickyrice": {
+    "fdcId": 168883,
+    "description": "Rice, white, glutinous, unenriched, uncooked",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 370,
+      "p": 6.81,
+      "c": 81.68,
+      "f": 0.55,
+      "fi": 2.8,
+      "na": 7.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/168883/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/168883/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "strainedyogurt": {
+    "fdcId": 2259794,
+    "description": "Yogurt, Greek, plain, whole milk",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 94.507135,
+      "p": 8.77888,
+      "c": 4.75402,
+      "f": 4.394,
+      "fi": 0,
+      "na": 33.6
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/2259794/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/2259794/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "strawberry": {
+    "fdcId": 327699,
+    "description": "Strawberries, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 31,
+      "p": 0.64,
+      "c": 7.63,
+      "f": 0.22,
+      "fi": 1.8,
+      "na": 10.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/327699/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/327699/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "strawberryjam": {
+    "fdcId": 169641,
+    "description": "Jams and preserves",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 278,
+      "p": 0.37,
+      "c": 68.86,
+      "f": 0.07,
+      "fi": 1.1,
+      "na": 32.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/169641/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/169641/nutrients",
+    "method": "Yakın gıda için 100 g karşılaştırma referansı",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "sugar": {
+    "fdcId": 334247,
+    "description": "Sugars, granulated",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 385,
+      "p": 0,
+      "c": 99.6,
+      "f": 0.32,
+      "fi": 0,
+      "na": 1.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/334247/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/334247/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "sunfloweroil": {
+    "fdcId": 171025,
+    "description": "Oil, sunflower, linoleic, (approx. 65%)",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 884,
+      "p": 0,
+      "c": 0,
+      "f": 100,
+      "fi": 0,
+      "na": 0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/171025/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/171025/nutrients",
+    "method": "Yakın gıda için 100 g karşılaştırma referansı",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "sushirice": {
+    "fdcId": 168931,
+    "description": "Rice, white, short-grain, raw, unenriched",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 358,
+      "p": 6.5,
+      "c": 79.15,
+      "f": 0.52,
+      "fi": 0,
+      "na": 1.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/168931/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/168931/nutrients",
+    "method": "Yakın gıda için 100 g karşılaştırma referansı",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "sweetpotato": {
+    "fdcId": 168482,
+    "description": "Sweet potato, raw, unprepared",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 86,
+      "p": 1.57,
+      "c": 20.12,
+      "f": 0.05,
+      "fi": 3,
+      "na": 55.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/168482/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/168482/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "syrup": {
+    "fdcId": 168837,
+    "description": "Syrups, corn, light",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 283,
+      "p": 0,
+      "c": 76.79,
+      "f": 0.2,
+      "fi": 0,
+      "na": 62.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/168837/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/168837/nutrients",
+    "method": "Yakın gıda için 100 g karşılaştırma referansı",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "tamarind": {
+    "fdcId": 167763,
+    "description": "Tamarinds, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 239,
+      "p": 2.8,
+      "c": 62.5,
+      "f": 0.6,
+      "fi": 5.1,
+      "na": 28.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/167763/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/167763/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "tapiocastarch": {
+    "fdcId": 169717,
+    "description": "Tapioca, pearl, dry",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 358,
+      "p": 0.19,
+      "c": 88.69,
+      "f": 0.02,
+      "fi": 0.9,
+      "na": 1.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/169717/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/169717/nutrients",
+    "method": "Yakın gıda için 100 g karşılaştırma referansı",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "taro": {
+    "fdcId": 169308,
+    "description": "Taro, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 112,
+      "p": 1.5,
+      "c": 26.46,
+      "f": 0.2,
+      "fi": 4.1,
+      "na": 10.8
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/169308/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/169308/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "teffflour": {
+    "fdcId": 169747,
+    "description": "Teff, uncooked",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 367,
+      "p": 13.3,
+      "c": 73.13,
+      "f": 2.38,
+      "fi": 8,
+      "na": 12.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/169747/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/169747/nutrients",
+    "method": "Yakın gıda için 100 g karşılaştırma referansı",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "thyme": {
+    "fdcId": 173470,
+    "description": "Thyme, fresh",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 101,
+      "p": 5.56,
+      "c": 24.45,
+      "f": 1.68,
+      "fi": 14,
+      "na": 9.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/173470/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/173470/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "tofu": {
+    "fdcId": 172475,
+    "description": "Tofu, raw, firm, prepared with calcium sulfate",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 144,
+      "p": 17.27,
+      "c": 2.78,
+      "f": 8.72,
+      "fi": 2.3,
+      "na": 14.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/172475/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/172475/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "tofupouch": {
+    "fdcId": 172451,
+    "description": "Tofu, fried",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 270,
+      "p": 18.82,
+      "c": 8.86,
+      "f": 20.18,
+      "fi": 3.9,
+      "na": 16.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/172451/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/172451/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "tomatillo": {
+    "fdcId": 168566,
+    "description": "Tomatillos, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 32,
+      "p": 0.96,
+      "c": 5.84,
+      "f": 1.02,
+      "fi": 1.9,
+      "na": 1.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/168566/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/168566/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "toordal": {
+    "fdcId": 172436,
+    "description": "Pigeon peas (red gram), mature seeds, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 343,
+      "p": 21.7,
+      "c": 62.78,
+      "f": 1.49,
+      "fi": 15,
+      "na": 17.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/172436/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/172436/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "tripe": {
+    "fdcId": 170599,
+    "description": "Beef, variety meats and by-products, tripe, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 85,
+      "p": 12.07,
+      "c": 0,
+      "f": 3.69,
+      "fi": 0,
+      "na": 97.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/170599/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/170599/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "turmeric": {
+    "fdcId": 172231,
+    "description": "Spices, turmeric, ground",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 312,
+      "p": 9.68,
+      "c": 67.14,
+      "f": 3.25,
+      "fi": 22.7,
+      "na": 27.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/172231/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/172231/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "turnip": {
+    "fdcId": 2747674,
+    "description": "Turnips, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 33.9816,
+      "p": 0.953125,
+      "c": 7.274975,
+      "f": 0.1188,
+      "fi": 1.915,
+      "na": 12.8
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/2747674/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/2747674/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "urad": {
+    "fdcId": 174259,
+    "description": "Mungo beans, mature seeds, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 341,
+      "p": 25.21,
+      "c": 58.99,
+      "f": 1.64,
+      "fi": 18.3,
+      "na": 38.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/174259/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/174259/nutrients",
+    "method": "Yakın gıda için 100 g karşılaştırma referansı",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "vanilla": {
+    "fdcId": 173471,
+    "description": "Vanilla extract",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 288,
+      "p": 0.06,
+      "c": 12.65,
+      "f": 0.06,
+      "fi": 0,
+      "na": 9.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/173471/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/173471/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "vealshank": {
+    "fdcId": 172568,
+    "description": "Veal, shank (fore and hind), separable lean and fat, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 113,
+      "p": 19.15,
+      "c": 0,
+      "f": 3.48,
+      "fi": 0,
+      "na": 84.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/172568/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/172568/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "vealsteak": {
+    "fdcId": 175269,
+    "description": "Veal, leg (top round), separable lean only, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 107,
+      "p": 21.28,
+      "c": 0,
+      "f": 1.76,
+      "fi": 0,
+      "na": 64.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/175269/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/175269/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "vinegar": {
+    "fdcId": 172240,
+    "description": "Vinegar, red wine",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 19,
+      "p": 0.04,
+      "c": 0.27,
+      "f": 0,
+      "fi": 0,
+      "na": 8.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/172240/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/172240/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "vineleaf": {
+    "fdcId": 169393,
+    "description": "Grape leaves, canned",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 69,
+      "p": 4.27,
+      "c": 11.71,
+      "f": 1.97,
+      "fi": 9.9,
+      "na": 2853.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/169393/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/169393/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "wheatberries": {
+    "fdcId": 168890,
+    "description": "Wheat, hard red winter",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 327,
+      "p": 12.61,
+      "c": 71.18,
+      "f": 1.54,
+      "fi": 12.2,
+      "na": 2.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/168890/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/168890/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "whitebeancanned": {
+    "fdcId": 175204,
+    "description": "Beans, white, mature seeds, canned",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 114,
+      "p": 7.26,
+      "c": 21.2,
+      "f": 0.29,
+      "fi": 4.8,
+      "na": 340.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/175204/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/175204/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "whitebread": {
+    "fdcId": 325871,
+    "description": "Bread, white, commercially prepared",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 270,
+      "p": 9.43,
+      "c": 49.2,
+      "f": 3.59,
+      "fi": 2.3,
+      "na": 477.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/325871/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/325871/nutrients",
+    "method": "Yakın gıda için 100 g karşılaştırma referansı",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "whiteflour": {
+    "fdcId": 168894,
+    "description": "Wheat flour, white, all-purpose, enriched, bleached",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 364,
+      "p": 10.33,
+      "c": 76.31,
+      "f": 0.98,
+      "fi": 2.7,
+      "na": 2.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/168894/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/168894/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "whitepepper": {
+    "fdcId": 170933,
+    "description": "Spices, pepper, white",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 296,
+      "p": 10.4,
+      "c": 68.61,
+      "f": 2.12,
+      "fi": 26.2,
+      "na": 5.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/170933/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/170933/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "wine": {
+    "fdcId": 173190,
+    "description": "Alcoholic beverage, wine, table, red",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 85,
+      "p": 0.07,
+      "c": 2.61,
+      "f": 0,
+      "fi": 0,
+      "na": 4.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/173190/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/173190/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "wontonwrapper": {
+    "fdcId": 172802,
+    "description": "Wonton wrappers (includes egg roll wrappers)",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 291,
+      "p": 9.8,
+      "c": 57.9,
+      "f": 1.5,
+      "fi": 1.8,
+      "na": 572.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/172802/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/172802/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "worcestershire": {
+    "fdcId": 171610,
+    "description": "Sauce, worcestershire",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 77,
+      "p": 0,
+      "c": 19.17,
+      "f": 0,
+      "fi": 0,
+      "na": 1300.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/171610/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/171610/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "yeast": {
+    "fdcId": 175043,
+    "description": "Leavening agents, yeast, baker's, active dry",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 325,
+      "p": 40.44,
+      "c": 41.22,
+      "f": 7.61,
+      "fi": 26.9,
+      "na": 51.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/175043/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/175043/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
+  },
+  "yellowpeas": {
+    "fdcId": 172428,
+    "description": "Peas, green, split, mature seeds, raw",
+    "dataType": "USDA FoodData Central",
+    "values": {
+      "k": 364,
+      "p": 23.12,
+      "c": 61.63,
+      "f": 3.89,
+      "fi": 22.2,
+      "na": 5.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/172428/nutrients",
+    "official": "https://fdc.nal.usda.gov/food-details/172428/nutrients",
+    "method": "FoodData Central derlemesinden alınan 100 g değerleri",
+    "dataset": "https://raw.githubusercontent.com/selfhostit/food/f9122b7b9e9a/data/usda.json.gz"
   }
 }

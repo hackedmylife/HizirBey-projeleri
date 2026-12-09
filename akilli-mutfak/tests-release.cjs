@@ -1,7 +1,7 @@
 const fs=require('fs'),vm=require('vm'),assert=require('node:assert/strict');let ctx=vm.createContext({console});let src=['data','engine','integration'].map(n=>fs.readFileSync(n+'.js','utf8')).join('\n')+'\n'+fs.readFileSync('release.js','utf8').split('const previousValidate04=')[0];vm.runInContext(src+'\nglobalThis.T={blank,localDate,datePlus,parseFdcBatch,receiptDraft,receiptCommit,syncDecision,moveMealInState,offer,NUTRIENT_IDS,FDC_QUERIES,FOODS}',ctx);let {blank,localDate,datePlus,parseFdcBatch,receiptDraft,receiptCommit,syncDecision,moveMealInState,offer,NUTRIENT_IDS,FDC_QUERIES,FOODS}=ctx.T;
 function test(n,f){f();console.log('PASS '+n)}
 let raw={fdcId:123,description:'test fixture',dataType:'SR Legacy',foodNutrients:Object.values(NUTRIENT_IDS).map(([id,unitName])=>({nutrient:{id,unitName},amount:0}))};
-test('41 search hints cover all food codes',()=>assert.equal(Object.keys(FDC_QUERIES).sort().join(),Object.keys(FOODS).sort().join()));
+test('Search hints cover all food codes',()=>assert.equal(Object.keys(FDC_QUERIES).sort().join(),Object.keys(FOODS).sort().join()));
 test('batch FDC unique valid rows',()=>assert.equal(parseFdcBatch([{food:'egg',record:raw}])[0].record.fdcId,123));
 test('batch duplicate rejected',()=>assert.throws(()=>parseFdcBatch([{food:'egg',record:raw},{food:'egg',record:raw}])));
 test('receipt missing fields remain missing',()=>{let r=receiptDraft({total:'200',date:'2026-02-31',items:[{name:'X',amount:null}]});assert.equal(r.total,null);assert.equal(r.date,'');assert.equal(r.items[0].amount,null);});

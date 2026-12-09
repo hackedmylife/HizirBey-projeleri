@@ -1,5 +1,6 @@
 'use strict';
 const {createHash, createPublicKey, randomBytes, timingSafeEqual, verify} = require('node:crypto');
+const {DRIVE_SCOPE} = require('./features.cjs');
 const consumerTenant = '9188040d-6c67-4c5b-b112-36a304b66dad';
 const microsoftBase = 'https://login.microsoftonline.com/consumers';
 const providers = {
@@ -93,6 +94,11 @@ function createAccounts({origin, env, request = fetch}) {
       scope: 'openid email profile', prompt: 'select_account', state, nonce,
       code_challenge: challenge(verifier), code_challenge_method: 'S256',
     });
+    if (provider === 'google' && env.HIZIR_DRIVE_ENABLED === '1') {
+      url.searchParams.set('scope', 'openid email profile ' + DRIVE_SCOPE);
+      url.searchParams.set('access_type', 'offline');
+      url.searchParams.set('include_granted_scopes', 'true');
+    }
     return url.href;
   }
 
@@ -109,13 +115,18 @@ function createAccounts({origin, env, request = fetch}) {
         body: new URLSearchParams({client_id: config.clientId, client_secret: config.secret,
           redirect_uri: redirectUri(provider), code, grant_type: 'authorization_code', code_verifier: state.verifier})});
       if (!token.ok) throw Error('Belirteç alınamadı.');
-      const {id_token} = await token.json();
+      const {id_token,access_token,refresh_token,scope,expires_in} = await token.json();
       const response = await request(config.keys, options);
       if (!response.ok) throw Error('İmza anahtarı alınamadı.');
       const {sub, ...account} = assertToken(id_token, (await response.json()).keys, config, config.clientId, state.nonce);
       const storageId = challenge(JSON.stringify([provider, config.clientId, sub]));
       const sessionId = random();
-      store(sessions, sessionId, {account: {...account, provider, storageId}, mobile: !!ticket}, 28800000);
+      const drive = provider === 'google' && env.HIZIR_DRIVE_ENABLED === '1'
+        && scope?.split(/\s+/).includes(DRIVE_SCOPE) && typeof access_token === 'string'
+        ? {access:access_token, refresh:typeof refresh_token==='string'?refresh_token:'',
+           expires:Date.now()+Math.min(Number(expires_in)||3600,7200)*1000}
+        : null;
+      store(sessions, sessionId, {account: {...account, provider, storageId}, mobile: !!ticket, drive}, 28800000);
       if (ticket) Object.assign(ticket, {status: 'ready', sessionId});
       return {mobile: !!ticket, sessionId};
     } catch (error) {
@@ -136,11 +147,36 @@ function createAccounts({origin, env, request = fetch}) {
     const id = mobile ? /^Bearer ([\w-]{43})$/.exec(req.headers.authorization || '')?.[1]
       : readCookie(req, 'hizir_session');
     const value = get(sessions, id);
-    if (value && value.mobile === mobile) return {id, account: value.account};
+    if (value && value.mobile === mobile) return {id, account: value.account, drive:!!value.drive};
+  }
+
+  async function driveToken(id) {
+    const login = get(sessions,id)?.drive;
+    if (!login) return '';
+    if (login.expires > Date.now()+10000) return login.access;
+    if (!login.refresh) return '';
+    if (!login.pending) {
+      login.pending = (async ()=>{
+        try {
+          const google = configured.google;
+          const reply = await request(google.token,{method:'POST',redirect:'error',signal:AbortSignal.timeout(15000),
+            body:new URLSearchParams({client_id:google.clientId,client_secret:google.secret,
+              refresh_token:login.refresh,grant_type:'refresh_token'})});
+          if (!reply.ok) return '';
+          const data = await reply.json();
+          if (typeof data.access_token !== 'string') return '';
+          login.access = data.access_token;
+          login.expires = Date.now()+Math.min(Number(data.expires_in)||3600,7200)*1000;
+          return login.access;
+        } catch { return ''; }
+        finally { login.pending = null; }
+      })();
+    }
+    return login.pending;
   }
 
   return {providerIds, prepare, start, complete, claim, cookie, readCookie, session,
-    logout: id => sessions.delete(id)};
+    driveToken, logout: id => sessions.delete(id)};
 }
 
 module.exports = {createAccounts, assertToken, providers, random};

@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "package": "com.hizir.mutfak",
-  "versionName": "0.5.5",
-  "versionCode": 10,
-  "apk": "paketler/Hizir-Bey-Akilli-Mutfak-v0.5.5-debug.apk",
-  "sha256": "dcf33452d76ad7da032c3ffc87b6d64ebc6abd4524bf35a539f4243fec9e1845",
+  "versionName": "0.5.6",
+  "versionCode": 11,
+  "apk": "paketler/Hizir-Bey-Akilli-Mutfak-v0.5.6-debug.apk",
+  "sha256": "6da78308d61deabbd74440530b69a4ea56205da5c15cf79e8ffe31b16e528f98",
   "signerSha256": "5275b2299239cbc4effd6e5e8a37e73273405cd0dee0c9d7b8f180e7e39f5a5d"
 }
