@@ -41,6 +41,7 @@ def main():
                 calls = []
                 sign_in_routes = []
                 active_account = {"name":"Deneme Hesabı","provider":"google","storageId":"A"*43}
+                available_providers = ["google", "microsoft"]
                 offline = False
 
                 def mock(route):
@@ -58,7 +59,7 @@ def main():
                         if offline:
                             return route.abort()
                         return route.fulfill(json={
-                            "providers": ["google", "microsoft"],
+                            "providers": available_providers,
                             "account": active_account,
                             "stores": [
                                 {"id": "getir", "label": "Getir", "home": "https://getir.com/", "quotes": True, "cart": True},
@@ -166,6 +167,14 @@ def main():
                     active_account = None
                     page.evaluate("refreshAccount()")
                 print("PASS sunucu adresi alanı olmadan iki doğrudan giriş düğmesi ve örnek yönlendirme")
+
+                available_providers = ["google"]
+                page.evaluate("refreshAccount()")
+                expected_routes = sign_in_routes.copy()
+                page.get_by_role("button", name="Outlook ile giriş yap", exact=True).click()
+                page.get_by_text("Outlook girişi sunucuda henüz etkinleştirilmedi.", exact=False).wait_for()
+                assert sign_in_routes == expected_routes
+                print("PASS Outlook sunucuda kapalıyken hesap ekranı doğru durum mesajını gösteriyor")
 
                 page.evaluate("""() => {
                     s.prices = shopping(s).filter(row => row.missing > 0).map(row => ({

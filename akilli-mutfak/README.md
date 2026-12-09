@@ -1,7 +1,7 @@
-# Hızır Bey Akıllı Mutfak v0.5.4
+# Hızır Bey Akıllı Mutfak v0.5.5
 
 ## Kurulum
-- `Hizir-Bey-Akilli-Mutfak-v0.5.4.html` Chrome/Edge ile açılabilir. Temel tarif, plan, stok ve alışveriş işlemleri çevrim dışıdır. Eski sürümde Profil > Yedek indir, yenide geri yükle. Tarayıcı ve dosya yolu değiştiğinde otomatik aktarım olmayabilir.
+- `Hizir-Bey-Akilli-Mutfak-v0.5.5.html` Chrome/Edge ile açılabilir. Temel tarif, plan, stok ve alışveriş işlemleri çevrim dışıdır. Eski sürümde Profil > Yedek indir, yenide geri yükle. Tarayıcı ve dosya yolu değiştiğinde otomatik aktarım olmayabilir.
 - PWA: HTTPS ile `index.html` ve bağlı web varlıklarını yayınla; `BASLAT.bat` Windows'ta Node.js 20+ ile uygulamayı açar. Özel sunucu ve Android kaynaklarını açık statik sunucuya koyma.
 - 104 tarif ve 41 gıda. Tarifler editoryal olarak hazırlanmıştır, mutfak/diyetisyen testi yapılmamıştır. 41 gıda için kaynak bağlantılı besin referansları uygulamaya dahildir. Çocuklar, gebelik veya tıbbi diyetler için otomatik hedef kullanılmaz.
 
@@ -15,7 +15,7 @@ https://marketfiyati.org.tr/ resmi kullanıcı sitesi; yetkili otomatik API eri�
 Anahtarlar sekme belleğindedir, yedeklenmez. Aktif model kimliklerini sağlayıcı panelinden gir. Metin yedek sağlayıcıları yalnız açık onayla eklenir; 429/5xx durumunda sırayla denenir. Fotoğraf gönderimi otomatik olarak başka sağlayıcıya yapılmaz. Gemini stok taslağı sadece gıda kodlarını kabul eder. Miktar ve tarih kullanıcıdan, seçilen satırlar kullanıcı onayından gelir. Fotoğraf analizi yanlış olabilir. Tabak analizi tahmini metin önerisidir. Market & bütçe bölümünde fiş fotoğrafı onaylanabilir harcama taslağına dönüştürülür; onaylanmış toplam harcama olarak kaydedilir. Canlı sağlayıcı bağlantısı/kota, kamera ve CORS test edilmemiştir.
 
 ## Android (iOS kapsam dışı)
-`android/` Gradle projesi: minSdk 26 (Android 8), target/compile 35, Java 17, AGP 8.7.3, Gradle 8.9, AndroidX WebKit. Android Studio'da android klasörünü aç, SDK Platform 35 yükle, Gradle 8.9 kullan; Build > Build APK(s). Komut: `gradle -p android assembleDebug`. APK beklenen yol `android/app/build/outputs/apk/debug/app-debug.apk`. Alternatif: bütün proje kökünü kendi GitHub depona yükle, Actions > Android debug APK > Run workflow, başarılı olursa artifact indir. Workflow bu ortamda çalıştırılmadı. v0.5.4 debug APK derlendi. Fiziksel telefon doğrulaması ayrı yapılır. WebViewAssetLoader HTTPS kökenli yerel varlıklar, dosya erişimi kapalı, karışık içerik kapalı, dış HTTPS bağlantıları tarayıcıya gider. Fotoğraf/dosya seçici, cihazda barkod okuma ve Türkçe seslendirme var; Android JSON yedeği için kökene kısıtlanmış WebMessageListener ve ACTION_CREATE_DOCUMENT eklendi. Doğrudan kamera yakalama, yedek dosya dışa aktarımı ve sesli anlatım Android cihazında doğrulanmadı. WebView güncel olmalı. Debug APK üretim mağaza imzası değildir.
+`android/` Gradle projesi: minSdk 26 (Android 8), target/compile 35, Java 17, AGP 8.7.3, Gradle 8.9, AndroidX WebKit. Android Studio'da android klasörünü aç, SDK Platform 35 yükle, Gradle 8.9 kullan; Build > Build APK(s). Komut: `gradle -p android assembleDebug`. APK beklenen yol `android/app/build/outputs/apk/debug/app-debug.apk`. Alternatif: bütün proje kökünü kendi GitHub depona yükle, Actions > Android debug APK > Run workflow, başarılı olursa artifact indir. Workflow bu ortamda çalıştırılmadı. v0.5.5 debug APK derlendi. Fiziksel telefon doğrulaması ayrı yapılır. WebViewAssetLoader HTTPS kökenli yerel varlıklar, dosya erişimi kapalı, karışık içerik kapalı, dış HTTPS bağlantıları tarayıcıya gider. Fotoğraf/dosya seçici, cihazda barkod okuma ve Türkçe seslendirme var; Android JSON yedeği için kökene kısıtlanmış WebMessageListener ve ACTION_CREATE_DOCUMENT eklendi. Doğrudan kamera yakalama, yedek dosya dışa aktarımı ve sesli anlatım Android cihazında doğrulanmadı. WebView güncel olmalı. Debug APK üretim mağaza imzası değildir.
 
 ## Özel aile sunucusu
 `server/server.cjs`, Node 20+ ile tek aile için bir örnek sunucu; kurulum yapılmış değildir. Yalnız loopback dinler, TLS reverse proxy (HTTPS) ve erişim kontrolü şarttır. `HIZIR_TOKEN` en az 32 karakter rastgele gizli anahtar (örn. `node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"`), `HIZIR_STATE` özel dosya yolu, `HIZIR_ORIGINS` virgülle ayrılmış izinli HTTPS kökenleri (Android varsayılanı https://appassets.androidplatform.net), `PORT` varsayılan 8787. Node sürecini `node server/server.cjs` ile başlat. Sunucu JSON dosyasını web kökünün dışında tut. TLS proxy üzerinden sadece `/api/sync` ve `/api/ai` uçlarını yayınla, loglarda Authorization saklama. Rate limit tek proxy IP'ye göre kaba sınırlamadır; üretim için ayrıca proxy limitleri, yedekleme, kullanıcı kimliği ve yetkilendirme gerekir. Tek aile, tek sunucu süreci içindir. Sunucu anahtarı aile üyelerine yetki verir; güçlü ve farklı şifreleme parolası kullan. PBKDF2 (600000 SHA-256) + AES-GCM, rastgele salt/IV ile istemcide şifrelenir. Sunucu şifreli blob ve revizyon tutar. Önce Sunucudan al (boş sunucuda rev=0), sonra gönder. Çakışmada 409; otomatik birleşim yok, geri yükleme mevcut veriyi değiştirir. v0.4 ile açık izinli oturum içi 30 saniyelik otomatik eşitleme eklendi. İki taraf da değiştiğinde durur; sunucuya ilk bağlanırken farklı yedeği yüklemek için ayrıca onay istenir. Parola ve erişim anahtarı yalnız oturum belleğindedir. Uygulama kapalıyken eşitleme yapılmaz. Parolayı unutursan veri geri getirilemez. Aile üyeleri kişisel verilerini paylaşmaya razı olmalı. Tarayıcıda file:// veya izin verilmeyen origin üzerinden CORS engellenebilir; HTTPS PWA veya Android kullan. Canlı HTTPS ve iki fiziksel cihaz testi yapılmadı.
@@ -45,7 +45,7 @@ Sepet doğrulamaları için [v0.5.2 test kaydına](TEST-V52.md) bak. `TEST-SONUC
 - Testler: `node tests-release.cjs`, `python browser_release.py`, önceki testler. Tarayıcı normal navigasyonu ortam politikası nedeniyle engellendi; izole DOM ve taklit depolama kullanıldı.
 - Kaynak: https://developer.android.com/reference/androidx/webkit/WebViewCompat
 
-## v0.5.4 değişiklikleri
+## v0.5 sürüm geçmişi
 
 - Profil & ayarlar bölümünde Açık, Koyu ve Sistem renk modları seçilebilir.
 - v4 tariflerinin kimlikleri korunarak sekiz tarif eklendi.
@@ -61,3 +61,5 @@ Sepet doğrulamaları için [v0.5.2 test kaydına](TEST-V52.md) bak. `TEST-SONUC
 - v0.5.3’te GitHub üzerinden [ADB güncelleme kanalı](deploy/README.md) eklendi.
 
 - v0.5.4’te Hesap ekranına doğrudan Gmail ve Outlook düğmeleri eklendi. Canlı giriş için [sağlayıcı kurulumuna](BAGLANTILAR.md) bak.
+
+- v0.5.5’te Android uygulaması yayınlanan HTTPS hesap sunucusuna bağlanır. Hesap ekranı sunucuda etkinleştirilmemiş sağlayıcıyı belirtir.

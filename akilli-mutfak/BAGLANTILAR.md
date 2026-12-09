@@ -1,6 +1,8 @@
-# Hızır Bey v0.5.4 bağlantı kurulumu
+# Hızır Bey v0.5.5 bağlantı kurulumu
 
 ## Web ve Android
+
+Yayınlanan web ve Android sürümü aynı hesap sunucusunu kullanır. Gmail girişinin web oturumu doğrulandı. Outlook için Microsoft Entra uygulama kaydı ve sunucu değişkenleri gerekiyor. [Hızır Bey web uygulaması](https://hizir-bey-akilli-mutfak.onrender.com/)
 
 `node server/web.cjs` uygulamayı varsayılan olarak http://localhost:8000 adresinde açar. Android ve internet üzerinden giriş için bu servisi tek bir HTTPS kökeninde, TLS sonlandıran bir ters vekil arkasında yayınla. `HIZIR_PUBLIC_ORIGIN` değişkenine tarayıcı ve telefonun ulaşabildiği adresi yaz. Örneğin `https://mutfak.example`. `HIZIR_WEB_PORT` Node sürecinin yerel portunu belirler ve varsayılanı `8000` olur. Hesap ve market arabirimi aynı kökende çalışır. Android sürümünü derlemeden önce connected.js dosyasındaki embeddedAndroidAccountOrigin değerine aynı HTTPS adresini yaz. Hesap ekranında sunucu adresi alanı yoktur. Gmail ve Outlook düğmeleri sağlayıcının girişini sistem tarayıcısında açar.
 

@@ -15,6 +15,7 @@ import android.webkit.WebView;
 import com.google.zxing.BarcodeFormat;
 import com.google.zxing.MultiFormatWriter;
 import com.google.zxing.common.BitMatrix;
+import org.json.JSONObject;
 
 import java.io.File;
 import java.io.FileOutputStream;
@@ -26,10 +27,12 @@ import java.util.concurrent.atomic.AtomicReference;
 public final class HizirSmoke extends Instrumentation {
     private Activity activity;
     private WebView web;
+    private String expectedAccountProvider;
     private final StringBuilder notes = new StringBuilder();
 
     @Override public void onCreate(Bundle arguments) {
         super.onCreate(arguments);
+        if (arguments != null) expectedAccountProvider = arguments.getString("expectedAccountProvider");
         start();
     }
 
@@ -80,7 +83,11 @@ public final class HizirSmoke extends Instrumentation {
     }
 
     private void waitFor(String expression) throws Exception {
-        long end = SystemClock.elapsedRealtime() + 7000;
+        waitFor(expression, 7000);
+    }
+
+    private void waitFor(String expression, long timeoutMs) throws Exception {
+        long end = SystemClock.elapsedRealtime() + timeoutMs;
         do {
             if ("true".equals(evaluate(expression))) return;
             SystemClock.sleep(120);
@@ -119,6 +126,10 @@ public final class HizirSmoke extends Instrumentation {
                 + ".some(b => b.textContent === 'Gmail ile giriş yap') && [...document.querySelectorAll('button')]"
                 + ".some(b => b.textContent === 'Outlook ile giriş yap')");
         notes.append("PASS Android shows direct Gmail and Outlook buttons without a server address field\n");
+        if (expectedAccountProvider != null) {
+            waitFor("connectionReady && connected.providers.includes(" + JSONObject.quote(expectedAccountProvider) + ")", 60000);
+            notes.append("PASS Android reaches the account server and finds the expected provider\n");
+        }
     }
 
     private void verifyBarcodeDecoder() throws Exception {

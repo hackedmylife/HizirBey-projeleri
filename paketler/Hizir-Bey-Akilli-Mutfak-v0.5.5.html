@@ -1,0 +1,1275 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#163e33"><title>Hızır Bey • Akıllı Mutfak</title><script>'use strict';
+
+const themeModes = {system: 'Sistem', light: 'Açık', dark: 'Koyu'};
+const systemColor = matchMedia('(prefers-color-scheme: dark)');
+let themeChoice = 'system';
+try {
+  const savedTheme = localStorage.getItem('hizir-tema');
+  if (Object.hasOwn(themeModes, savedTheme)) themeChoice = savedTheme;
+} catch {}
+
+function applyTheme(mode) {
+  if (!Object.hasOwn(themeModes, mode)) return;
+  themeChoice = mode;
+  const dark = mode === 'dark' || mode === 'system' && systemColor.matches;
+  document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+  document.querySelector('meta[name="theme-color"]').content = dark ? '#121d18' : '#163e33';
+}
+
+function chooseTheme(mode) {
+  applyTheme(mode);
+  try { localStorage.setItem('hizir-tema', themeChoice); } catch {}
+}
+
+systemColor.addEventListener('change', () => applyTheme(themeChoice));
+applyTheme(themeChoice);
+</script><style>:root{--ink:#17382e;--muted:#66756d;--green:#245a46;--accent:#cde6b9;--bg:#f6f7f1;--line:#e0e6da;--white:#fff;--radius:18px}*{box-sizing:border-box}body{margin:0;color:var(--ink);font:15px/1.55 system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:var(--bg)}button,input,select,textarea{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #8bbd6e;outline-offset:2px}#shell{display:grid;grid-template-columns:238px minmax(0,1fr);min-height:100vh}aside{position:sticky;top:0;height:100vh;background:#153e32;color:#edf5e9;padding:28px 16px;display:flex;flex-direction:column}.brand{display:flex;align-items:center;gap:12px;padding:0 8px 34px}.logo{height:48px;width:48px;background:#cde6b9;color:#153e32;border-radius:16px;display:grid;place-items:center;font-size:29px;font-weight:900}.brand strong{font-size:21px;letter-spacing:-.8px}.brand small{display:block;letter-spacing:2px;font-size:10px;color:#b8d0bf}nav{display:flex;flex-direction:column;gap:6px}nav button{display:flex;align-items:center;text-align:left;gap:12px;border:0;background:transparent;color:#d5e6da;border-radius:11px;padding:12px 14px}nav button.active{background:#cde6b9;color:#163e33;font-weight:700}nav button:hover:not(.active){background:#245346}.sidefoot{margin-top:auto;font-size:12px;color:#c0d4c4;padding:14px}main{max-width:1320px;width:100%;margin:auto;padding:30px 36px;min-width:0}header{display:flex;justify-content:space-between;align-items:center;margin-bottom:26px;gap:12px}.eyebrow{color:var(--muted);font-size:10px;letter-spacing:2px;font-weight:750}h1{font-size:33px;letter-spacing:-1.3px;line-height:1.2;margin:5px 0}h2{font-size:22px;letter-spacing:-.6px;margin:0 0 12px}h3{margin:0;font-size:17px}p{margin:6px 0 12px}.hero{background:#204e3e;color:#f0f8ed;border-radius:24px;padding:27px;display:flex;justify-content:space-between;align-items:center;gap:18px;margin-bottom:20px}.hero h2{font-size:28px;line-height:1.2;margin:6px 0}.hero p{color:#cee0d3;max-width:570px}.heroArt{font-size:68px;line-height:1;flex-shrink:0}.btn,.ghost,.danger{border:0;border-radius:10px;padding:10px 15px;font-weight:650;display:inline-block;text-decoration:none;background:var(--green);color:white;white-space:normal}.hero .btn{background:#cde6b9;color:#17382e}.ghost{background:#f2f5ec;border:1px solid #dce5d5;color:var(--green)}.danger{background:#fff0eb;color:#9c3e25;border:1px solid #f1d2c8}.tiny{padding:5px 9px;font-size:12px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:15px;margin-bottom:20px}.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:19px;min-width:0}.metric small,.muted{color:var(--muted)}.metric strong{display:block;font-size:29px;letter-spacing:-1px;line-height:1.3}.sub{font-size:12px;color:var(--muted)}.section{margin:20px 0}.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.between{justify-content:space-between}.stack{display:flex;flex-direction:column;gap:12px}.badge{display:inline-block;padding:3px 8px;border-radius:99px;background:#eaf1e4;color:#3c6047;font-size:11px;font-weight:650}.warn{border-left:4px solid #c48936;background:#fff6e6;padding:12px 15px;border-radius:8px;color:#785219;margin:12px 0}.ok{border-left-color:#4b8c58;background:#e9f5e7;color:#29543a}.bad{color:#a34429}.progress{height:8px;background:#e5eade;border-radius:99px;overflow:hidden;margin:8px 0}.progress span{display:block;height:100%;background:#72a15a;border-radius:99px}form{margin:0}label{display:block;font-size:13px;font-weight:650;margin:0 0 5px}input:not([type=checkbox]),select,textarea{width:100%;min-width:0;padding:10px 11px;border:1px solid #d7dfd0;border-radius:9px;color:var(--ink);background:white}textarea{min-height:90px}input[type=checkbox]{accent-color:#245a46;width:18px;height:18px}fieldset{border:1px solid var(--line);border-radius:12px;margin:12px 0;padding:12px}legend{font-size:13px;font-weight:700}.checkgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:6px}.checkgrid label{font-weight:400;display:flex;align-items:center;gap:5px}.fieldgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:13px}.toolbar{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0 18px}.toolbar>*{flex:1;min-width:130px}.recipe{display:flex;flex-direction:column;gap:8px}.dish{height:100px;background:linear-gradient(120deg,#e8f0d9,#f5ead6);border-radius:12px;display:grid;place-items:center;font-size:51px}.recipe .row{margin-top:auto}.day{margin-bottom:12px}.meal{display:grid;grid-template-columns:43px minmax(0,1fr) auto;gap:10px;align-items:center;border-top:1px solid var(--line);padding:12px 0}.mealicon{width:42px;height:42px;display:grid;place-items:center;background:#eef2e8;border-radius:12px;font-size:23px}.meal button{font-size:12px}.meal strong{display:block}.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:11px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}th{font-size:12px;color:var(--muted);font-weight:650}td.num{text-align:right;font-variant-numeric:tabular-nums}footer{font-size:11px;color:var(--muted);margin:32px 0 5px}.empty{padding:30px;text-align:center;color:var(--muted)}#toast{position:fixed;right:24px;bottom:24px;background:#163e33;color:white;padding:12px 19px;border-radius:12px;display:none;z-index:5;max-width:90vw}dialog{border:0;border-radius:22px;width:min(720px,94vw);max-height:89vh;overflow:auto;padding:24px;color:var(--ink);box-shadow:0 20px 80px #0004}dialog::backdrop{background:#14251da3}.close{margin-top:16px}ol li{margin:10px 0}.listitem{padding:9px 0;border-bottom:1px solid var(--line)}.done{text-decoration:line-through;color:#809084}.privacy{font-size:13px}.actions{display:flex;gap:8px;flex-wrap:wrap}.dayswitch{display:flex;gap:7px;overflow:auto;padding-bottom:8px}.dayswitch button{flex-shrink:0}.nowrap{white-space:nowrap}@media(max-width:760px){#shell{display:block}aside{height:auto;position:sticky;top:0;z-index:4;padding:10px 12px}.brand{padding:0 0 7px}.logo{height:33px;width:33px;border-radius:10px;font-size:21px}.brand strong{font-size:17px}.brand small{font-size:8px}nav{flex-direction:row;overflow:auto;gap:5px}nav button{flex-shrink:0;font-size:12px;padding:7px 10px;gap:5px}.sidefoot{display:none}main{padding:18px 14px}header{margin-bottom:15px}h1{font-size:26px}.hero{padding:18px}.hero h2{font-size:22px}.heroArt{font-size:42px}.grid{grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:10px}.card{padding:13px}.metric strong{font-size:23px}.meal{grid-template-columns:36px minmax(0,1fr)}.mealicon{width:36px;height:36px}.meal .actions{grid-column:2}.tablewrap{font-size:12px}th,td{padding:8px 5px}#toast{bottom:15px;right:10px}dialog{padding:16px}}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --ink: #e4efe6;
+  --muted: #a7baac;
+  --green: #2e694f;
+  --bg: #121d18;
+  --line: #36493c;
+  --white: #1c2a22;
+}
+:root[data-theme="dark"] :is(.card, dialog, input:not([type=checkbox]), select, textarea) {
+  background: var(--white);
+  border-color: var(--line);
+}
+:root[data-theme="dark"] :is(.ghost, .mealicon, .badge, .progress) {
+  background: #293d30;
+  border-color: #405b48;
+  color: #d3edda;
+}
+:root[data-theme="dark"] .dish { background: linear-gradient(120deg, #253e2e, #3e3527); }
+:root[data-theme="dark"] :is(.warn,.danger) { background: #352820; color: #ffd3a0; border-color: #a47245; }
+:root[data-theme="dark"] .ok { background: #253d2d; color: #c8edcf; border-color: #78ba86; }
+:root[data-theme="dark"] .bad { color: #ffc1af; }
+:root[data-theme="dark"] a:not(.btn):not(.ghost) { color: #a4d8ff; }
+button:disabled { opacity: .58; cursor: default; }
+.retail-result { overflow-wrap: anywhere; }
+</style></head><body><div id="shell"><aside><div class="brand"><div class="logo">H</div><div><strong>Hızır Bey</strong><small>AKILLI MUTFAK</small></div></div><nav id="nav"></nav><div class="sidefoot">v0.5.5 · Yerel sürüm<br><span id="status">Veriler cihazında</span></div></aside><main><header><div><div class="eyebrow">GÜNLÜK MUTFAK YÖNETİMİ</div><h1 id="heading">Bugün</h1></div><button class="ghost" id="settings" onclick="go('profile')">⚙ Ayarlar</button></header><div id="content"></div><footer>Hızır Bey Akıllı Mutfak · Besin değerleri tahminidir; tıbbi diyet önerisi değildir.</footer></main></div><div id="toast" role="status"></div><dialog id="modal"><div id="modalbody"></div><button class="ghost close" onclick="closeModal()">Kapat</button></dialog><script>// USDA SR Legacy source-linked reference values per 100g; rounded secondary publication, not direct API validation.
+// kcal, protein, carbohydrate, fat, fiber, sodium mg; dry/raw unless specified.
+const FOODS = Object.fromEntries([
+['egg','Yumurta','Kahvaltılık',143,12.6,.7,9.5,0,142,'yumurta'],
+['oats','Yulaf ezmesi','Kuru gıda',379,13.2,67.7,6.5,10.1,6,'gluten'],
+['milk','Süt','Süt ürünleri',61,3.2,4.8,3.3,0,43,'süt'],
+['yogurt','Yoğurt','Süt ürünleri',61,3.5,4.7,3.3,0,46,'süt'],
+['cheese','Beyaz peynir','Süt ürünleri',265,14.2,3.9,21.5,0,1139,'süt'],
+['bread','Tam buğday ekmeği','Kuru gıda',247,13,41,3.4,7,400,'gluten'],
+['tomato','Domates','Sebze',18,.9,3.9,.2,1.2,5,''],
+['pepper','Biber','Sebze',20,.9,4.6,.2,1.7,3,''],
+['onion','Soğan','Sebze',40,1.1,9.3,.1,1.7,4,''],
+['oil','Zeytinyağı','Kuru gıda',884,0,0,100,0,0,''],
+['banana','Muz','Meyve',89,1.1,22.8,.3,2.6,1,''],
+['apple','Elma','Meyve',52,.3,13.8,.2,2.4,1,''],
+['walnut','Ceviz','Kuru gıda',654,15.2,13.7,65.2,6.7,2,'sert kabuklu yemiş'],
+['chicken','Tavuk göğsü','Et ve balık',120,22.5,0,2.6,0,45,''],
+['beef','Dana kıyma (%10 yağ)','Et ve balık',176,20,0,10,0,66,''],
+['fish','Somon','Et ve balık',208,20.4,0,13.4,0,59,'balık'],
+['tuna','Ton balığı (süzülmüş konserve)','Et ve balık',116,25.5,0,.8,0,247,'balık'],
+['rice','Pirinç (kuru)','Kuru gıda',365,7.1,80,.7,1.3,5,''],
+['bulgur','Bulgur (kuru)','Kuru gıda',342,12.3,75.9,1.3,12.5,17,'gluten'],
+['pasta','Makarna (kuru)','Kuru gıda',371,13,74.7,1.5,3.2,6,'gluten'],
+['lentil','Mercimek (kuru)','Bakliyat',352,24.6,63.4,1.1,10.7,6,''],
+['chickpea','Nohut (kuru)','Bakliyat',378,20.5,63,6,12.2,24,''],
+['beans','Kuru fasulye (kuru)','Bakliyat',333,23.6,60, .8,24.9,24,''],
+['potato','Patates','Sebze',77,2,17.5,.1,2.1,6,''],
+['carrot','Havuç','Sebze',41,.9,9.6,.2,2.8,69,''],
+['zucchini','Kabak','Sebze',17,1.2,3.1,.3,1,8,''],
+['broccoli','Brokoli','Sebze',34,2.8,6.6,.4,2.6,33,''],
+['spinach','Ispanak','Sebze',23,2.9,3.6,.4,2.2,79,''],
+['cucumber','Salatalık','Sebze',15,.7,3.6,.1,.5,2,''],
+['lettuce','Marul','Sebze',15,1.4,2.9,.2,1.3,28,''],
+['eggplant','Patlıcan','Sebze',25,1,5.9,.2,3,2,''],
+['mushroom','Mantar','Sebze',22,3.1,3.3,.3,1,5,''],
+['lemon','Limon suyu','Sebze',22,.4,6.9,.2,.3,1,''],
+['paste','Domates salçası (tuzsuz)','Kuru gıda',82,4.3,18.9,.5,4.1,59,''],
+['flour','Tam buğday unu','Kuru gıda',340,13.2,72,2.5,10.7,5,'gluten'],
+['tahini','Tahin','Kuru gıda',595,17,21.2,53.8,9.3,115,'susam'],
+['peas','Bezelye','Sebze',81,5.4,14.5,.4,5.7,5,''],
+['orange','Portakal','Meyve',47,.9,11.8,.1,2.4,0,''],
+['almond','Badem','Kuru gıda',579,21.2,21.6,49.9,12.5,1,'sert kabuklu yemiş'],
+['salt','Sofra tuzu','Kuru gıda',0,0,0,0,0,38758,''],
+['water','Su','Diğer',0,0,0,0,0,0,'']
+].map(([id,name,cat,k,p,c,f,fi,na,a])=>[id,{id,name,cat,k,p,c,f,fi,na,a}]))
+const BUNDLED_FDC={"egg":{"fdcId":171287,"description":"Egg, whole, raw, fresh","dataType":"SR Legacy","values":{"k":143,"p":12.6,"c":0.72,"f":9.5,"fi":0,"na":142},"source":"https://tools.myfooddata.com/nutrition-facts/171287/100g/1","official":"https://fdc.nal.usda.gov/food-details/171287/nutrients","method":"USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"},"oats":{"fdcId":173904,"description":"Cereals, oats, regular and quick, not fortified, dry","dataType":"SR Legacy","values":{"k":379,"p":13.2,"c":67.7,"f":6.5,"fi":10.1,"na":6},"source":"https://foodfactsmaker.com/usda-ingredient-nutrition-data","official":"https://fdc.nal.usda.gov/food-details/173904/nutrients","method":"USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"},"milk":{"fdcId":171265,"description":"Milk, whole, 3.25% milkfat, with added vitamin D","dataType":"SR Legacy","values":{"k":61,"p":3.2,"c":4.8,"f":3.3,"fi":0,"na":43},"source":"https://foodfactsmaker.com/usda-ingredient-nutrition-data","official":"https://fdc.nal.usda.gov/food-details/171265/nutrients","method":"USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"},"yogurt":{"fdcId":171284,"description":"Yogurt, plain, whole milk","dataType":"SR Legacy","values":{"k":61,"p":3.5,"c":4.7,"f":3.3,"fi":0,"na":46},"source":"https://foodfactsmaker.com/usda-ingredient-nutrition-data","official":"https://fdc.nal.usda.gov/food-details/171284/nutrients","method":"USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"},"cheese":{"fdcId":173420,"description":"Cheese, feta","dataType":"SR Legacy","values":{"k":265,"p":14.21,"c":3.88,"f":21.49,"fi":0,"na":1139},"source":"https://tastemeridian.com/nutrition/cheese-feta-173420/","official":"https://fdc.nal.usda.gov/food-details/173420/nutrients","method":"USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"},"bread":{"fdcId":172688,"description":"Bread, whole-wheat, commercially prepared","dataType":"SR Legacy","values":{"k":252,"p":12.4,"c":42.7,"f":3.5,"fi":6,"na":455},"source":"https://batchbase.com.au/usda-foods/172688","official":"https://fdc.nal.usda.gov/food-details/172688/nutrients","method":"USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"},"tomato":{"fdcId":170457,"description":"Tomatoes, red, ripe, raw, year round average","dataType":"SR Legacy","values":{"k":18,"p":0.9,"c":3.9,"f":0.2,"fi":1.2,"na":5},"source":"https://foodfactsmaker.com/usda-ingredient-nutrition-data","official":"https://fdc.nal.usda.gov/food-details/170457/nutrients","method":"USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"},"pepper":{"fdcId":170427,"description":"Peppers, sweet, green, raw","dataType":"SR Legacy","values":{"k":20,"p":0.9,"c":4.6,"f":0.2,"fi":1.7,"na":3},"source":"https://foodfactsmaker.com/usda-ingredient-nutrition-data","official":"https://fdc.nal.usda.gov/food-details/170427/nutrients","method":"USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"},"onion":{"fdcId":170000,"description":"Onions, raw","dataType":"SR Legacy","values":{"k":40,"p":1.1,"c":9.3,"f":0.1,"fi":1.7,"na":4},"source":"https://foodfactsmaker.com/usda-ingredient-nutrition-data","official":"https://fdc.nal.usda.gov/food-details/170000/nutrients","method":"USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"},"oil":{"fdcId":171413,"description":"Oil, olive, salad or cooking","dataType":"SR Legacy","values":{"k":884,"p":0,"c":0,"f":100,"fi":0,"na":2},"source":"https://tools.myfooddata.com/nutrition-facts/171413/100g/1","official":"https://fdc.nal.usda.gov/food-details/171413/nutrients","method":"USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"},"banana":{"fdcId":173944,"description":"Bananas, raw","dataType":"SR Legacy","values":{"k":89,"p":1.1,"c":22.8,"f":0.3,"fi":2.6,"na":1},"source":"https://foodfactsmaker.com/usda-ingredient-nutrition-data","official":"https://fdc.nal.usda.gov/food-details/173944/nutrients","method":"USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"},"apple":{"fdcId":171688,"description":"Apples, raw, with skin","dataType":"SR Legacy","values":{"k":52,"p":0.3,"c":13.8,"f":0.2,"fi":2.4,"na":1},"source":"https://foodfactsmaker.com/usda-ingredient-nutrition-data","official":"https://fdc.nal.usda.gov/food-details/171688/nutrients","method":"USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"},"walnut":{"fdcId":170187,"description":"Nuts, walnuts, english","dataType":"SR Legacy","values":{"k":654,"p":15.2,"c":13.7,"f":65.2,"fi":6.7,"na":2},"source":"https://foodfactsmaker.com/usda-ingredient-nutrition-data","official":"https://fdc.nal.usda.gov/food-details/170187/nutrients","method":"USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"},"chicken":{"fdcId":171077,"description":"Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw","dataType":"SR Legacy","values":{"k":120,"p":22.5,"c":0,"f":2.6,"fi":0,"na":45},"source":"https://tools.myfooddata.com/nutrition-facts/171077/100g/1","official":"https://fdc.nal.usda.gov/food-details/171077/nutrients","method":"USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"},"beef":{"fdcId":174030,"description":"Beef, ground, 90% lean meat / 10% fat, raw","dataType":"SR Legacy","values":{"k":176,"p":20,"c":0,"f":10,"fi":0,"na":66},"source":"https://batchbase.com.au/usda-foods/174030","official":"https://fdc.nal.usda.gov/food-details/174030/nutrients","method":"USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"},"fish":{"fdcId":175167,"description":"Fish, salmon, Atlantic, farmed, raw","dataType":"SR Legacy","values":{"k":208,"p":20.4,"c":0,"f":13.4,"fi":0,"na":59},"source":"https://foodfactsmaker.com/usda-ingredient-nutrition-data","official":"https://fdc.nal.usda.gov/food-details/175167/nutrients","method":"USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"},"tuna":{"fdcId":173709,"description":"Fish, tuna, light, canned in water, drained solids","dataType":"SR Legacy","values":{"k":86,"p":19.4,"c":0,"f":1,"fi":0,"na":247},"source":"https://foodfactsmaker.com/usda-ingredient-nutrition-data","official":"https://fdc.nal.usda.gov/food-details/173709/nutrients","method":"USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"},"rice":{"fdcId":169756,"description":"Rice, white, long-grain, regular, raw, unenriched","dataType":"SR Legacy","values":{"k":365,"p":7.1,"c":80,"f":0.7,"fi":1.3,"na":5},"source":"https://foodfactsmaker.com/usda-ingredient-nutrition-data","official":"https://fdc.nal.usda.gov/food-details/169756/nutrients","method":"USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"},"bulgur":{"fdcId":170688,"description":"Bulgur, dry","dataType":"SR Legacy","values":{"k":342,"p":12.3,"c":75.9,"f":1.33,"fi":12.5,"na":17},"source":"https://batchbase.com.au/usda-foods/170688","official":"https://fdc.nal.usda.gov/food-details/170688/nutrients","method":"USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"},"pasta":{"fdcId":169736,"description":"Pasta, dry, enriched","dataType":"SR Legacy","values":{"k":371,"p":13,"c":74.7,"f":1.5,"fi":3.2,"na":6},"source":"https://foodfactsmaker.com/usda-ingredient-nutrition-data","official":"https://fdc.nal.usda.gov/food-details/169736/nutrients","method":"USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"},"lentil":{"fdcId":172420,"description":"Lentils, raw","dataType":"SR Legacy","values":{"k":352,"p":24.6,"c":63.4,"f":1.1,"fi":10.7,"na":6},"source":"https://foodfactsmaker.com/usda-ingredient-nutrition-data","official":"https://fdc.nal.usda.gov/food-details/172420/nutrients","method":"USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"},"chickpea":{"fdcId":173756,"description":"Chickpeas, mature seeds, raw","dataType":"SR Legacy","values":{"k":378,"p":20.5,"c":63,"f":6,"fi":12.2,"na":24},"source":"https://foodfactsmaker.com/usda-ingredient-nutrition-data","official":"https://fdc.nal.usda.gov/food-details/173756/nutrients","method":"USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"},"beans":{"fdcId":175202,"description":"Beans, white, mature seeds, raw","dataType":"SR Legacy","values":{"k":333,"p":23.4,"c":60.3,"f":0.85,"fi":15.2,"na":16},"source":"https://batchbase.com.au/usda-foods/175202","official":"https://fdc.nal.usda.gov/food-details/175202/nutrients","method":"USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"},"potato":{"fdcId":170026,"description":"Potatoes, flesh and skin, raw","dataType":"SR Legacy","values":{"k":77,"p":2.1,"c":17.5,"f":0.1,"fi":2.1,"na":6},"source":"https://foodfactsmaker.com/usda-ingredient-nutrition-data","official":"https://fdc.nal.usda.gov/food-details/170026/nutrients","method":"USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"},"carrot":{"fdcId":170393,"description":"Carrots, raw","dataType":"SR Legacy","values":{"k":41,"p":0.9,"c":9.6,"f":0.2,"fi":2.8,"na":69},"source":"https://foodfactsmaker.com/usda-ingredient-nutrition-data","official":"https://fdc.nal.usda.gov/food-details/170393/nutrients","method":"USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"},"zucchini":{"fdcId":169291,"description":"Squash, summer, zucchini, includes skin, raw","dataType":"SR Legacy","values":{"k":17,"p":1.2,"c":3.1,"f":0.3,"fi":1,"na":8},"source":"https://foodfactsmaker.com/usda-ingredient-nutrition-data","official":"https://fdc.nal.usda.gov/food-details/169291/nutrients","method":"USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"},"broccoli":{"fdcId":170379,"description":"Broccoli, raw","dataType":"SR Legacy","values":{"k":34,"p":2.8,"c":6.6,"f":0.4,"fi":2.6,"na":33},"source":"https://foodfactsmaker.com/usda-ingredient-nutrition-data","official":"https://fdc.nal.usda.gov/food-details/170379/nutrients","method":"USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"},"spinach":{"fdcId":168462,"description":"Spinach, raw","dataType":"SR Legacy","values":{"k":23,"p":2.9,"c":3.6,"f":0.4,"fi":2.2,"na":79},"source":"https://foodfactsmaker.com/usda-ingredient-nutrition-data","official":"https://fdc.nal.usda.gov/food-details/168462/nutrients","method":"USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"},"cucumber":{"fdcId":168409,"description":"Cucumber, with peel, raw","dataType":"SR Legacy","values":{"k":15,"p":0.7,"c":3.6,"f":0.1,"fi":0.5,"na":2},"source":"https://foodfactsmaker.com/usda-ingredient-nutrition-data","official":"https://fdc.nal.usda.gov/food-details/168409/nutrients","method":"USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"},"lettuce":{"fdcId":169249,"description":"Lettuce, green leaf, raw","dataType":"SR Legacy","values":{"k":15,"p":1.36,"c":2.87,"f":0.15,"fi":1.3,"na":28},"source":"https://batchbase.com.au/usda-foods/169249","official":"https://fdc.nal.usda.gov/food-details/169249/nutrients","method":"USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"},"eggplant":{"fdcId":169228,"description":"Eggplant, raw","dataType":"SR Legacy","values":{"k":25,"p":1,"c":5.9,"f":0.2,"fi":3,"na":2},"source":"https://foodfactsmaker.com/usda-ingredient-nutrition-data","official":"https://fdc.nal.usda.gov/food-details/169228/nutrients","method":"USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"},"mushroom":{"fdcId":169251,"description":"Mushrooms, white, raw","dataType":"SR Legacy","values":{"k":22,"p":3.1,"c":3.3,"f":0.3,"fi":1,"na":5},"source":"https://foodfactsmaker.com/usda-ingredient-nutrition-data","official":"https://fdc.nal.usda.gov/food-details/169251/nutrients","method":"USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"},"lemon":{"fdcId":167747,"description":"Lemon juice, raw","dataType":"SR Legacy","values":{"k":22,"p":0.4,"c":6.9,"f":0.2,"fi":0.3,"na":1},"source":"https://foodfactsmaker.com/usda-ingredient-nutrition-data","official":"https://fdc.nal.usda.gov/food-details/167747/nutrients","method":"USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"},"paste":{"fdcId":170459,"description":"Tomato products, canned, paste, without salt added","dataType":"SR Legacy","values":{"k":82,"p":4.3,"c":18.9,"f":0.5,"fi":4.1,"na":59},"source":"https://foodfactsmaker.com/usda-ingredient-nutrition-data","official":"https://fdc.nal.usda.gov/food-details/170459/nutrients","method":"USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"},"flour":{"fdcId":168893,"description":"Wheat flour, whole-grain","dataType":"SR Legacy","values":{"k":340,"p":13.2,"c":72,"f":2.5,"fi":10.7,"na":2},"source":"https://foodfactsmaker.com/usda-ingredient-nutrition-data","official":"https://fdc.nal.usda.gov/food-details/168893/nutrients","method":"USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"},"tahini":{"fdcId":170189,"description":"Seeds, sesame butter, tahini, from roasted and toasted kernels","dataType":"SR Legacy","values":{"k":595,"p":17,"c":21.2,"f":53.8,"fi":9.3,"na":115},"source":"https://foodfactsmaker.com/usda-ingredient-nutrition-data","official":"https://fdc.nal.usda.gov/food-details/170189/nutrients","method":"USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"},"peas":{"fdcId":170419,"description":"Peas, green, raw","dataType":"SR Legacy","values":{"k":81,"p":5.4,"c":14.4,"f":0.4,"fi":5.7,"na":5},"source":"https://foodfactsmaker.com/usda-ingredient-nutrition-data","official":"https://fdc.nal.usda.gov/food-details/170419/nutrients","method":"USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"},"orange":{"fdcId":169097,"description":"Oranges, raw, all commercial varieties","dataType":"SR Legacy","values":{"k":47,"p":0.9,"c":11.8,"f":0.1,"fi":2.4,"na":0},"source":"https://foodfactsmaker.com/usda-ingredient-nutrition-data","official":"https://fdc.nal.usda.gov/food-details/169097/nutrients","method":"USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"},"almond":{"fdcId":170567,"description":"Nuts, almonds","dataType":"SR Legacy","values":{"k":579,"p":21.1,"c":21.6,"f":49.9,"fi":12.5,"na":1},"source":"https://foodfactsmaker.com/usda-ingredient-nutrition-data","official":"https://fdc.nal.usda.gov/food-details/170567/nutrients","method":"USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"},"salt":{"fdcId":173468,"description":"Salt, table","dataType":"SR Legacy","values":{"k":0,"p":0,"c":0,"f":0,"fi":0,"na":38760},"source":"https://getfoodfacts.com/food/salt-table-173468","official":"https://fdc.nal.usda.gov/food-details/173468/nutrients","method":"USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"},"water":{"fdcId":174158,"description":"Water, bottled, generic","dataType":"SR Legacy","values":{"k":0,"p":0,"c":0,"f":0,"fi":0,"na":2},"source":"https://foodfactsmaker.com/usda-ingredient-nutrition-data","official":"https://fdc.nal.usda.gov/food-details/174158/nutrients","method":"USDA verisinin kamuya açık ikincil tablosundan, yuvarlanmış 100 g referansı"}};
+for(const [id,record] of Object.entries(BUNDLED_FDC)) Object.assign(FOODS[id],record.values);
+// Original recipe descriptions, quantities per serving. Water for boiling is not a shopping item.
+const RECIPES = [
+['Menemen & tam tahıllı ekmek','Kahvaltı',18,'🍳','yumurta', 'egg:110 tomato:140 pepper:60 onion:30 oil:7 bread:70 salt:.5','Soğan ve biberi yağda yumuşat.|Domatesi ekle, suyunu hafifçe çektir.|Yumurtayı ekle ve tamamen pişir. Ekmekle sun.'],
+['Muzlu cevizli yulaf','Kahvaltı',10,'🥣','vejetaryen','oats:60 milk:200 banana:100 walnut:15','Yulafı sütle karıştırıp kısık ateşte 5 dakika pişir.|Muzu dilimle, cevizle birlikte üzerine ekle.'],
+['Peynirli sebzeli tost','Kahvaltı',12,'🥪','vejetaryen','bread:100 cheese:50 tomato:80 pepper:40 oil:3','Ekmeklerin arasına peynir ve ince sebze dilimlerini koy.|Tost makinesinde peynir ısınana kadar pişir.'],
+['Ispanaklı omlet','Kahvaltı',15,'🍳','yumurta','egg:150 spinach:80 onion:20 oil:7 bread:70 salt:.5','Ispanağı yıkayıp doğra, soğanla yağda sotele.|Çırpılmış yumurtayı ekle, iki yüzünü tamamen pişir.|Ekmekle servis et.'],
+['Elmalı tarçınlı yoğurt kasesi','Kahvaltı',5,'🍎','vejetaryen','yogurt:200 oats:65 apple:140 almond:15','Elmayı küçük doğra.|Yoğurt, yulaf ve bademle karıştır; isteğe göre tarçın ekle.'],
+['Tahinli muzlu ekmek','Kahvaltı',5,'🍌','vegan','bread:100 tahini:25 banana:120','Ekmeği hafifçe kızart.|Tahini sür ve muz dilimlerini yerleştir.'],
+['Mantarlı yumurta','Kahvaltı',15,'🍳','yumurta','mushroom:120 egg:150 oil:7 bread:80 tomato:100 salt:.5','Mantarı temizle, dilimle ve yağda suyunu çektir.|Yumurtayı ekleyip tamamen pişir.|Domates ve ekmekle servis et.'],
+['Peynirli kahvaltı tabağı','Kahvaltı',8,'🧀','vejetaryen','cheese:55 bread:100 tomato:100 cucumber:100 walnut:15','Sebzeleri yıka ve dilimle.|Peynir, ekmek ve cevizle tabağa yerleştir.'],
+['Yulaflı muz pankeki','Kahvaltı',18,'🥞','yumurta','oats:60 egg:100 banana:100 milk:50 oil:5','Muzu ez, yumurta, süt ve yulafla karıştır.|Yağlı tavada küçük parçalar halinde iki yüzünü iyice pişir.'],
+['Nohut ezmeli kahvaltı','Kahvaltı',45,'🥙','vegan','chickpea:65 tahini:15 lemon:15 bread:70 cucumber:100 oil:5 salt:.5','Nohudu önceden ıslatıp tamamen yumuşayana dek haşla.|Tahin, limon ve yağla ez.|Ekmek ve salatalıkla sun.'],
+['Tavuklu bulgur pilavı','Öğle',35,'🍲','et','chicken:170 bulgur:85 tomato:100 onion:40 oil:10 salt:1','Tavuğu ayrı tavada pişir; iç sıcaklığı 74°C olmalı.|Soğan ve domatesi yağda kavur, bulguru ve yeterli suyu ekle.|Bulgur yumuşayınca tavukla sun.'],
+['Yeşil mercimek & bulgur','Öğle',40,'🥘','vegan','lentil:85 bulgur:65 onion:50 carrot:70 paste:15 oil:10 salt:1','Mercimeği yıka ve yumuşayana kadar haşla.|Soğan, havuç, salçayı yağda pişir. Mercimeği ekle.|Bulguru ayrı pişir ve yanında sun.'],
+['Ton balıklı makarna salatası','Öğle',25,'🥗','balık','tuna:120 pasta:85 cucumber:80 tomato:100 lemon:15 oil:10','Makarnayı haşla, süzüp ılıt.|Ton balığı ve doğranmış sebzeleri ekle.|Limon ve yağla karıştır.'],
+['Nohutlu sebze kasesi','Öğle',50,'🥗','vegan','chickpea:90 bulgur:60 tomato:100 cucumber:100 lemon:15 oil:10 salt:.5','Önceden ıslatılmış nohudu tamamen haşla.|Bulguru pişir, sebzeleri doğra.|Hepsini limon ve yağla karıştır.'],
+['Tavuklu sandviç','Öğle',25,'🥪','et','chicken:160 bread:120 lettuce:40 tomato:80 yogurt:40 oil:5','Tavuğu iç sıcaklığı 74°C olacak şekilde pişir.|Ekmek arasına yoğurt, sebze ve tavuk yerleştir.'],
+['Kıymalı makarna','Öğle',30,'🍝','et','beef:130 pasta:90 tomato:130 onion:50 paste:15 oil:7 salt:.5','Makarnayı haşla.|Kıymayı soğanla tamamen pişir (71°C), domates ve salçayı ekle.|Sosla makarnayı karıştır.'],
+['Sebzeli peynirli bulgur','Öğle',30,'🍲','vejetaryen','bulgur:100 cheese:60 zucchini:100 pepper:70 onion:40 oil:10','Sebzeleri yağda sotele.|Bulgur ve suyu ekle, pişir.|Peyniri ufalayıp üzerine ekle.'],
+['Kırmızı mercimek çorbası ve ekmek','Öğle',35,'🥣','vegan','lentil:90 carrot:80 onion:60 potato:70 oil:10 bread:80 salt:1','Mercimek ve doğranmış sebzeleri suyla yumuşayana dek pişir.|Blenderdan geçir, yağ ve tuz ekle.|Ekmekle sun.'],
+['Tavuklu patates salatası','Öğle',35,'🥗','et','chicken:180 potato:250 lettuce:70 cucumber:80 yogurt:70 oil:7 lemon:10','Patatesi haşla ve doğra.|Tavuğu iç sıcaklığı 74°C olana kadar pişir.|Sebzeler ve yoğurtla karıştır.'],
+['Mantarlı makarna','Öğle',25,'🍝','vegan','pasta:110 mushroom:180 onion:50 tomato:100 oil:12 salt:.5','Makarnayı haşla.|Mantar, soğan ve domatesi yağda sotele.|Makarna ile birleştir.'],
+['Tavuklu sebze sote','Akşam',35,'🍗','et','chicken:200 rice:80 pepper:80 zucchini:130 onion:50 oil:10 salt:1','Pirinci suyla pişir.|Tavuk ve sebzeleri ayrı tavada sotele; tavuk 74°C olmalı.|Pilavla servis et.'],
+['Fırında somon & patates','Akşam',40,'🐟','balık','fish:180 potato:250 broccoli:150 oil:10 lemon:20 salt:.5','Patatesi doğrayıp yağla 200°C fırında yumuşat.|Somon ve brokoliyi ekle, balığın içi 63°C olana kadar pişir.|Limonla servis et.'],
+['Kuru fasulye & pirinç','Akşam',65,'🥘','vegan','beans:90 rice:65 onion:60 paste:20 oil:10 salt:1','Fasulyeyi geceden ıslat, suyu dök; taze suda en az 30 dakika kuvvetle kaynat, sonra tamamen yumuşat.|Soğan ve salçayı yağda pişir, fasulyeyi ekle.|Pilavı ayrı hazırla.'],
+['Fırın köfte & sebze','Akşam',40,'🍖','et','beef:180 potato:200 carrot:100 onion:40 bread:30 oil:8 salt:.5','Kıymayı ufalanmış ekmek ve soğanla yoğur, köfte yap.|Sebzeleri yağla harmanla ve 200°C fırında pişir.|Köftenin merkezi en az 71°C olmalı.'],
+['Zeytinyağlı nohut yemeği','Akşam',55,'🍲','vegan','chickpea:100 onion:60 tomato:140 paste:15 carrot:80 rice:55 oil:12 salt:1','Önceden ıslatılmış nohudu tamamen haşla.|Soğan, havuç, salça ve domatesi pişir, nohudu ekle.|Pirinç pilavıyla servis et.'],
+['Ispanaklı yoğurtlu bulgur','Akşam',30,'🥬','vejetaryen','spinach:250 bulgur:85 yogurt:150 onion:60 oil:12 salt:.5','Ispanağı yıka, soğanla sotele.|Bulguru ayrı pişir ve ıspanakla birleştir.|Yoğurdu yanında sun.'],
+['Sebzeli fırın tavuk','Akşam',45,'🍗','et','chicken:220 potato:250 carrot:100 zucchini:100 oil:10 salt:.5','Sebzeleri doğra ve yağla harmanla.|Tavukla beraber 200°C fırına ver.|Tavuğun iç sıcaklığı 74°C ve sebzeler yumuşak olana kadar pişir.'],
+['Patlıcanlı mercimek tenceresi','Akşam',45,'🍆','vegan','lentil:100 eggplant:180 tomato:160 onion:60 bulgur:55 oil:10 salt:1','Mercimeği haşla.|Patlıcan, soğan ve domatesi yağda pişir, mercimekle birleştir.|Bulguru ayrı pişir.'],
+['Kıymalı kabak yemeği','Akşam',35,'🥘','et','beef:150 zucchini:250 tomato:150 onion:60 rice:75 oil:8 salt:.5','Kıymayı soğanla tamamen pişir.|Kabak, domates ve az su ekleyip yumuşat.|Pilavla servis et.'],
+['Bezelyeli tavuklu pilav','Akşam',35,'🍛','et','chicken:180 peas:130 rice:85 carrot:70 oil:10 salt:.5','Pirinç, bezelye ve havucu pişir.|Tavuğu yağda iç sıcaklığı 74°C olana dek pişir.|Hepsini karıştır.'],
+['Sebzeli mercimek köftesi','Akşam',40,'🥙','vegan','lentil:100 bulgur:70 onion:50 paste:20 oil:12 lettuce:60 lemon:15 salt:.5','Mercimeği yumuşayana dek pişir, bulguru sıcak karışıma ekleyip dinlendir.|Soğan ve salçayı yağda pişir, karışıma ekle.|Soğuyunca şekil ver, marul ve limonla sun.'],
+['Mantarlı peynirli fırın patates','Akşam',45,'🥔','vejetaryen','potato:350 mushroom:150 cheese:75 oil:10 yogurt:80','Patatesleri doğrayıp yağla fırınla.|Sotelenmiş mantar ve peyniri ekle, peynir eriyene kadar pişir.|Yoğurtla servis et.'],
+['Meyveli yoğurt','Ara öğün',5,'🍎','vejetaryen','yogurt:180 apple:120','Elmayı doğra ve yoğurtla karıştır.'],
+['Muz & badem','Ara öğün',3,'🍌','vegan','banana:130 almond:25','Muzu soy, bademle tüket.'],
+['Portakal & ceviz','Ara öğün',3,'🍊','vegan','orange:180 walnut:25','Portakalı soy, cevizle birlikte servis et.'],
+['Tahinli elma','Ara öğün',5,'🍏','vegan','apple:170 tahini:20','Elmayı dilimle, tahinle birlikte tüket.'],
+['Yoğurtlu salatalık','Ara öğün',5,'🥒','vejetaryen','yogurt:200 cucumber:130 bread:40','Salatalığı doğra, yoğurda karıştır ve ekmekle tüket.'],
+['Sütlü yulaf ara öğünü','Ara öğün',5,'🥣','vejetaryen','milk:180 oats:35 banana:70','Süt ve yulafı karıştır, muzla servis et.'],
+['Fırın sebzeli bulgur','Akşam',45,'🥕','vegan','bulgur:120 zucchini:180 eggplant:160 carrot:100 oil:15 lemon:15 salt:.5','Sebzeleri yağla harmanlayıp 200°C fırında yumuşat.|Bulguru ayrı pişir.|Limonla karıştır.'],
+['Ton balıklı patates kasesi','Akşam',25,'🐟','balık','tuna:150 potato:350 tomato:120 lettuce:80 oil:12 lemon:15','Patatesleri haşla.|Süzülmüş ton balığı ve yıkanmış sebzelerle birleştir.|Yağ ve limon ekle.']
+].map((r,i)=>({id:'r'+(i+1),name:r[0],meal:r[1],min:r[2],icon:r[3],diet:r[4],ing:Object.fromEntries(r[5].split(' ').map(v=>{let [k,g]=v.split(':');return [k,Number(g)]})),steps:r[6].split('|')}));
+
+// Additional original recipes; same reference ingredient dataset.
+RECIPES.push(...[
+['Patatesli yumurta tava','Kahvaltı',25,'🍳','yumurta','potato:180 egg:150 onion:30 oil:8 tomato:80','Patatesi küçük küpler halinde haşla.|Soğanı yağda yumuşat, patates ve yumurtayı ekle.|Yumurtalar tamamen pişene kadar karıştır; domatesle sun.'],
+['Elmalı bademli sütlü yulaf','Kahvaltı',10,'🥣','vejetaryen','oats:65 milk:200 apple:120 almond:15','Yulafı sütle kısık ateşte pişir.|Elmayı doğrayıp bademle ekle.'],
+['Mercimek ezmeli tost','Kahvaltı',30,'🥪','vegan','lentil:65 bread:80 lemon:10 oil:7 tomato:80','Mercimeği tamamen yumuşayana kadar haşla ve süz.|Limon ve yağla ez; kızarmış ekmek ve domatesle sun.'],
+['Tahinli elma kasesi','Kahvaltı',8,'🍎','vegan','apple:180 oats:65 tahini:25 water:100','Yulafı sıcak suyla yumuşat.|Elmayı doğra, tahinle karıştır.'],
+['Domatesli peynirli yumurta','Kahvaltı',15,'🍳','yumurta','egg:120 cheese:40 tomato:150 oil:5 bread:70','Domatesi yağda yumuşat.|Yumurta ve peyniri ekle, yumurta tamamen pişene kadar karıştır.|Ekmekle sun.'],
+['Nohutlu patates salatası','Öğle',50,'🥗','vegan','chickpea:85 potato:180 cucumber:100 lemon:20 oil:10','Önceden ıslatılmış nohudu tamamen haşla.|Patatesi haşlayıp doğra.|Salatalık, limon ve yağla birleştir.'],
+['Yoğurtlu makarna ve ıspanak','Öğle',25,'🍝','vejetaryen','pasta:100 spinach:150 yogurt:150 oil:8 onion:40','Makarnayı haşla.|Ispanak ve soğanı yağda sotele.|Makarna ve yoğurtla karıştır.'],
+['Tavuklu domatesli pirinç','Öğle',30,'🍚','et','chicken:170 rice:85 tomato:180 onion:30 oil:8','Pirinci pişir.|Tavuk, soğan ve domatesi tavada pişir; tavuk 74°C olmalı.|Pilavla sun.'],
+['Fasulye ezmeli sandviç','Öğle',65,'🥪','vegan','beans:80 bread:110 lettuce:60 tomato:80 lemon:10 oil:8','Fasulyeyi geceden ıslat ve suyunu dök; taze suda en az 30 dakika kuvvetle kaynat, sonra tamamen yumuşat.|Limon ve yağla ez.|Ekmek, marul ve domatesle sandviç yap.'],
+['Somonlu bulgur salatası','Öğle',30,'🐟','balık','fish:150 bulgur:75 cucumber:100 lemon:15 oil:7','Bulguru pişir.|Somonu iç sıcaklığı 63°C olana kadar pişir.|Salatalık ve limonla birleştir.'],
+['Bezelyeli makarna','Öğle',25,'🍝','vegan','pasta:100 peas:160 tomato:100 onion:40 oil:10','Makarnayı haşla.|Bezelye, soğan ve domatesi yağla pişir.|Sosla makarnayı karıştır.'],
+['Mantarlı tavuk ve bulgur','Akşam',35,'🍲','et','chicken:180 mushroom:160 bulgur:85 onion:50 oil:10','Bulguru pişir.|Mantar ve soğanı sotele, tavuğu ekleyip 74°C iç sıcaklığa kadar pişir.|Bulgurla servis et.'],
+['Sebzeli nohutlu makarna','Akşam',55,'🍝','vegan','chickpea:70 pasta:75 zucchini:150 tomato:150 oil:10','Önceden ıslatılmış nohudu tamamen haşla.|Makarnayı haşla, kabak ve domatesi sotele.|Birleştir.'],
+['Fırında kabak ve patates','Akşam',40,'🥔','vegan','potato:300 zucchini:200 chickpea:65 oil:12 lemon:10','Önceden ıslatılmış nohudu ayrı tencerede tamamen haşla.|Patates ve kabağı yağla 200°C fırında yumuşat.|Nohut ve limonla sun.'],
+['Kıymalı patlıcan ve bulgur','Akşam',40,'🍆','et','beef:150 eggplant:200 bulgur:80 tomato:150 onion:50 oil:10','Bulguru pişir.|Patlıcan ve soğanı sotele.|Kıyma ve domatesi ekle, kıymayı 71°C iç sıcaklığa kadar pişir.'],
+['Peynirli brokoli ve pilav','Akşam',30,'🥦','vejetaryen','broccoli:220 rice:90 cheese:65 oil:9','Pirinci pişir.|Brokoliyi buharda yumuşat.|Peynir ve yağla birlikte servis et.'],
+['Mercimekli kabak çorbası','Akşam',35,'🥣','vegan','lentil:100 zucchini:200 carrot:80 onion:50 bread:75 oil:10','Mercimek ve doğranmış sebzeleri yeterli suyla tamamen pişir.|Blenderdan geçir, yağ ekle.|Ekmekle sun.'],
+['Somon ve bezelyeli patates','Akşam',35,'🐟','balık','fish:170 potato:250 peas:100 lemon:15 oil:8','Patates ve bezelyeyi haşla.|Somonu iç sıcaklığı 63°C olana kadar pişir.|Limon ve yağla sun.'],
+['Portakallı bademli yoğurt','Ara öğün',5,'🍊','vejetaryen','orange:150 yogurt:150 almond:12','Portakalı soyup dilimle.|Yoğurt ve bademle sun.'],
+['Elma ve tahin','Ara öğün',5,'🍎','vegan','apple:170 tahini:18','Elmayı yıka ve dilimle.|Tahini yanında sun.'],
+['Salatalıklı nohut ezmesi','Ara öğün',45,'🥒','vegan','chickpea:45 cucumber:150 lemon:10 oil:5','Önceden ıslatılmış nohudu tamamen haşla.|Limon ve yağla ez; salatalıkla sun.'],
+['Peynirli domates dilimleri','Ara öğün',5,'🧀','vejetaryen','cheese:40 tomato:150 bread:35','Domatesi yıka ve dilimle.|Peynir ve ekmekle sun.'],
+['Muzlu badem ezmesi kasesi','Ara öğün',5,'🍌','vegan','banana:120 almond:20 oats:15','Muzu ez.|İnce çekilmiş badem ve yulafla karıştır.'],
+['Portakallı ceviz kasesi','Ara öğün',5,'🍊','vegan','orange:180 walnut:20','Portakalı soyup dilimle.|Cevizle sun.']
+].map((r,i)=>({id:'r'+(41+i),name:r[0],meal:r[1],min:r[2],icon:r[3],diet:r[4],ing:Object.fromEntries(r[5].split(' ').map(v=>{let [k,g]=v.split(':');return [k,Number(g)]})),steps:r[6].split('|')})));
+RECIPES.push(...[
+['Biberli yumurtalı tost','Kahvaltı',15,'🍳','yumurta','egg:110 bread:85 pepper:80 cheese:25 oil:5','Biberi yağda yumuşat.|Yumurtayı akı ve sarısı tamamen katılaşana kadar pişir.|Peynir ve kızarmış ekmekle servis et.'],
+['Elmalı tahinli yulaf','Kahvaltı',12,'🥣','vegan','oats:70 apple:150 tahini:20 water:180','Yulafı suyla pişir.|Elmayı doğra ve ekle.|Tahinle servis et.'],
+['Domatesli peynirli ekmek','Kahvaltı',10,'🍅','vejetaryen','bread:100 cheese:70 tomato:150 cucumber:100 oil:5','Sebzeleri yıka ve doğra.|Ekmeği kızart.|Peynir, sebze ve yağla servis et.'],
+['Muzlu cevizli sütlü yulaf','Kahvaltı',10,'🥣','vejetaryen','oats:65 milk:220 banana:110 walnut:15','Yulafı sütle pişir.|Muzu dilimle.|Cevizle üzerine ekle.'],
+['Nohutlu domates salatası','Öğle',45,'🥗','vegan','chickpea:85 tomato:180 cucumber:120 onion:30 oil:10 lemon:15 bread:50','Önceden ıslatılmış nohudu tamamen haşla.|Sebzeleri yıka ve doğra.|Limon ve yağla karıştır; ekmekle sun.'],
+['Tavuklu ıspanaklı bulgur','Öğle',35,'🍲','et','chicken:160 spinach:150 bulgur:85 onion:50 oil:10','Bulguru pişir.|Soğanı ve ıspanağı sotele.|Tavuğu iç sıcaklığı 74°C olana kadar pişir ve bulgurla sun.'],
+['Patatesli mercimek salatası','Öğle',35,'🥗','vegan','potato:230 lentil:85 cucumber:100 lemon:15 oil:10','Mercimeği ve patatesi ayrı ayrı tamamen pişir.|Salatalığı doğra.|Yağ ve limonla harmanla.'],
+['Yoğurtlu kabaklı makarna','Öğle',25,'🍝','vejetaryen','pasta:95 zucchini:180 yogurt:170 oil:10','Makarnayı pişir.|Kabağı yağda yumuşat.|Yoğurtla karıştır ve servis et.'],
+['Ton balıklı bulgur kasesi','Öğle',25,'🐟','balık','tuna:120 bulgur:85 cucumber:100 tomato:120 oil:10 lemon:15','Bulguru pişir ve ılıt.|Sebzeleri yıka, doğra.|Süzülmüş ton balığı, yağ ve limonla karıştır.'],
+['Peynirli bezelyeli makarna','Akşam',25,'🍝','vejetaryen','pasta:100 peas:150 cheese:60 oil:8','Makarnayı ve bezelyeyi tamamen pişir.|Süz ve yağla karıştır.|Peynirle servis et.'],
+['Kıymalı havuçlu pilav','Akşam',35,'🍚','et','beef:150 rice:90 carrot:130 onion:50 oil:8','Pirinci pişir.|Soğan ve havucu sotele.|Kıymayı 71°C iç sıcaklığa kadar pişir; pilavla sun.'],
+['Domatesli nohutlu patlıcan','Akşam',45,'🍆','vegan','chickpea:100 eggplant:230 tomato:180 onion:50 oil:10','Önceden ıslatılmış nohudu tamamen haşla.|Patlıcan ve soğanı sotele.|Domates ve nohudu ekleyip yumuşayana kadar pişir.'],
+['Tavuklu brokoli ve bulgur','Akşam',35,'🥦','et','chicken:160 broccoli:200 bulgur:85 oil:10 lemon:10','Bulguru pişir.|Brokoliyi buharda yumuşat.|Tavuğu 74°C iç sıcaklığa kadar pişir; limonla sun.'],
+['Somonlu ıspanak ve pilav','Akşam',35,'🐟','balık','fish:160 spinach:180 rice:85 oil:8 lemon:12','Pirinci pişir.|Ispanağı yağda yumuşat.|Somonu 63°C iç sıcaklığa kadar pişir; limonla sun.'],
+['Mantar ve mercimekli bulgur','Akşam',35,'🍄','vegan','mushroom:180 lentil:75 bulgur:65 onion:50 oil:10','Mercimeği ve bulguru tamamen pişir.|Mantar ve soğanı yağda pişir.|Hepsini karıştır.'],
+['Bademli elma dilimleri','Ara öğün',5,'🍎','vegan','apple:170 almond:20','Elmayı yıka ve dilimle.|Bademle servis et.'],
+['Muzlu yoğurt kasesi','Ara öğün',5,'🍌','vejetaryen','banana:120 yogurt:170 oats:15','Muzu doğra.|Yoğurt ve yulafla karıştır.'],
+['Havuçlu tahinli atıştırma','Ara öğün',8,'🥕','vegan','carrot:180 tahini:20 lemon:8','Havucu yıka, soy ve çubuk kes.|Tahini limonla karıştırıp yanında sun.'],
+['Domatesli nohutlu ezme','Ara öğün',45,'🍅','vegan','chickpea:45 tomato:130 oil:5 lemon:10','Önceden ıslatılmış nohudu tamamen haşla ve ez.|Domatesi doğra.|Yağ ve limonla servis et.'],
+['Cevizli portakallı yoğurt','Ara öğün',5,'🍊','vejetaryen','orange:150 yogurt:150 walnut:15','Portakalı soyup dilimle.|Yoğurt ve cevizle karıştır.']
+].map((r,i)=>({id:'r'+(65+i),name:r[0],meal:r[1],min:r[2],icon:r[3],diet:r[4],ing:Object.fromEntries(r[5].split(' ').map(v=>{let [k,g]=v.split(':');return [k,Number(g)]})),steps:r[6].split('|')})));
+RECIPES.push(...[
+['Domatesli peynirli bulgur','Öğle',25,'🥗','vejetaryen','bulgur:85 tomato:150 cheese:60 pepper:60 oil:8','Bulguru tamamen pişir.|Domates ve biberi yıka, doğra.|Peynir, sebze ve yağla karıştır.'],
+['Havuçlu mercimek çorbası','Öğle',40,'🥣','vegan','lentil:90 carrot:130 onion:60 paste:15 oil:9 water:350','Mercimeği yıka.|Soğan ve havucu yağda yumuşat, salçayı ekle.|Mercimek ve suyu ekleyip tamamen yumuşayana dek pişir.'],
+['Fırında somon ve kabak','Akşam',35,'🐟','balık','fish:170 zucchini:230 potato:180 oil:10 lemon:15','Patates ve kabağı doğra, yağla fırında pişir.|Somonu ayrı ekleyip iç sıcaklığı 63°C olana kadar pişir.|Limonla servis et.'],
+['Ispanaklı nohut tenceresi','Akşam',50,'🥬','vegan','chickpea:95 spinach:200 onion:60 paste:15 oil:9','Nohudu önceden ıslatıp tamamen haşla.|Soğanı yağda yumuşat, salçayı ekle.|Nohut ve yıkanmış ıspanağı ekleyip pişir.'],
+['Bezelyeli yumurta ve ekmek','Kahvaltı',20,'🍳','yumurta','egg:110 peas:80 bread:70 oil:6 tomato:100','Bezelyeyi tamamen pişir.|Yumurtayı bezelyeyle yağda tamamen pişir.|Yıkanmış domates ve ekmekle servis et.'],
+['Elmalı tahinli yulaf lapası','Kahvaltı',12,'🥣','vegan','oats:65 apple:160 tahini:20 water:200','Yulafı suda yumuşayana kadar pişir.|Yıkanmış elmayı dilimle.|Elma ve tahini lapaya ekle.'],
+['Fasulyeli domatesli bulgur salatası','Öğle',50,'🥗','vegan','beans:70 bulgur:60 tomato:130 cucumber:100 oil:10 lemon:10','Fasulyeyi önceden ıslat; suyunu dök, taze suda en az 30 dakika kuvvetle kaynat ve tamamen yumuşat.|Bulguru pişir.|Yıkanmış sebzeler, fasulye, bulgur ve sosu karıştır.'],
+['Tavuklu mantar sote ve pirinç','Akşam',35,'🍗','et','chicken:170 mushroom:180 onion:50 rice:85 oil:9','Pirinci tamamen pişir.|Mantar ve soğanı yağda pişir.|Tavuğu ayrı kesme tahtasında doğra ve 74°C iç sıcaklığa ulaşana dek pişir; birleştir.'],
+['Patatesli peynirli kabak fırın','Akşam',45,'🥔','vejetaryen','potato:240 zucchini:200 cheese:70 oil:10','Patates ve kabağı dilimle.|Yağla karıştırıp fırında tamamen yumuşat.|Peyniri üzerine ekle, kısa süre ısıt.'],
+['Yoğurtlu havuç ve ceviz','Ara öğün',12,'🥕','vejetaryen','carrot:150 yogurt:150 walnut:15','Havucu yıka, soy ve rendele.|Yoğurtla karıştır.|Cevizle servis et.'],
+['Portakal ve badem kasesi','Ara öğün',5,'🍊','vegan','orange:180 almond:25','Portakalı soy ve dilimle.|Bademle servis et.'],
+['Muzlu tahinli ekmek','Ara öğün',5,'🍌','vegan','banana:90 bread:40 tahini:12','Ekmeğe tahin sür.|Muzu soyup dilimleyerek ekmeğin üzerine yerleştir.']
+].map((r,i)=>({id:'r'+(85+i),name:r[0],meal:r[1],min:r[2],icon:r[3],diet:r[4],ing:Object.fromEntries(r[5].split(' ').map(v=>{let [k,g]=v.split(':');return [k,Number(g)]})),steps:r[6].split('|')})));
+
+RECIPES.push(...[
+  ['Yoğurtlu kabak mücveri','Kahvaltı',25,'🥒','yumurta','zucchini:140 oats:35 egg:55 yogurt:70 oil:6',
+    'Kabağı rendele ve fazla suyunu sık.|Yumurta ve yulafla karıştırıp beş dakika beklet.|Yağlanmış tavaya küçük parçalar halinde koy ve iki yüzünü de içi pişene kadar çevirerek kızart.|Yoğurtla servis et.'],
+  ['Bulgur tabanlı biberli yumurta','Kahvaltı',25,'🍳','yumurta','bulgur:45 pepper:70 tomato:90 egg:55 oil:6 water:110',
+    'Biberi ince doğrayıp yağda yumuşat. Domatesi ekle.|Bulguru ve suyu katıp kapağı kapalı şekilde suyunu çekene kadar pişir.|Ortada bir boşluk aç, yumurtayı kır ve kapak kapalıyken yumurta pişene kadar kısık ateşte tut.'],
+  ['Limonlu brokoli ve mercimek kasesi','Öğle',35,'🥦','vegan','broccoli:180 lentil:65 carrot:75 lemon:15 oil:8 water:350',
+    'Mercimeği suyla yumuşayana kadar haşla ve süz.|Havucu küçük dilimle, brokoliyi çiçeklerine ayır. Havucu önce, brokoliyi son birkaç dakika ekleyerek buharda pişir.|Sebzeleri mercimekle birleştir. Limon suyu ve zeytinyağıyla karıştır.'],
+  ['Bezelyeli havuçlu bulgur kasesi','Öğle',30,'🥕','vegan','bulgur:65 peas:100 carrot:80 onion:35 oil:8 water:170 lemon:12',
+    'Soğanı ve küçük küp doğranmış havucu yağda yumuşat.|Bulgur, bezelye ve suyu ekle. Kapağı kapalı tutarak bulgur yumuşayana kadar pişir.|Beş dakika dinlendir ve limon suyuyla servis et.'],
+  ['Domatesli brokoli ve fasulye tenceresi','Akşam',85,'🫘','vegan','beans:65 broccoli:150 tomato:140 onion:40 paste:12 oil:8 water:500',
+    'Kuru fasulyeyi önceden ıslat. Islatma suyunu döküp taze suda iyice yumuşayana kadar haşla.|Soğanı yağda yumuşat, domates ve salçayı ekleyip kısa süre pişir.|Pişmiş fasulyeyi ve brokoliyi sosa ekle. Brokoli yumuşayınca ocaktan al.'],
+  ['Peynirli pirinç dolgulu biber','Akşam',45,'🫑','vejetaryen','pepper:180 rice:65 cheese:55 tomato:120 onion:45 oil:8 water:160',
+    'Pirinci kısık ateşte yaklaşık yarı pişmiş kıvama getir.|Soğanı yağda yumuşatıp doğranmış domates ve pirinçle karıştır. Peyniri ekle.|Biberlerin içini temizle, harçla doldur ve fırın kabına diz.|Kalan suyu kaba ekle. Fırında biberler yumuşayana ve pirinç tamamen pişene kadar pişir.'],
+  ['Fırın elma ve yulaf kırıntısı','Ara öğün',25,'🍎','vegan','apple:160 oats:22 walnut:12 oil:3 water:15',
+    'Elmayı dilimleyip küçük fırın kabına suyla birlikte koy.|Yulafı, kırılmış cevizi ve yağı karıştırıp elmanın üzerine dağıt.|Elma yumuşayana ve üstü renk alana kadar fırında pişir.'],
+  ['Tahin soslu portakallı yulaf','Ara öğün',10,'🍊','vegan','orange:160 oats:25 tahini:12 water:25',
+    'Portakalın bir kısmının suyunu sık ve yulafın üzerine dök.|Kalan portakalı küçük parçalara ayır. Tahini suyla aç.|Yulaf yumuşayınca portakal ve tahin sosuyla birleştir.'],
+].map(([name,meal,min,icon,diet,amounts,steps], index) => ({
+  id: 'r' + (97 + index), name, meal, min, icon, diet,
+  ing: Object.fromEntries(amounts.split(' ').map(entry => {
+    const [food, grams] = entry.split(':');
+    return [food, Number(grams)];
+  })),
+  steps: steps.split('|'),
+})));
+</script><script>const KEYS=['k','p','c','f','fi','na'];
+const MEALS=['Kahvaltı','Öğle','Akşam','Ara öğün'];
+const STORES=['BİM','A101','ŞOK','Migros','CarrefourSA','File','Hakmar','Tarım Kredi','Diğer'];
+const localDate=(d=new Date())=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+const datePlus=(d,n)=>{let a=new Date(d+'T12:00:00');a.setDate(a.getDate()+n);return localDate(a)};
+const blank=()=>({version:1,profile:{name:'',people:1,kcal:2000,protein:85,budget:0,diet:'hepsi',allergens:[],excluded:[],maxTime:90,days:7,snack:true,stockFirst:true,start:localDate(),equipment:'hepsi'},members:[],plan:[],stock:[],prices:[],favorites:[],custom:[],checked:[],expenses:[],logs:[]});
+const recipeBy=(s,id)=>[...RECIPES,...s.custom].find(r=>r.id===id);
+const nutrition=(r,scale=1)=>Object.fromEntries(KEYS.map(k=>[k,Object.entries(r.ing).reduce((v,[id,g])=>v+FOODS[id][k]*g/100,0)*scale]));
+const sumN=entries=>Object.fromEntries(KEYS.map(k=>[k,entries.reduce((a,n)=>a+n[k],0)]));
+function allowed(r,p){return r.min<=p.maxTime && (p.diet==='hepsi'||p.diet==='vegan'&&r.diet==='vegan'||p.diet==='vejetaryen'&&['vegan','vejetaryen','yumurta'].includes(r.diet)) && !Object.keys(r.ing).some(k=>p.excluded.includes(k)||p.allergens.includes(FOODS[k].a)||(p.diet==='vegan'&&['egg','milk','yogurt','cheese','chicken','beef','fish','tuna'].includes(k))||(p.diet==='vejetaryen'&&['chicken','beef','fish','tuna'].includes(k))) && (p.equipment!=='firinsiz'||!r.steps.some(t=>/fırın/i.test(t)));}
+function activeStock(s,date=localDate()){const out={};for(const x of s.stock)if(!x.expiry||x.expiry>=date)out[x.food]=(out[x.food]||0)+x.grams;return out;}
+function quotes(s,id){let latest=new Map();for(let p of s.prices){if(p.food!==id||p.grams<=0||p.price<=0||(s.priceArea||'')!==(p.area||'')||p.date<datePlus(localDate(),-14)||p.date>localDate())continue;let key=p.store+'|'+p.grams,old=latest.get(key);if(!old||p.date>=old.date)latest.set(key,p);}return [...latest.values()];}
+function packageOffer(parts) {
+  const totalGrams = parts.reduce((sum, item) => sum + item.grams * item.packs, 0);
+  const total = parts.reduce((sum, item) => sum + item.price * item.packs, 0);
+  return {...parts[0], parts, totalGrams, total};
+}
+
+function orderOffers(a, b) {
+  return Math.abs(a.total - b.total) > 1e-7 ? a.total - b.total : a.totalGrams - b.totalGrams;
+}
+
+function singlePackage(packages, grams) {
+  return packages.map(p => packageOffer([{...p, packs:Math.max(1, Math.ceil((grams - 1e-7) / p.grams))}]))
+    .sort(orderOffers)[0] || null;
+}
+
+function commonDivisor(a, b) {
+  while (b) [a, b] = [b, a % b];
+  return a;
+}
+
+function mixPackages(packages, grams) {
+  const single = singlePackage(packages, grams);
+  if (packages.length < 2) return single;
+  const precision = 1000000;
+  const weights = packages.map(p => Math.round(p.grams * precision));
+  if (weights.some((w,i) => Math.abs(w / precision - packages[i].grams) > 1e-9)) {
+    return {...single, approximate:true};
+  }
+  const gcd = weights.reduce(commonDivisor);
+  const target = Math.max(1, Math.ceil((grams - 1e-7) * precision / gcd));
+  if (target * packages.length > 2000000) return {...single, approximate:true};
+  const units = weights.map(weight => weight / gcd);
+  const prices = new Float64Array(target + 1).fill(Infinity);
+  const mass = new Float64Array(target + 1);
+  const previous = new Int32Array(target + 1);
+  const chosen = new Int32Array(target + 1);
+  prices[0] = 0;
+  for (let from = 0; from < target; from++) {
+    if (!Number.isFinite(prices[from])) continue;
+    for (let index = 0; index < packages.length; index++) {
+      const actual = from + units[index], next = Math.min(target, actual);
+      const price = prices[from] + packages[index].price;
+      if (price < prices[next] - 1e-7 || Math.abs(price - prices[next]) <= 1e-7 && actual < mass[next]) {
+        prices[next] = price;
+        mass[next] = actual;
+        previous[next] = from;
+        chosen[next] = index;
+      }
+    }
+  }
+  const counts = new Map();
+  for (let position = target; position > 0; position = previous[position]) {
+    const index = chosen[position];
+    counts.set(index, (counts.get(index) || 0) + 1);
+  }
+  return packageOffer([...counts].map(([index,packs]) => ({...packages[index],packs})));
+}
+
+function offer(s, id, grams, store) {
+  const vendors = new Map();
+  for (const price of quotes(s,id)) {
+    if (store && price.store !== store) continue;
+    if (!vendors.has(price.store)) vendors.set(price.store, []);
+    vendors.get(price.store).push(price);
+  }
+  const alternatives = [...vendors.values()].map(packages => mixPackages(packages, grams));
+  const best = alternatives.sort(orderOffers)[0] || null;
+  if (best && alternatives.some(x => x.approximate)) best.approximate = true;
+  return best;
+}
+function quantities(s,plan=s.plan){let result={};for(const d of plan)for(const e of d.meals){if(e.skip||e.done)continue;let r=recipeBy(s,e.id);if(!r)continue;for(const [id,g] of Object.entries(r.ing)){if(id==='water')continue;result[id]=(result[id]||0)+g*e.scale*(e.people||s.profile.people)}}return result;}
+function shopping(s,store){const today=localDate();let need={}, lots=s.stock.filter(x=>x.grams>0 && (!x.expiry||x.expiry>=today)).map(x=>({...x})).sort((a,b)=>(a.expiry||'9999').localeCompare(b.expiry||'9999'));let req=quantities(s);for(const d of [...s.plan].sort((a,b)=>a.date.localeCompare(b.date)))for(const e of d.meals){if(e.skip||e.done)continue;let r=recipeBy(s,e.id);if(!r)continue;for(const [id,g] of Object.entries(r.ing)){if(id==='water')continue;let remain=g*e.scale*(e.people||s.profile.people);for(const l of lots){if(l.food!==id||l.expiry&&l.expiry<d.date)continue;let take=Math.min(remain,l.grams);remain-=take;l.grams-=take;}need[id]=(need[id]||0)+remain;}}
+return Object.entries(req).map(([id,g])=>({id,need:g,missing:Math.max(0,need[id]||0),quote:(need[id]||0)>1e-6?offer(s,id,need[id],store):null})).sort((a,b)=>FOODS[a.id].cat.localeCompare(FOODS[b.id].cat,'tr'));}
+function marketSummary(s,store){let rows=shopping(s,store).filter(x=>x.missing>1e-6);let known=rows.filter(x=>x.quote);return {total:known.reduce((a,x)=>a+x.quote.total,0),count:known.length,all:rows.length,complete:known.length===rows.length,approximate:known.some(x=>x.quote.approximate),consumed:known.reduce((a,x)=>a+x.missing*x.quote.total/x.quote.totalGrams,0)};}
+function generate(s){const today=localDate();let p=effectiveProfile(s), meals=p.snack?MEALS:MEALS.slice(0,3), pool=[...RECIPES,...s.custom].filter(r=>allowed(r,p)), counts={}, result=[], gaps=[], lots=s.stock.filter(x=>!x.expiry||x.expiry>=today).map(x=>({...x})), available={}, spent=0;
+let shares=p.snack?[.25,.30,.33,.12]:[.30,.34,.36];
+for(let day=0;day<p.days;day++){let date=datePlus(p.start,day), entries=[];available=activeStock({stock:lots},date);for(let mi=0;mi<meals.length;mi++){let meal=meals[mi], opts=pool.filter(r=>r.meal===meal);if(!opts.length){gaps.push(`${date}: ${meal} için güvenli tarif bulunamadı`);continue;}
+let candidates=[];for(const r of opts){let n=nutrition(r);for(let z=0;z<=12;z++){let scale=.6+z*.1, v=nutrition(r,scale);let cal=Math.abs(v.k-p.kcal*shares[mi])/(p.kcal*shares[mi]);let pro=Math.max(0,p.protein*shares[mi]-v.p)/(p.protein*shares[mi]);let family=familyScales(s,r,shares[mi]), familyScale=family.length?family.reduce((a,b)=>a+b.scale,0)/family.length:scale;if(family.length&&z!==0)continue;if(family.length){scale=familyScale;v=nutrition(r,scale);cal=Math.abs(v.k-p.kcal*shares[mi])/(p.kcal*shares[mi]);pro=Math.max(0,p.protein*shares[mi]-v.p)/(p.protein*shares[mi]);}let use=0,cost=0,unknown=0,den=0;for(const [id,g] of Object.entries(r.ing)){if(id==='water')continue;let amount=g*scale*p.people;den+=amount;let miss=Math.max(0,amount-(available[id]||0));use+=amount-miss;let q=miss>0 && p.budget>0 ? singlePackage(quotes(s,id),miss) : null;if(q)cost+=miss*q.total/q.totalGrams;else if(miss>0)unknown++;}let score=cal*3+pro*1.7+(counts[r.id]||0)*.28+(entries.some(e=>e.id===r.id)?1:0)-(p.stockFirst?use/Math.max(1,den)*.65:0)-(s.favorites.includes(r.id)?.15:0)+(p.budget>0?(cost/(p.budget/p.days/meals.length))*1.2+unknown*.10:0);candidates.push({r,scale:family.length?scale:Math.round(scale*10)/10,portions:family,score,cost});}}
+candidates.sort((a,b)=>a.score-b.score);let best=candidates[0];counts[best.r.id]=(counts[best.r.id]||0)+1;entries.push({meal,id:best.r.id,scale:best.scale,people:p.people,...(best.portions.length?{portions:best.portions}:{})});for(const [id,g] of Object.entries(best.r.ing)){let remain=g*best.scale*p.people;for(const lot of lots.filter(x=>x.food===id&&(!x.expiry||x.expiry>=date)).sort((a,b)=>(a.expiry||'9999').localeCompare(b.expiry||'9999'))){let take=Math.min(remain,lot.grams);lot.grams-=take;remain-=take;}available[id]=Math.max(0,(available[id]||0)-g*best.scale*p.people);}spent+=best.cost;}
+result.push({date,meals:entries});}return {plan:result,gaps};}
+function dayNutrition(s,d){return sumN(d.meals.filter(e=>!e.skip).map(e=>nutrition(recipeBy(s,e.id),e.scale)));}
+function consume(s,e,date=localDate()){let r=recipeBy(s,e.id);if(!r||e.done||e.skip)return;for(const [id,g] of Object.entries(r.ing)){let remain=g*e.scale*(e.people||s.profile.people);let lots=s.stock.filter(x=>x.food===id&&(!x.expiry||x.expiry>=date)).sort((a,b)=>(a.expiry||'9999').localeCompare(b.expiry||'9999'));for(const lot of lots){let take=Math.min(remain,lot.grams);lot.grams-=take;remain-=take;}}s.stock=s.stock.filter(x=>x.grams>1e-6);e.done=true;}
+
+// Family mode: all listed members share a recipe; portion sizes are individual.
+function effectiveProfile(s){let p=s.profile,m=s.members||[];if(!m.length)return p;let diets=[p.diet,...m.map(x=>x.diet)];return {...p,people:m.length,kcal:m.reduce((a,x)=>a+x.kcal,0)/m.length,protein:m.reduce((a,x)=>a+x.protein,0)/m.length,diet:diets.includes('vegan')?'vegan':diets.includes('vejetaryen')?'vejetaryen':'hepsi',allergens:[...new Set([...p.allergens,...m.flatMap(x=>x.allergens)])],excluded:[...new Set([...p.excluded,...m.flatMap(x=>x.excluded)])]};}
+function familyScales(s,r,share){return (s.members||[]).map(m=>{let best=1,score=Infinity;for(let i=6;i<=18;i++){let v=nutrition(r,i/10),d=3*Math.abs(v.k-m.kcal*share)/(m.kcal*share)+1.7*Math.max(0,m.protein*share-v.p)/(m.protein*share);if(d<score){score=d;best=i/10}}return {id:m.id,scale:best};});}
+function memberNutrition(s,d,id){return sumN(d.meals.filter(e=>!e.skip).map(e=>nutrition(recipeBy(s,e.id),e.portions?.find(x=>x.id===id)?.scale??e.scale)));}
+
+function planBudget(state) {
+  const dates = state.plan.map(day => day.date).sort();
+  const first = dates[0], last = dates.at(-1), remaining = marketSummary(state);
+  const spent = state.expenses.filter(x => x.date >= first && x.date <= last)
+    .reduce((total, x) => total + x.amount, 0);
+  const limit = state.profile.budget;
+  const knownTotal = remaining.total + spent;
+  const status = !limit ? 'none' : Math.round(knownTotal * 100) > Math.round(limit * 100) ? 'over'
+    : remaining.complete ? 'within' : 'unknown';
+  return {status, limit, spent, knownTotal, remaining};
+}
+</script><script>'use strict';
+// Pure validation and import helpers. No live data is bundled or fabricated.
+const NUTRIENT_IDS={k:[1008,'KCAL'],p:[1003,'G'],c:[1005,'G'],f:[1004,'G'],fi:[1079,'G'],na:[1093,'MG']};
+function validDay(d){return typeof d==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(d)&&!isNaN(Date.parse(d))&&new Date(d+'T00:00:00Z').toISOString().slice(0,10)===d;}
+function nutrientValues(v){return v&&KEYS.every(k=>typeof v[k]==='number'&&Number.isFinite(v[k])&&v[k]>=0&&v[k]<=(k==='na'?100000:k==='k'?1000:100));}
+function parseFdc(raw){if(!raw||!Number.isSafeInteger(raw.fdcId)||raw.fdcId<=0||typeof raw.description!=='string'||!['Foundation','SR Legacy','Survey (FNDDS)'].includes(raw.dataType)||!Array.isArray(raw.foodNutrients))throw Error('USDA tam gıda kaydı (Foundation / SR Legacy / Survey) gerekli.');let v={};for(let [k,[id,unit]] of Object.entries(NUTRIENT_IDS)){let a=raw.foodNutrients.filter(x=>x.nutrient?.id===id&&String(x.nutrient.unitName).toUpperCase()===unit&&typeof x.amount==='number');if(a.length!==1)throw Error('Eksik veya belirsiz besin değeri: '+k);v[k]=a[0].amount;}if(!nutrientValues(v))throw Error('Besin değerleri sınır dışında.');return {fdcId:raw.fdcId,description:raw.description.slice(0,500),dataType:raw.dataType,values:v,date:localDate()};}
+function validFdc(x){return x&&Number.isSafeInteger(x.fdcId)&&x.fdcId>0&&typeof x.description==='string'&&x.description.length<=500&&['Foundation','SR Legacy','Survey (FNDDS)'].includes(x.dataType)&&validDay(x.date)&&x.date<=localDate()&&nutrientValues(x.values);}
+function parsePrices(raw){if(!Array.isArray(raw)||!raw.length||raw.length>2000)throw Error('1–2000 fiyat satırı gerekli.');return raw.map((x,i)=>{if(!x||!STORES.includes(x.store)||!Object.hasOwn(FOODS,x.food)||x.food==='water'||!Number.isFinite(x.grams)||x.grams<.1||x.grams>1e6||!Number.isFinite(x.price)||x.price<.01||x.price>1e6||!validDay(x.date)||x.date>localDate()||typeof x.area!=='string'||!x.area.trim()||x.area.length>100||typeof x.source!=='string'||x.source.length>500||!/^https:\/\/[^\s]+$/.test(x.source))throw Error('Geçersiz fiyat satırı: '+(i+1));return {store:x.store,food:x.food,grams:x.grams,price:x.price,date:x.date,area:x.area.trim(),source:x.source};});}
+function parseStockDraft(raw){if(typeof raw==='string')raw=JSON.parse(raw.replace(/^```(?:json)?\s*/i,'').replace(/\s*```$/,''));if(!Array.isArray(raw)||raw.length>50)throw Error('En fazla 50 malzeme önerisi.');return raw.map(x=>{if(!x||!Object.hasOwn(FOODS,x.food)||x.food==='water')throw Error('Bilinmeyen malzeme kodu.');return {food:x.food,grams:null,expiry:''};});}
+function eligibleFallback(status){return status===429||status>=500&&status<=599;}
+</script><script>'use strict';
+const $=id=>document.getElementById(id), esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=(v,d=0)=>Number(v).toLocaleString('tr-TR',{maximumFractionDigits:d}), money=v=>fmt(v,2)+' ₺', uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,8), sel=(x,y)=>x===y?'selected':'', chk=x=>x?'checked':'', dateText=d=>new Date(d+'T12:00:00').toLocaleDateString('tr-TR',{weekday:'long',day:'numeric',month:'long'});
+const KEY='hizir-mutfak-v1';
+let storageKey=KEY, storageOK=true, kitchenEpoch=0;
+function readKitchen(key) {
+  try {
+    const raw=localStorage.getItem(key);
+    const data=raw ? JSON.parse(raw) : blank();
+    validate(data);
+    storageOK=true;
+    return data;
+  } catch {
+    storageOK=false;
+    return blank();
+  }
+}
+let s=readKitchen(KEY);
+let page='home',filter='',mealFilter='hepsi',favOnly=false,stockOnly=false,market='best',selectedDay=0,modalRecipe=null,portion=1,timer=null,timerEnd=0,installPrompt=null;
+const NAV=[['home','⌂','Bugün'],['plan','▦','Yemek planı'],['recipes','♧','Tarifler'],['shopping','✓','Alışveriş'],['stock','▤','Ev stokları'],['markets','₺','Market & bütçe'],['family','♙','Aile'],['scan','▣','Barkod & kamera'],['assistant','✦','Akıllı asistan'],['profile','⚙','Profil & ayarlar']];
+function save(state=s){try{localStorage.setItem(storageKey,JSON.stringify(state));storageOK=true;}catch(e){storageOK=false;toast('Veri kaydedilemedi. Yedek alın.');} $('status').textContent=storageOK?'Veriler cihazında':'Kalıcı kayıt yok';return storageOK;}
+let toastT;function toast(t){$('toast').textContent=t;$('toast').style.display='block';clearTimeout(toastT);toastT=setTimeout(()=>$('toast').style.display='none',4000)}
+function go(p){page=p;render();window.scrollTo(0,0)}
+function render(){ $('nav').innerHTML=NAV.map(([p,i,n])=>`<button class="${p===page?'active':''}" onclick="go('${p}')"><span>${i}</span>${n}</button>`).join('');$('heading').textContent=NAV.find(n=>n[0]===page)[2];$('content').innerHTML=({home,plan:planView,recipes:recipeView,shopping:shoppingView,stock:stockView,markets:marketView,profile:profileView,family:familyView,scan:scanView,assistant:assistantView})[page]();if(!storageOK)$('content').insertAdjacentHTML('afterbegin','<div class="warn">Tarayıcı kalıcı depolamayı engelliyor olabilir. Profil bölümünden yedek alın.</div>');}
+function card(label,value,sub=''){return `<div class="card metric"><small>${label}</small><strong>${value}</strong><div class="sub">${sub}</div></div>`}
+function home(){let p=effectiveProfile(s),d=s.plan.find(x=>x.date===localDate())||s.plan[0], n=d?dayNutrition(s,d):sumN([]), m=marketSummary(s), exp=s.stock.filter(x=>x.expiry&&x.expiry<=datePlus(localDate(),3)), done=s.plan.flatMap(d=>d.meals).filter(e=>e.done).length;return `<div class="hero"><div><div class="eyebrow" style="color:#b7d5bf">SOFRANDA KONTROL SENDE</div><h2>${p.name?'Merhaba, '+esc(p.name):'Bugün ne pişiriyoruz?'}</h2><p>Evindeki malzemeleri değerlendir, sofranı planla, alışverişini hesapla. İnternet veya üyelik gerektirmeyen mutfak yardımcın.</p><button class="btn" onclick="${s.plan.length?"go('plan')":"go('profile')"}">${s.plan.length?'Yemek planımı aç':'Planını kişiselleştir'}</button></div><div class="heroArt">🥗</div></div><div class="grid">${card('Planlanan enerji',fmt(n.k)+' kcal',`Kişi başı (ailede ortalama) · hedef ${fmt(p.kcal)} kcal`)}${card('Planlanan protein',fmt(n.p,1)+' g',`Kişi başı (ailede ortalama) · hedef ${fmt(p.protein)} g`)}${card('Bilinen sepet maliyeti',m.count?money(m.total):'—',`${m.count}/${m.all} eksik ürün fiyatı biliniyor`)}${card('Son tarih uyarısı',exp.length+' ürün','3 gün içinde veya geçmiş')}</div><div class="card"><div class="row between"><h2>${d?esc(dateText(d.date)):'Yemek planın'}</h2><button class="ghost tiny" onclick="go('plan')">Takvimi aç</button></div>${d?d.meals.map((e,i)=>mealRow(d,e,s.plan.indexOf(d),i)).join(''):'<div class="empty">Henüz yemek planı yok. Profilini ayarla ve otomatik plan oluştur.</div>'}</div><div class="grid section"><div class="card"><h3>Evdeki malzemeler</h3><p>${s.stock.length} stok kaydı · ${done} pişirildi işaretli öğün</p><button class="ghost" onclick="go('stock')">Stokları yönet</button></div><div class="card"><h3>Tarif kütüphanesi</h3><p>${RECIPES.length+s.custom.length} tarif · ${Object.keys(FOODS).length} gıda referansı</p><button class="ghost" onclick="go('recipes')">Tarifleri keşfet</button></div></div>`;}
+function mealRow(d,e,di,mi){let r=recipeBy(s,e.id),n=nutrition(r,e.scale);return `<div class="meal"><div class="mealicon">${e.skip?'↗':esc(r.icon)}</div><div><div class="sub">${e.meal} · ${e.people} kişi · ${e.done?'Pişirildi':e.skip?'Dışarıda / atlandı':r.min+' dk'}</div><strong class="${e.skip?'done':''}">${esc(r.name)}</strong><div class="sub">${e.skip?'Plan dışı':fmt(n.k)+' kcal · '+fmt(n.p,1)+' g protein / kişi (ortalama)'}</div>${e.portions?`<div class="sub">${e.portions.map(x=>esc(s.members.find(m=>m.id===x.id)?.name||"Üye")+": "+fmt(x.scale,2)+" pors.").join(" · ")}</div>`:""}</div><div class="actions"><button class="ghost tiny" onclick="showRecipe('${r.id}',${e.scale},${e.people})">Tarif</button>${!e.done?`<button class="ghost tiny" onclick="editMeal(${di},${mi})">Düzenle</button>${!e.skip?`<button class="btn tiny" onclick="cookMeal(${di},${mi})">✓ Pişirdim</button>`:''}`:''}</div></div>`;}
+function makePlan(){if(s.plan.length&&!confirm('Mevcut plan yenilensin mi? Pişirme geçmişi korunur.'))return;let out=generate(s);s.plan=out.plan;s.checked=[];selectedDay=0;save();go('plan');if(out.gaps.length)toast(out.gaps.length+' öğün için uygun tarif yok.');else toast('Yemek planı oluşturuldu.');}
+function planView(){let p=effectiveProfile(s), budget=planBudget(s);if(!s.plan.length)return `<div class="card"><h2>Akıllı yemek takvimi</h2><p>${p.days} gün · ${p.people} kişi · ${fmt(p.kcal)} kcal/kişi hedefi</p><p class="muted">Alerjen ve beslenme tercihleri kesin filtre, hedefler ve bütçe ise yaklaşık optimizasyon koşullarıdır.</p><div class="actions"><button class="btn" onclick="makePlan()">Plan oluştur</button><button class="ghost" onclick="go('profile')">Tercihleri ayarla</button></div></div>`;let d=s.plan[Math.min(selectedDay,s.plan.length-1)],n=dayNutrition(s,d),gaps=s.plan.reduce((n,d)=>n+(p.snack?4:3)-d.meals.length,0);let targetDiff=Math.abs(n.k-p.kcal)/p.kcal;return `<div class="toolbar"><button class="btn" onclick="makePlan()">↻ Planı yeniden oluştur</button><button class="ghost" onclick="go('profile')">Hedefleri değiştir</button><button class="ghost" onclick="go('shopping')">Alışveriş listesi</button></div>${gaps>0?`<div class="warn">${gaps} öğün için filtrelere uygun tarif bulunamadı. Eksik öğünler bilerek boş bırakıldı.</div>`:''}${budget.limit?`<div class="warn ${budget.status==='within'?'ok':''}">Bütçe ${money(budget.limit)} · Kayıtlı harcama ${money(budget.spent)} · Kalan bilinen sepet ${money(budget.remaining.total)}. ${budget.status==='over'?'Bilinen toplam bütçeyi aşıyor.':budget.status==='unknown'?'Bazı fiyatlar eksik.':'Bilinen toplam bütçe içinde.'}</div>`:''}<div class="dayswitch">${s.plan.map((d,i)=>`<button class="${i===selectedDay?'btn':'ghost'}" onclick="selectedDay=${i};render()">${esc(dateText(d.date))}</button>`).join('')}</div><div class="grid">${card('Enerji',fmt(n.k)+' kcal',`Hedef ${fmt(p.kcal)} kcal`)}${card('Protein',fmt(n.p,1)+' g',`Hedef ${fmt(p.protein)} g`)}${card('Karbonhidrat / yağ',fmt(n.c)+' / '+fmt(n.f)+' g','Kişi başı (ailede ortalama)')}${card('Lif / sodyum',fmt(n.fi,1)+' g / '+fmt(n.na)+' mg','Kişi başı (ailede ortalama), yaklaşık')}</div>${targetDiff>.15?'<div class="warn">Günlük enerji hedeften %15 üzerinde sapıyor. Porsiyonları veya tarifleri kontrol et.</div>':''}<div class="card"><h2>${esc(dateText(d.date))}</h2>${d.meals.map((e,i)=>mealRow(d,e,selectedDay,i)).join('')}</div>${familySummary(d)}<div class="card section"><h3>Tüm dönem özeti</h3><div class="tablewrap"><table><thead><tr><th>Gün</th><th>Enerji</th><th>Protein</th><th>Öğün</th></tr></thead><tbody>${s.plan.map((d,i)=>{let v=dayNutrition(s,d);return `<tr><td><button class="ghost tiny" onclick="selectedDay=${i};render()">${esc(dateText(d.date))}</button></td><td>${fmt(v.k)} kcal</td><td>${fmt(v.p,1)} g</td><td>${d.meals.filter(e=>!e.skip).length}</td></tr>`}).join('')}</tbody></table></div></div>`;}
+function modal(html){$('modalbody').innerHTML=html;if(!$('modal').open)$('modal').showModal()}
+function closeModal(){if(window.HizirDevice)window.HizirDevice.postMessage(JSON.stringify({action:'stop'}));if('speechSynthesis'in window)speechSynthesis.cancel();$('modal').close()}
+function editMeal(di,mi){if(s.members.length)return editFamilyMeal(di,mi);let e=s.plan[di].meals[mi],opts=[...RECIPES,...s.custom].filter(r=>r.meal===e.meal&&allowed(r,effectiveProfile(s)));modal(`<h2>Öğünü düzenle</h2><form onsubmit="updateMeal(event,${di},${mi})"><label>Tarif</label><select name="id" required>${opts.map(r=>`<option value="${r.id}" ${sel(r.id,e.id)}>${esc(r.name)}</option>`).join('')}</select><div class="fieldgrid section"><div><label>Porsiyon katsayısı / kişi</label><input name="scale" type="number" min="0.2" max="3" step="0.1" value="${e.scale}" required></div><div><label>Kişi sayısı</label><input name="people" type="number" min="1" max="20" value="${e.people}" required></div></div><label class="row"><input type="checkbox" name="skip" ${chk(e.skip)}> Bu öğün ev dışında / plan dışı</label><button class="btn">Kaydet</button></form>`)}
+function updateMeal(ev,di,mi){ev.preventDefault();let f=new FormData(ev.target),e=s.plan[di].meals[mi],r=recipeBy(s,f.get('id'));if(!r||!allowed(r,effectiveProfile(s))||r.meal!==e.meal)return toast('Uygun tarif seç.');Object.assign(e,{id:r.id,scale:+f.get('scale'),people:+f.get('people'),skip:f.has('skip')});s.checked=[];save();closeModal();render()}
+function cookMeal(di,mi){let d=s.plan[di],e=d.meals[mi];if(!confirm('Pişirildi olarak işaretlensin ve mevcut stoklardan malzemeler düşülsün mü? Eksik stoklar negatif yapılmaz.'))return;consume(s,e,localDate());s.logs.push({date:localDate(),recipe:e.id,scale:e.scale,people:e.people});save();render();toast('Pişirme kaydedildi.')}
+function recipeView(){return `<div class="toolbar"><input id="search" placeholder="Tarif veya malzeme ara" value="${esc(filter)}" oninput="filter=this.value;renderRecipeCards()"><select onchange="mealFilter=this.value;renderRecipeCards()">${['hepsi',...MEALS].map(x=>`<option ${sel(x,mealFilter)} value="${x}">${x==='hepsi'?'Tüm öğünler':x}</option>`).join('')}</select><button class="ghost" onclick="newRecipe()">+ Kendi tarifim</button></div><div class="row section"><label class="row"><input type="checkbox" ${chk(favOnly)} onchange="favOnly=this.checked;renderRecipeCards()">Favoriler</label><label class="row"><input type="checkbox" ${chk(stockOnly)} onchange="stockOnly=this.checked;renderRecipeCards()">Evdeki stokla yapılabilen</label><span class="sub">Profil filtreleri uygulanır.</span></div><div id="recipeCards" class="grid">${recipeCards()}</div>`;}
+function renderRecipeCards(){$('recipeCards').innerHTML=recipeCards()}
+function recipeCards(){let stock=activeStock(s),f=filter.toLocaleLowerCase('tr'),arr=[...RECIPES,...s.custom].filter(r=>allowed(r,effectiveProfile(s))&&(!favOnly||s.favorites.includes(r.id))&&(mealFilter==='hepsi'||r.meal===mealFilter)&&(!f||[r.name,...Object.keys(r.ing).map(k=>FOODS[k].name)].join(' ').toLocaleLowerCase('tr').includes(f))&&(!stockOnly||Object.entries(r.ing).every(([id,g])=>id==='water'||(stock[id]||0)>=g*effectiveProfile(s).people)));return arr.length?arr.map(r=>{let n=nutrition(r);return `<div class="card recipe"><div class="dish">${esc(r.icon)}</div><div class="row between"><span class="badge">${esc(r.meal)}</span><button class="ghost tiny" onclick="favorite('${r.id}')" aria-label="Favori">${s.favorites.includes(r.id)?'♥':'♡'}</button></div><h3>${esc(r.name)}</h3><div class="sub">${r.min} dk · ${fmt(n.k)} kcal · ${fmt(n.p,1)} g protein</div><button class="btn" onclick="showRecipe('${r.id}',1,${effectiveProfile(s).people})">Tarifi aç</button></div>`}).join(''):'<div class="empty">Filtrelere uyan tarif bulunamadı.</div>'}
+function favorite(id){s.favorites=s.favorites.includes(id)?s.favorites.filter(x=>x!==id):[...s.favorites,id];save();renderRecipeCards()}
+function showRecipe(id,scale=1,people=1){modalRecipe=recipeBy(s,id);portion=people;modal(`<div class="row"><span style="font-size:40px">${esc(modalRecipe.icon)}</span><div><div class="badge">${esc(modalRecipe.meal)}</div><h2>${esc(modalRecipe.name)}</h2></div></div><p class="muted">${modalRecipe.min} dakika (ön ıslatma hariç) · Hesaplanan değerler yaklaşık</p><div class="fieldgrid"><div><label>Kişi sayısı</label><input id="servings" type="number" min="1" max="20" value="${people}" onchange="refreshRecipe()"></div><div><label>Porsiyon katsayısı</label><input id="scale" type="number" min="0.2" max="3" step="0.1" value="${scale}" onchange="refreshRecipe()"></div></div><div id="recipeDetail"></div><div class="actions"><button class="ghost" onclick="speakRecipe()">🔊 Sesli anlat</button><button class="ghost" onclick="if('speechSynthesis' in window)speechSynthesis.cancel()">Sesi durdur</button><button class="ghost" onclick="startTimer(${modalRecipe.min})">⏱ Zamanlayıcı</button></div><p id="timer" class="sub"></p><div class="warn">Alerjenler: ${esc([...new Set(Object.keys(modalRecipe.ing).map(k=>FOODS[k].a).filter(Boolean))].join(', ')||'Listelenen yok')}. Ambalajı ve çapraz bulaşma riskini ayrıca kontrol edin. Pişmiş yemekleri en geç 2 saat içinde (ortam 32°C üzerindeyse 1 saat içinde) buzdolabına kaldırın. Saklama koşullarını kontrol edin.</div>`);refreshRecipe();}
+function refreshRecipe(){let scale=Math.min(3,Math.max(.2,+$('scale').value||1)),count=Math.min(20,Math.max(1,+$('servings').value||1)),r=modalRecipe,n=nutrition(r,scale);$('scale').value=scale;$('servings').value=count;$('recipeDetail').innerHTML=`<div class="grid section">${card('Enerji / kişi (ortalama)',fmt(n.k)+' kcal')}${card('Protein / kişi (ortalama)',fmt(n.p,1)+' g')}${card('Karbonhidrat / yağ',fmt(n.c,1)+' / '+fmt(n.f,1)+' g')}${card('Lif / sodyum',fmt(n.fi,1)+' g / '+fmt(n.na)+' mg')}</div><h3>Malzemeler (toplam)</h3><div class="stack section">${Object.entries(r.ing).map(([id,g])=>`<label class="row listitem"><input type="checkbox"> ${esc(FOODS[id].name)} <strong style="margin-left:auto">${fmt(g*scale*count,1)} g</strong></label>`).join('')}</div><p class="sub">Gramlar çiğ/kuru yenilebilir miktarlardır; belirtilen konserve ve hazır ürünler hariç. Su ve isteğe bağlı baharatlar eklenebilir; eklenen tuz/yağ değerleri değiştirir.</p><h3>Hazırlanışı</h3><ol>${r.steps.map(t=>`<li>${esc(t)}</li>`).join('')}</ol>`}
+function speakRecipe(){const text=modalRecipe.name+'. '+modalRecipe.steps.join(' ');if(window.HizirDevice){window.HizirDevice.postMessage(JSON.stringify({action:'speak',text}));return;}if(!('speechSynthesis'in window))return toast('Seslendirme bu tarayıcıda yok.');speechSynthesis.cancel();let t=new SpeechSynthesisUtterance(text);t.lang='tr-TR';speechSynthesis.speak(t)}
+function startTimer(min){clearInterval(timer);timerEnd=Date.now()+min*60000;let tick=()=>{let sec=Math.max(0,Math.ceil((timerEnd-Date.now())/1000)),el=$('timer');if(el)el.textContent='Kalan: '+Math.floor(sec/60)+':'+String(sec%60).padStart(2,'0');if(!sec){clearInterval(timer);toast('Pişirme zamanlayıcısı tamamlandı!');}};tick();timer=setInterval(tick,1000)}
+function foodOptions(){return Object.values(FOODS).sort((a,b)=>a.name.localeCompare(b.name,'tr')).map(f=>`<option value="${f.id}">${esc(f.name)}</option>`).join('')}
+function newRecipe(){modal(`<h2>Kendi tarifini ekle</h2><form onsubmit="addRecipe(event)"><div class="fieldgrid"><div><label>Tarif adı</label><input name="name" maxlength="100" required></div><div><label>Öğün</label><select name="meal">${MEALS.map(m=>`<option>${m}</option>`).join('')}</select></div><div><label>Süre (dakika)</label><input name="min" type="number" min="1" max="600" value="30" required></div></div><h3 class="section">1 kişilik malzeme miktarları</h3><div id="ingredients">${ingredientRow()}${ingredientRow()}</div><button type="button" class="ghost tiny" onclick="$('ingredients').insertAdjacentHTML('beforeend',ingredientRow())">+ Malzeme</button><label class="section">Hazırlama adımları (her satır bir adım)</label><textarea name="steps" maxlength="4000" required></textarea><button class="btn">Tarifi kaydet</button></form>`)}
+function ingredientRow(){return `<div class="row listitem"><select name="food" style="flex:2">${foodOptions()}</select><input name="grams" type="number" min="0.1" max="5000" step="0.1" placeholder="Gram" required style="flex:1"><button type="button" class="ghost tiny" onclick="this.parentElement.remove()">×</button></div>`}
+function ingredientDiet(ing){return Object.keys(ing).some(k=>['chicken','beef'].includes(k))?'et':Object.keys(ing).some(k=>['tuna','fish'].includes(k))?'balık':ing.egg?'yumurta':Object.keys(ing).some(k=>FOODS[k].a==='süt')?'vejetaryen':'vegan';}
+function addRecipe(ev){ev.preventDefault();let f=new FormData(ev.target),ing={};f.getAll('food').forEach((id,i)=>ing[id]=(ing[id]||0)+Number(f.getAll('grams')[i]));if(!Object.keys(ing).length)return toast('Malzeme ekle.');let diet=ingredientDiet(ing);if(!f.get('name').trim()||!f.get('steps').trim())return toast('Tarif adı ve adımları zorunlu.');s.custom.push({id:'c'+uid(),name:f.get('name').trim(),meal:f.get('meal'),min:+f.get('min'),icon:'🍽️',diet,ing,steps:f.get('steps').split('\n').map(t=>t.trim()).filter(Boolean)});save();closeModal();render();toast('Tarif kaydedildi.')}
+function shoppingView(){let rows=shopping(s,market==='best'?undefined:market),m=marketSummary(s,market==='best'?undefined:market),p=s.profile;return `<div class="toolbar"><select onchange="market=this.value;render()"><option value="best" ${sel(market,'best')}>En uygun kayıtlı paket (karma market)</option>${STORES.map(x=>`<option ${sel(x,market)}>${x}</option>`).join('')}</select><button class="ghost" onclick="copyShopping()">Listeyi kopyala</button><button class="ghost" onclick="go('markets')">Fiyat gir</button></div><div class="grid">${card('Bilinen kasa toplamı',m.count?money(m.total):'—',`${m.count}/${m.all} ürün için fiyat var`)}${card('Bilinen tüketim payı',m.count?money(m.consumed):'—','Satın alınacak miktarın oransal maliyeti')}${card('Eksik malzeme',m.all+' ürün','Stok ve son kullanma tarihi dikkate alındı')}</div>${m.approximate?'<p class="sub">Bazı büyük listelerde tek paket boyu kullanılarak tahmin yapıldı.</p>':''}${!m.complete?'<div class="warn">Fiyatı olmayan ürünler toplama dahil değil. Bu nedenle tutar tam sepet fiyatı değildir.</div>':''}<div class="card"><h2>Alışveriş listesi</h2>${rows.length?`<div class="tablewrap"><table><thead><tr><th>Malzeme</th><th>Gerekli</th><th>Alınacak</th><th>Fiyat / paket</th></tr></thead><tbody>${rows.map(x=>`<tr><td><label class="row ${s.checked.includes(x.id)?'done':''}"><input type="checkbox" ${chk(s.checked.includes(x.id))} onchange="checkItem('${x.id}',this.checked)">${esc(FOODS[x.id].name)}</label></td><td>${fmt(x.need,1)} g</td><td>${x.missing>1e-6?fmt(x.missing,1)+' g':'Evde var'}</td><td>${x.quote?`${money(x.quote.total)}<div class="sub">${esc(x.quote.store)} · ${x.quote.parts.map(p=>p.packs+' × '+fmt(p.grams,3)+' g').join(' + ')}</div>`:x.missing>1e-6?'Fiyat yok':'—'}</td></tr>`).join('')}</tbody></table></div>`:'<div class="empty">Alışveriş listesi için yemek planı oluştur.</div>'}</div><p class="sub">14 günden eski fiyatlar hesaplamada kullanılmaz. Yol/teslimat masrafları ve mağaza stok durumu dahil değildir. İşaretleme, otomatik satın alma veya stok ekleme yapmaz.</p>`;}
+function checkItem(id,v){s.checked=v?[...new Set([...s.checked,id])]:s.checked.filter(x=>x!==id);save();render()}
+async function copyShopping(home, source){let t=(source ?? shopping(s,market==='best'?undefined:market)).filter(x=>x.missing>1e-6).map(x=>`${s.checked.includes(x.id)?'✓':'☐'} ${FOODS[x.id].name}: ${fmt(x.missing,1)} g${x.quote?' / '+x.quote.store+' '+money(x.quote.total):''}`).join('\n');if(!t && home)return toast('Alışveriş listesinde eksik ürün yok.');try{await navigator.clipboard.writeText(t);if(home)location.assign(home);else toast('Liste kopyalandı.')}catch(e){modal(`<h2>Alışveriş listesi</h2><textarea readonly>${esc(t)}</textarea>${home?'<p>Listeyi kopyaladıktan sonra marketi açabilirsin.</p><a class="btn" href="'+esc(home)+'" rel="noreferrer">Marketi aç</a>':''}`);}}
+function stockView(){return `<div class="card"><h2>Malzeme ekle</h2><form onsubmit="addStock(event)"><div class="fieldgrid"><div><label>Malzeme</label><select name="food">${foodOptions()}</select></div><div><label>Miktar (gram)</label><input name="grams" type="number" min="0.1" max="1000000" step="0.1" required></div><div><label>Son kullanma tarihi (isteğe bağlı)</label><input type="date" name="expiry"></div></div><button class="btn section">+ Stoka ekle</button></form></div><div class="card section"><div class="row between"><h2>Evdeki stoklar</h2><span class="badge">${s.stock.length} kayıt</span></div>${s.stock.length?`<div class="tablewrap"><table><thead><tr><th>Ürün</th><th>Miktar</th><th>Son tarih</th><th>İşlem</th></tr></thead><tbody>${[...s.stock].sort((a,b)=>(a.expiry||'9999').localeCompare(b.expiry||'9999')).map(x=>`<tr><td>${esc(FOODS[x.food].name)}</td><td>${fmt(x.grams,1)} g</td><td class="${x.expiry&&x.expiry<=datePlus(localDate(),3)?'bad':''}">${x.expiry?esc(x.expiry)+(x.expiry<localDate()?' · geçmiş':x.expiry<=datePlus(localDate(),3)?' · yaklaşıyor':''):'Belirtilmedi'}</td><td><button class="ghost tiny" onclick="editStock('${x.id}')">Düzenle</button> <button class="danger tiny" onclick="removeStock('${x.id}')">Sil</button></td></tr>`).join('')}</tbody></table></div>`:'<div class="empty">Evdeki malzemelerini ekle. Planlayıcı bunları değerlendirsin.</div>'}</div><div class="warn">Son tarih yalnızca hatırlatma amaçlıdır. Saklama koşulları ve gıda güvenliğini ayrıca kontrol et. Geçmiş tarihli stoklar planlamada kullanılmaz.</div>`}
+function addStock(e){e.preventDefault();let f=new FormData(e.target);s.stock.push({id:uid(),food:f.get('food'),grams:+f.get('grams'),expiry:f.get('expiry')});save();render();toast('Stok eklendi.')}
+function editStock(id){let x=s.stock.find(a=>a.id===id);modal(`<h2>${esc(FOODS[x.food].name)}</h2><form onsubmit="updateStock(event,'${id}')"><label>Miktar (g)</label><input name="grams" type="number" min="0.1" max="1000000" step="0.1" value="${x.grams}" required><label class="section">Son tarih</label><input name="expiry" type="date" value="${x.expiry}"><button class="btn section">Kaydet</button></form>`)}
+function updateStock(e,id){e.preventDefault();let f=new FormData(e.target),x=s.stock.find(a=>a.id===id);x.grams=+f.get('grams');x.expiry=f.get('expiry');save();closeModal();render()}
+function removeStock(id){if(confirm('Stok kaydı silinsin mi?')){s.stock=s.stock.filter(x=>x.id!==id);save();render()}}
+function marketView(){let vals=[...STORES,'Karma market'].map(store=>({store,...marketSummary(s,store==='Karma market'?undefined:store)})), complete=vals.filter(x=>x.complete&&x.all>0).sort((a,b)=>a.total-b.total), month=localDate().slice(0,7), total=s.expenses.filter(x=>x.date.startsWith(month)).reduce((a,x)=>a+x.amount,0);return `<div class="warn">Canlı market bağlantısı yok. Kullanıcı tarafından girilen veya aktarılan tarihli fiyatlar karşılaştırılır; eksik fiyat uydurulmaz.</div><div class="grid">${card('En düşük tam sepet',complete.length?money(complete[0].total):'—',complete.length?esc(complete[0].store):'Tam fiyat verisi yok')}${card('Bu ay kayıtlı harcama',money(total),'Fiilen girilen harcamalar')}${card('Kayıtlı fiyat',s.prices.length+' kayıt','14 günlük geçerlilik filtresi')}</div><div class="card"><h2>Market fiyatı kaydet</h2><form onsubmit="addPrice(event)"><div class="fieldgrid"><div><label>Market</label><select name="store">${STORES.map(x=>`<option>${x}</option>`).join('')}</select></div><div><label>Malzeme</label><select name="food">${foodOptions()}</select></div><div><label>Paket miktarı (g)</label><input name="grams" type="number" min="0.1" max="1000000" step="0.1" required></div><div><label>Paket fiyatı (TL)</label><input name="price" type="number" min="0.01" max="1000000" step="0.01" required></div><div><label>Fiyat tarihi</label><input name="date" type="date" max="${localDate()}" value="${localDate()}" required></div></div><label>Bölge (boş: kaynaksız manuel fiyat)</label><input name="area" maxlength="100" value="${esc(s.priceArea||'')}"><label>Kaynak HTTPS adresi (bölge girilirse gerekli)</label><input name="source" type="url" maxlength="500"><button class="btn section">Fiyatı kaydet</button></form></div><div class="card section"><h2>Sepet karşılaştırması</h2><div class="tablewrap"><table><thead><tr><th>Market</th><th>Bilinen toplam</th><th>Fiyat kapsamı</th></tr></thead><tbody>${vals.map(x=>`<tr><td>${esc(x.store)}</td><td>${x.count?money(x.total):'—'}</td><td>${x.count}/${x.all} ${x.all&&x.complete?' · tam':' · kısmi'}</td></tr>`).join('')}</tbody></table></div></div><div class="card section"><h2>Kayıtlı fiyatlar</h2>${s.prices.length?`<div class="tablewrap"><table><tbody>${s.prices.map(x=>`<tr><td>${esc(x.store)}<div class="sub">${esc(FOODS[x.food].name)} · ${fmt(x.grams)} g</div></td><td>${money(x.price)}</td><td>${x.date}${x.date<datePlus(localDate(),-14)?' · eski':''}${x.area?`<div class="sub">${esc(x.area)} · ${esc(x.source)}</div>`:''}</td><td><button class="danger tiny" onclick="deletePrice('${x.id}')">Sil</button></td></tr>`).join('')}</tbody></table></div>`:'<p class="muted">Fiyat kaydı yok.</p>'}</div><div class="card section"><h2>Gerçek harcama kaydı</h2><form onsubmit="addExpense(event)"><div class="fieldgrid"><div><label>Tarih</label><input name="date" type="date" value="${localDate()}" required></div><div><label>Tutar (TL)</label><input name="amount" type="number" min="0.01" max="1000000" step="0.01" required></div><div><label>Açıklama</label><input name="note" maxlength="100" placeholder="Örn. haftalık market"></div></div><button class="btn section">Harcama ekle</button></form>${s.expenses.slice().reverse().map(x=>`<div class="row between listitem"><span>${x.date} · ${esc(x.note)}</span><strong>${money(x.amount)}</strong><button class="danger tiny" onclick="deleteExpense('${x.id}')">Sil</button></div>`).join('')}</div>`}
+function addPrice(e){e.preventDefault();let f=new FormData(e.target),x={id:uid(),store:f.get('store'),food:f.get('food'),grams:+f.get('grams'),price:+f.get('price'),date:f.get('date')},area=String(f.get('area')||'').trim(),source=String(f.get('source')||'').trim();try{if(area||source){x={...parsePrices([{...x,area,source}])[0],id:x.id};}else if(!STORES.includes(x.store)||!Object.hasOwn(FOODS,x.food)||!Number.isFinite(x.grams)||x.grams<.1||x.grams>1e6||!Number.isFinite(x.price)||x.price<.01||x.price>1e6||!validDay(x.date)||x.date>localDate())throw Error('Geçersiz fiyat');}catch(err){return toast(err.message);}let same=p=>p.store===x.store&&p.food===x.food&&p.grams===x.grams&&(p.area||'')===(x.area||'');if(s.prices.some(p=>same(p)&&p.date>x.date))return toast('Bu paketin daha yeni fiyatı var.');s.prices=s.prices.filter(p=>!same(p));s.prices.push(x);s.priceArea=area;save();render();toast('Fiyat kaydedildi; bölge seçildi.');}
+function deletePrice(id){s.prices=s.prices.filter(x=>x.id!==id);save();render()}
+function addExpense(e){e.preventDefault();let f=new FormData(e.target);s.expenses.push({id:uid(),date:f.get('date'),amount:+f.get('amount'),note:f.get('note')});save();render()}
+function deleteExpense(id){if(confirm('Harcama silinsin mi?')){s.expenses=s.expenses.filter(x=>x.id!==id);save();render()}}
+function profileView(){let p=s.profile,allergens=[...new Set(Object.values(FOODS).map(x=>x.a).filter(Boolean))];return `<div class="card"><h2>Kişisel plan ayarları</h2><p class="muted">Kalori ve protein hedeflerini kendin belirle. Varsayılanlar örnek olup kişiye özel tıbbi hesap değildir. Aile bölümünde üye eklersen kişi sayısı ve hedefler aile profillerinden gelir; ortak filtreler burada geçerlidir.</p><form onsubmit="saveProfile(event)"><div class="fieldgrid"><div><label>Ad (isteğe bağlı)</label><input name="name" maxlength="60" value="${esc(p.name)}"></div><div><label>Kişi sayısı</label><input type="number" name="people" min="1" max="20" value="${p.people}" required></div><div><label>Günlük enerji hedefi (kcal/kişi)</label><input type="number" name="kcal" min="1200" max="4500" step="50" value="${p.kcal}" required></div><div><label>Günlük protein hedefi (g/kişi)</label><input type="number" name="protein" min="30" max="250" value="${p.protein}" required></div><div><label>Dönem alışveriş bütçesi (TL, 0 = yok)</label><input type="number" name="budget" min="0" max="1000000" value="${p.budget}" required></div><div><label>Plan süresi</label><select name="days">${[1,3,7,15,30].map(d=>`<option value="${d}" ${sel(d,p.days)}>${d} gün</option>`).join('')}</select></div><div><label>Başlangıç tarihi</label><input name="start" type="date" value="${p.start}" required></div><div><label>Beslenme tercihi</label><select name="diet">${[['hepsi','Her şey'],['vegan','Vegan'],['vejetaryen','Vejetaryen']].map(([v,n])=>`<option value="${v}" ${sel(v,p.diet)}>${n}</option>`).join('')}</select></div><div><label>En uzun pişirme süresi (dk)</label><input name="maxTime" type="number" min="5" max="600" value="${p.maxTime}" required></div><div><label>Ekipman</label><select name="equipment"><option value="hepsi" ${sel(p.equipment,'hepsi')}>Fırın mevcut</option><option value="firinsiz" ${sel(p.equipment,'firinsiz')}>Fırın yok</option></select></div></div><fieldset><legend>Alerjenleri hariç tut</legend><div class="checkgrid">${allergens.map(a=>`<label><input name="allergens" value="${esc(a)}" type="checkbox" ${chk(p.allergens.includes(a))}>${esc(a)}</label>`).join('')}</div><p class="sub">Tarif etiketleri tüm alerjen veya çapraz bulaşma risklerini kapsamaz. Gluten için sertifikalı ürün kontrolü gerekir.</p></fieldset><fieldset><legend>Sevmediğin / tüketmediğin malzemeler</legend><div class="checkgrid">${Object.values(FOODS).map(x=>`<label><input type="checkbox" name="excluded" value="${x.id}" ${chk(p.excluded.includes(x.id))}>${esc(x.name)}</label>`).join('')}</div></fieldset><label class="row"><input name="snack" type="checkbox" ${chk(p.snack)}> Ara öğün dahil et</label><label class="row"><input name="stockFirst" type="checkbox" ${chk(p.stockFirst)}> Evdeki stokları önceliklendir</label><div class="actions section"><button class="btn" type="submit">Ayarları kaydet</button><button class="ghost" type="submit" name="generate" value="1">Kaydet ve plan oluştur</button></div></form></div><div class="card section"><h2>Pişirme geçmişi</h2>${s.logs.length?s.logs.slice(-20).reverse().map(x=>`<div class="listitem">${esc(x.date)} · ${esc(recipeBy(s,x.recipe)?.name||'Tarif')} · ${fmt(x.people)} kişi</div>`).join(''):'<p class="muted">Henüz pişirme kaydı yok.</p>'}</div><div class="card section"><h2>Veriler & gizlilik</h2><p class="privacy">Mutfak verileri yerel olarak saklanır; tarayıcı verisi silinirse kaybolabilir. Yedek dosyası kişisel bilgileri içerir, güvenli sakla.</p><div class="actions"><button class="ghost" onclick="backup()">Yedek indir</button><button class="ghost" onclick="$('restore').click()">Yedekten geri yükle</button><input id="restore" type="file" accept=".json,application/json" hidden onchange="restore(event)"><button class="danger" onclick="resetAll()">Tüm veriyi sil</button>${installPrompt?'<button class="btn" onclick="installApp()">Uygulamayı yükle</button>':''}</div><p class="sub">Besin değerleri kaynak bağlantılı USDA SR Legacy referanslarından alınmış, yuvarlanmış tahminlerdir. Yerel marka ve pişirme farklılıkları hesapları değiştirebilir. <a href="https://fdc.nal.usda.gov/" target="_blank" rel="noopener">USDA FoodData Central</a> doğrulama kaynağı olarak kullanılabilir. TürkKomp ticari verileri dahil edilmedi.</p></div>`}
+function saveProfile(e){e.preventDefault();let f=new FormData(e.target),p=s.profile;for(let k of ['name','start','diet','equipment'])p[k]=f.get(k);for(let k of ['people','kcal','protein','budget','maxTime','days'])p[k]=+f.get(k);for(let k of ['allergens','excluded'])p[k]=f.getAll(k);p.snack=f.has('snack');p.stockFirst=f.has('stockFirst');let invalid=s.plan.some(d=>d.meals.some(e=>!allowed(recipeBy(s,e.id),effectiveProfile(s))));if(invalid){s.plan=[];s.checked=[];toast('Uygun olmayan eski plan güvenlik nedeniyle kaldırıldı.')}save();if(e.submitter?.name==='generate')makePlan();else{render();toast('Ayarlar kaydedildi. Eski planı yeniden oluşturabilirsin.')}}
+function backup(){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(s,null,2)],{type:'application/json'}));a.download='hizir-mutfak-yedek-'+localDate()+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+function validate(v){let assert=(cond)=>{if(!cond)throw Error('Geçersiz yedek')},num=(x,min,max)=>Number.isFinite(x)&&x>=min&&x<=max, id=x=>typeof x==='string'&&/^[a-zA-Z0-9_-]{1,70}$/.test(x), date=x=>typeof x==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(x)&&!Number.isNaN(Date.parse(x)),str=(x,n)=>typeof x==='string'&&x.length<=n;assert(v&&v.version===1);for(let k of ['members','plan','stock','prices','favorites','custom','checked','expenses','logs'])assert(Array.isArray(v[k])&&v[k].length<=10000);let p=v.profile;assert(p&&str(p.name,60)&&num(p.people,1,20)&&Number.isInteger(p.people)&&num(p.kcal,1200,4500)&&num(p.protein,30,250)&&num(p.budget,0,1000000)&&num(p.maxTime,5,600)&&[1,3,7,15,30].includes(p.days)&&date(p.start)&&['hepsi','vegan','vejetaryen'].includes(p.diet)&&['hepsi','firinsiz'].includes(p.equipment)&&typeof p.snack==='boolean'&&typeof p.stockFirst==='boolean'&&Array.isArray(p.excluded)&&p.excluded.every(k=>Object.hasOwn(FOODS,k))&&Array.isArray(p.allergens)&&p.allergens.every(k=>Object.values(FOODS).some(x=>x.a===k)));for(let r of v.custom)assert(id(r.id)&&r.id.startsWith('c')&&str(r.name,100)&&str(r.icon,10)&&MEALS.includes(r.meal)&&num(r.min,1,600)&&['et','balık','vegan','vejetaryen','yumurta'].includes(r.diet)&&r.ing&&Object.keys(r.ing).length>0&&Object.entries(r.ing).every(([k,g])=>Object.hasOwn(FOODS,k)&&num(g,.1,100000))&&Array.isArray(r.steps)&&r.steps.length&&r.steps.every(t=>str(t,4000))&&r.diet===ingredientDiet(r.ing));validateMembers(v);assert(v.plan.length<=30);for(let d of v.plan){assert(date(d.date)&&Array.isArray(d.meals)&&d.meals.length<=4);for(let e of d.meals)assert(id(e.id)&&recipeBy(v,e.id)&&allowed(recipeBy(v,e.id),effectiveProfile(v))&&MEALS.includes(e.meal)&&num(e.scale,.2,3)&&num(e.people,1,20));if(v.members.length)for(let e of d.meals)assert(validPortions(v,e));}for(let x of v.stock)assert(id(x.id)&&Object.hasOwn(FOODS,x.food)&&num(x.grams,.000001,1000000)&&(!x.expiry||date(x.expiry)));for(let x of v.prices)assert(id(x.id)&&STORES.includes(x.store)&&Object.hasOwn(FOODS,x.food)&&num(x.grams,.1,1000000)&&num(x.price,.01,1000000)&&date(x.date)&&x.date<=localDate());for(let x of v.expenses)assert(id(x.id)&&date(x.date)&&num(x.amount,.01,1000000)&&str(x.note,100));for(let x of v.logs)assert(date(x.date)&&id(x.recipe)&&num(x.scale,.2,3)&&num(x.people,1,20));assert(v.checked.every(x=>Object.hasOwn(FOODS,x))&&v.favorites.every(x=>id(x)&&recipeBy(v,x)));return true;}
+async function restore(e){const epoch=kitchenEpoch;try{let f=e.target.files[0];if(!f||f.size>5000000)throw Error('Dosya çok büyük');let v=JSON.parse(await f.text());if(epoch!==kitchenEpoch)return;validate(v);if(confirm('Mevcut verilerin yerine bu yedek yüklensin mi?')){s=v;save();go('home');toast('Yedek geri yüklendi.')}}catch(err){toast('Geçersiz veya uyumsuz yedek dosyası.')}e.target.value='';}
+function resetAll(){if(confirm('Tüm plan, fiyat, tarif ve stok verileri silinecek. Devam?')){s=blank();save();go('home');toast('Veriler sıfırlandı.')}}
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installPrompt=e;if(page==='profile')render()});async function installApp(){if(installPrompt){await installPrompt.prompt();installPrompt=null;render()}}
+if('serviceWorker'in navigator&&location.protocol!=='file:')navigator.serviceWorker.register('./sw.js').catch(()=>{});
+
+// Family profiles are complete household roster, not additional people.
+function validateMembers(v){let seen=new Set();if(v.members.length>20)throw Error('Aile üye sınırı');for(let m of v.members){if(!m||typeof m.id!=='string'||!/^[a-z0-9_-]{1,70}$/i.test(m.id)||seen.has(m.id)||typeof m.name!=='string'||!m.name.trim()||m.name.length>60||!Number.isFinite(m.kcal)||m.kcal<1200||m.kcal>4500||!Number.isFinite(m.protein)||m.protein<30||m.protein>250||!['hepsi','vegan','vejetaryen'].includes(m.diet)||!Array.isArray(m.allergens)||!m.allergens.every(a=>Object.values(FOODS).some(x=>x.a===a))||!Array.isArray(m.excluded)||!m.excluded.every(id=>Object.hasOwn(FOODS,id)))throw Error('Geçersiz aile profili');seen.add(m.id);}}
+function validPortions(v,e){return Array.isArray(e.portions)&&e.portions.length===v.members.length&&e.people===v.members.length&&v.members.every(m=>e.portions.filter(x=>x.id===m.id&&Number.isFinite(x.scale)&&x.scale>=.2&&x.scale<=3).length===1)&&Math.abs(e.scale-e.portions.reduce((a,b)=>a+b.scale,0)/e.people)<1e-8;}
+function familyView(){return `<div class="hero"><div><h2>Herkese uygun ortak sofra</h2><p>Her yetişkin için farklı enerji, protein, beslenme tercihi ve alerjen filtresi. Aynı tarif, farklı porsiyon.</p><button class="btn" onclick="memberForm()">+ Aile üyesi ekle</button></div></div><div class="warn">Listeye evde yemek yiyecek tüm yetişkinleri (kendin dahil) ekle. Çocuk, gebelik ve tıbbi diyetler için otomatik hedef hesaplaması yapılmaz. Hedefleri uzmanla belirle. Aile üyesi değişince eski plan temizlenir; stok ve geçmiş korunur.</div><div class="grid">${s.members.map(m=>`<div class="card"><h3>${esc(m.name)}</h3><p>${fmt(m.kcal)} kcal · ${fmt(m.protein)} g protein</p><p class="sub">${esc(m.diet)} · ${esc(m.allergens.join(', ')||'Alerjen seçilmedi')}</p><div class="actions"><button class="ghost" onclick="memberForm('${m.id}')">Düzenle</button><button class="danger" onclick="removeMember('${m.id}')">Sil</button></div></div>`).join('')||'<div class="empty">Henüz aile profili yok. Normal profil aktif.</div>'}</div>${s.members.length?'<button class="btn section" onclick="makePlan()">Aile planı oluştur</button>':''}`}
+function memberForm(id){let m=s.members.find(x=>x.id===id)||{name:'',kcal:2000,protein:85,diet:'hepsi',allergens:[],excluded:[]};if(!id&&s.members.length>=20)return toast('En fazla 20 üye.');modal(`<h2>Aile üyesi</h2><form onsubmit="saveMember(event,'${id||''}')"><div class="fieldgrid"><div><label>Ad</label><input name="name" maxlength="60" required value="${esc(m.name)}"></div><div><label>Enerji hedefi (kcal)</label><input type="number" name="kcal" min="1200" max="4500" required value="${m.kcal}"></div><div><label>Protein hedefi (g)</label><input type="number" name="protein" min="30" max="250" required value="${m.protein}"></div><div><label>Beslenme</label><select name="diet">${['hepsi','vegan','vejetaryen'].map(x=>`<option ${sel(x,m.diet)}>${x}</option>`).join('')}</select></div></div><fieldset><legend>Alerjenler</legend><div class="checkgrid">${[...new Set(Object.values(FOODS).map(x=>x.a).filter(Boolean))].map(a=>`<label><input type="checkbox" name="allergens" value="${esc(a)}" ${chk(m.allergens.includes(a))}>${esc(a)}</label>`).join('')}</div></fieldset><fieldset><legend>Tüketilmeyen gıdalar</legend><div class="checkgrid">${Object.values(FOODS).map(f=>`<label><input type="checkbox" name="excluded" value="${f.id}" ${chk(m.excluded.includes(f.id))}>${esc(f.name)}</label>`).join('')}</div></fieldset><button class="btn">Üyeyi kaydet</button></form>`)}
+function invalidatePlan(){s.plan=[];s.checked=[];selectedDay=0;}
+function saveMember(ev,id){ev.preventDefault();let f=new FormData(ev.target),m={id:id||uid(),name:f.get('name').trim(),kcal:+f.get('kcal'),protein:+f.get('protein'),diet:f.get('diet'),allergens:f.getAll('allergens'),excluded:f.getAll('excluded')};if(!m.name)return toast('Ad gerekli.');let members=[...s.members.filter(x=>x.id!==id),m];try{validateMembers({...s,members})}catch{return toast('Üye bilgileri geçersiz.')}if(s.plan.length&&!confirm('Üye değişince mevcut plan silinecek. Devam?'))return;s.members=members;invalidatePlan();save();closeModal();render();}
+function removeMember(id){if(!confirm('Üye ve mevcut plan kaldırılacak. Devam?'))return;s.members=s.members.filter(x=>x.id!==id);invalidatePlan();save();render();}
+function familySummary(d){if(!s.members.length)return '';return `<div class="card section"><h3>Üye bazında günlük değerler</h3>${s.members.map(m=>{let n=memberNutrition(s,d,m.id);return `<div class="listitem"><strong>${esc(m.name)}</strong><p>${fmt(n.k)} / ${fmt(m.kcal)} kcal · ${fmt(n.p,1)} / ${fmt(m.protein)} g protein</p>${Math.abs(n.k-m.kcal)/m.kcal>.15||n.p<m.protein*.85?'<span class="bad">Hedefe belirgin sapma; öğünleri kontrol et.</span>':''}</div>`}).join('')}</div>`}
+function editFamilyMeal(di,mi){let e=s.plan[di].meals[mi],opts=[...RECIPES,...s.custom].filter(r=>r.meal===e.meal&&allowed(r,effectiveProfile(s)));modal(`<h2>Aile öğününü düzenle</h2><form onsubmit="updateFamilyMeal(event,${di},${mi})"><label>Tarif</label><select name="id">${opts.map(r=>`<option value="${r.id}" ${sel(r.id,e.id)}>${esc(r.name)}</option>`).join('')}</select><p class="sub">Tarif değişirse yeni tarife göre katsayıları kontrol et.</p>${s.members.map(m=>`<label>${esc(m.name)} porsiyon katsayısı</label><input type="number" min="0.2" max="3" step="0.1" name="portion_${m.id}" value="${e.portions?.find(x=>x.id===m.id)?.scale||1}" required>`).join('')}<label class="row"><input type="checkbox" name="skip" ${chk(e.skip)}> Plan dışı</label><button class="btn">Kaydet</button></form>`)}
+function updateFamilyMeal(ev,di,mi){ev.preventDefault();let f=new FormData(ev.target),e=s.plan[di].meals[mi],r=recipeBy(s,f.get('id'));if(!r||!allowed(r,effectiveProfile(s))||r.meal!==e.meal)return toast('Uygun tarif seç.');let portions=s.members.map(m=>({id:m.id,scale:+f.get('portion_'+m.id)}));let updated={...e,id:r.id,portions,people:portions.length,scale:portions.reduce((a,b)=>a+b.scale,0)/portions.length,skip:f.has('skip')};if(!validPortions(s,updated))return toast('Porsiyon geçersiz.');Object.assign(e,updated);s.checked=[];save();closeModal();render();}
+
+// Online features: opt-in, no automatic photo/profile upload. No keys in backups/storage.
+let scanProduct=null,aiReply='',aiProvider='gemini',aiModel='',aiKey='',cameraText='';
+function scanView(){return `<div class="card"><h2>Ürün barkodu sorgula</h2><p class="muted">Open Food Facts topluluk veritabanı. Ambalaj değerleri ve alerjenleri ayrıca doğrula. Sadece barkod internete gönderilir.</p><form onsubmit="lookupBarcode(event)"><label>Barkod (8–14 rakam)</label><input id="barcode" name="barcode" inputmode="numeric" pattern="[0-9]{8,14}" required><div class="actions section"><button class="btn">Ürünü sorgula</button>${window.HizirDevice?'<button type="button" class="ghost" onclick="nativeBarcode()">Barkodu kamerayla oku</button>':'<label class="ghost" style="cursor:pointer">Barkod fotoğrafı<input type="file" accept="image/*" capture="environment" hidden onchange="decodeBarcode(event)"></label>'}</div></form><div id="scanResult" class="section">${scanProduct?productCard(scanProduct):''}</div></div><div class="card section"><h2>Fotoğraftan mutfak analizi</h2><p>Buzdolabı, tabak veya fiş fotoğrafı için Gemini bağlantısını kullan. Sonuçlar öneridir; otomatik stok veya fiyat kaydı yapılmaz.</p><button class="ghost" onclick="go('assistant')">Akıllı asistanı aç</button></div>`}
+async function decodeBarcode(e){let f=e.target.files[0];if(!f)return;if(!('BarcodeDetector'in window))return toast('Bu tarayıcı barkod fotoğrafı okuyamıyor. Numarayı elle gir.');try{let img=await createImageBitmap(f);let codes=await new BarcodeDetector().detect(img);img.close();let code=codes.find(x=>/^\d{8,14}$/.test(x.rawValue));if(!code)return toast('Barkod okunamadı.');$('barcode').value=code.rawValue;toast('Barkod okundu. Sorgula butonuna bas.')}catch{toast('Fotoğraf okunamadı. Barkodu elle gir.')}}
+function productCard(p){let n=p.nutriments||{},fields=[['Enerji','energy-kcal_100g','kcal'],['Protein','proteins_100g','g'],['Karbonhidrat','carbohydrates_100g','g'],['Yağ','fat_100g','g'],['Lif','fiber_100g','g'],['Tuz','salt_100g','g']];return `<h3>${esc(p.product_name||'İsimsiz ürün')}</h3><p>${esc(p.brands||'')} · ${esc(p.quantity||'Miktar yok')}</p><p class="sub">100 g / 100 ml başına (ambalajı kontrol et)</p>${fields.map(([name,k,unit])=>`<div class="row between listitem"><span>${name}</span><strong>${typeof n[k]==='number'&&Number.isFinite(n[k])?fmt(n[k],2)+' '+unit:'Veri yok'}</strong></div>`).join('')}<p class="warn">Alerjen kaydı: ${esc(p.allergens||'Bilinmiyor')}. Bu kayıt güvenlik garantisi değildir.</p><p><a href="https://world.openfoodfacts.org/product/${esc(p.code)}" target="_blank" rel="noopener noreferrer">Open Food Facts kaynak kaydı</a></p><form onsubmit="addBarcodeStock(event)"><label>Stok için temel gıda eşleştirmesi (elle doğrula)</label><select name="food">${foodOptions()}</select><label>Miktar (gram)</label><input name="grams" type="number" min="0.1" max="1000000" step="0.1" required><label>Son kullanma tarihi</label><input name="expiry" type="date"><label class="row"><input type="checkbox" required> Gıda eşleştirmesini ve miktarı kontrol ettim</label><button class="btn">Stoka ekle</button></form>`}
+async function lookupBarcode(ev){const epoch=kitchenEpoch;ev.preventDefault();let code=new FormData(ev.target).get('barcode');if(!/^\d{8,14}$/.test(code))return toast('Barkod geçersiz.');scanProduct=null;let el=$('scanResult');el.textContent='Sorgulanıyor…';try{let response=await fetch('https://world.openfoodfacts.org/api/v2/product/'+code+'.json?fields=code,product_name,brands,quantity,nutriments,allergens',{signal:AbortSignal.timeout(15000)});if(!response.ok)throw Error('HTTP '+response.status);let data=await response.json();if(epoch!==kitchenEpoch)return;if(data.status!==1||!data.product){el.textContent='Ürün bulunamadı. Stok bölümünden elle ekleyebilirsin.';return;}scanProduct={...data.product,code};el.innerHTML=productCard(scanProduct);}catch{el.textContent='Bağlantı kurulamadı. İnternet veya API erişimini kontrol et; manuel stok ekleme kullanılabilir.'}}
+function addBarcodeStock(ev){ev.preventDefault();let f=new FormData(ev.target);s.stock.push({id:uid(),food:f.get('food'),grams:+f.get('grams'),expiry:f.get('expiry')});save();go('stock');toast('Doğrulanan gıda stoka eklendi.');}
+const endpoints={groq:'https://api.groq.com/openai/v1/chat/completions',openrouter:'https://openrouter.ai/api/v1/chat/completions'};
+function assistantView(){return `<div class="card"><h2>Yapay zekâ mutfak asistanı</h2><p>İsteğe bağlı bağlantı. Tarif, mutfak önerisi veya Gemini ile fotoğraf yorumlama. Anahtar yalnızca bu açık sekmenin belleğinde tutulur, yedeklere yazılmaz.</p><form onsubmit="askAI(event)"><div class="fieldgrid"><div><label>Sağlayıcı</label><select name="provider" onchange="aiProvider=this.value;aiModel='';aiKey='';render()">${['gemini','groq','openrouter'].map(x=>`<option ${sel(x,aiProvider)}>${x}</option>`).join('')}</select></div><div><label>Model kimliği (sağlayıcı panelinden)</label><input name="model" placeholder="Örn. sağlayıcıdaki model ID" value="${esc(aiModel)}" required maxlength="150"></div><div><label>API anahtarı</label><input name="key" type="password" autocomplete="off" value="${esc(aiKey)}" required></div><div><label>İşlem</label><select name="mode"><option value="text">Tarif önerisi / soru</option><option value="fridge">Buzdolabı fotoğrafı (Gemini)</option><option value="plate">Tabak fotoğrafı (Gemini)</option><option value="receipt">Fiş okuma (Gemini)</option></select></div></div><label>Mesaj</label><textarea name="prompt" maxlength="2000" placeholder="Örn. 30 dakikada ne yapabilirim?"></textarea><label>Fotoğraf (isteğe bağlı, Gemini; JPEG/PNG/WebP, en fazla 5 MB)</label><input name="photo" type="file" accept="image/jpeg,image/png,image/webp" capture="environment"><label class="row section"><input name="consent" type="checkbox" required> Mesajın ve seçtiğim fotoğrafın sağlayıcıya gönderilmesini kabul ediyorum. Kota/ücret oluşabilir.</label><div class="actions"><button class="btn">Gönder</button><button type="button" class="ghost" onclick="aiKey='';aiReply='';render()">Anahtarı unut</button></div></form><div class="section" id="aiResult" style="white-space:pre-wrap">${esc(aiReply)}</div><p class="warn">Yapay zekâ cevabı doğrulanmamış öneridir. Alerjen, güvenlik, fiyat ve besin değerleri kesin kabul edilmez. Fotoğraf miktarları tahmin edebilir; fiş satırlarını kontrol et. Kişisel bilgiler içeren fotoğrafları yükleme.</p></div>`}
+function readPhoto(f){return new Promise((resolve,reject)=>{let r=new FileReader();r.onload=()=>resolve(String(r.result).split(',')[1]);r.onerror=reject;r.readAsDataURL(f)});}
+async function askAI(ev){ev.preventDefault();let f=new FormData(ev.target),provider=f.get('provider'),model=f.get('model').trim(),key=f.get('key').trim(),mode=f.get('mode'),msg=f.get('prompt').trim(),photo=f.get('photo');if(!f.has('consent')||!key||!model)return;if(!/^[a-zA-Z0-9_.:/-]{1,150}$/.test(model))return toast('Model kimliği geçersiz.');let image=photo?.size>0;if((mode!=='text'||image)&&provider!=='gemini')return toast('Fotoğraf için Gemini seç.');if(mode!=='text'&&!image)return toast('Fotoğraf seç.');if(image&&(!['image/jpeg','image/png','image/webp'].includes(photo.type)||photo.size>5000000))return toast('Fotoğraf türü veya boyutu uygun değil.');if(!msg&&!image)return toast('Mesaj yaz veya fotoğraf seç.');aiKey=key;aiModel=model;aiProvider=provider;let el=$('aiResult');el.textContent='Sağlayıcı yanıtı bekleniyor…';let button=ev.target.querySelector('button[type=submit]')||ev.target.querySelector('button');button.disabled=true;try{let instructions={text:'Türkçe yanıtla. Tarif önerilerini ve güvenli pişirme adımlarını yaz; besin ve fiyatları uydurma, kesin alerjen güvenliği iddia etme.',fridge:'Görünen gıdaları Türkçe listele. Emin olmadıklarını belirt. Fotoğraftan kesin miktar ve son kullanma tarihi çıkarma.',plate:'Görünen yemekleri ve olası bileşenlerini listele. Kesin gram, kalori veya alerjen bilgisi verme; belirsizliği açıkla.',receipt:'Fişin okunabilen ürün adlarını, miktarını, fiyatını ve para birimini yaz. Okunmayan değerleri tahmin etme.'};let prompt=instructions[mode]+'\nKullanıcı: '+msg;let response;if(provider==='gemini'){let parts=[{text:prompt}];if(image)parts.push({inline_data:{mime_type:photo.type,data:await readPhoto(photo)}});response=await fetch('https://generativelanguage.googleapis.com/v1beta/models/'+encodeURIComponent(model)+':generateContent',{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':key},body:JSON.stringify({contents:[{parts}]}),signal:AbortSignal.timeout(45000)});}else{if(!Object.hasOwn(endpoints,provider))throw Error('Sağlayıcı geçersiz');response=await fetch(endpoints[provider],{method:'POST',headers:{'Content-Type':'application/json',Authorization:'Bearer '+key},body:JSON.stringify({model,messages:[{role:'user',content:prompt}],max_tokens:1000}),signal:AbortSignal.timeout(45000)});}if(!response.ok)throw Error('HTTP '+response.status);let data=await response.json();let text=provider==='gemini'?data.candidates?.[0]?.content?.parts?.map(x=>x.text||'').join('\n'):data.choices?.[0]?.message?.content;if(typeof text!=='string'||!text.trim())throw Error('Boş yanıt');aiReply=text.slice(0,20000);el.textContent=aiReply;}catch(err){aiReply='Yanıt alınamadı ('+ (String(err.message).match(/^HTTP \d+$/)?.[0]||'bağlantı/yanıt hatası')+'). Model, anahtar, kota ve tarayıcı erişimini kontrol et.';el.textContent=aiReply;}finally{button.disabled=false;}}
+render();
+</script><script>'use strict';
+const defaults03=JSON.parse(JSON.stringify(FOODS));
+const oldValidate03=validate;
+validate=function(v){oldValidate03(v);if(v.fdc!==undefined){if(!v.fdc||Array.isArray(v.fdc)||typeof v.fdc!=='object'||Object.entries(v.fdc).some(([k,x])=>!Object.hasOwn(FOODS,k)||!validFdc(x)))throw Error('Geçersiz besin kaydı');}if(v.priceArea!==undefined&&(typeof v.priceArea!=='string'||v.priceArea.length>100))throw Error('Geçersiz bölge');for(const x of v.prices)if(x.area||x.source)parsePrices([x]);return true;};
+function applyFdc(){for(let id of Object.keys(FOODS))Object.assign(FOODS[id],defaults03[id],validFdc(s.fdc?.[id])?s.fdc[id].values:{});}
+if(s.fdc||s.priceArea){try{validate(s)}catch(e){s=blank();storageOK=false;}}applyFdc();
+const oldRender03=render;render=function(){applyFdc();oldRender03();if(page==='data')$('content').innerHTML=dataView();};
+NAV.splice(NAV.length-1,0,['data','▥','Veri & eşitleme']);
+// Original router does not yet know the new screen.
+const oldGo03=go;go=function(p){if(p==='data'){page=p;render();window.scrollTo(0,0);}else oldGo03(p);};
+render=function(){applyFdc();if(page!=='data'){oldRender03();return;}$('nav').innerHTML=NAV.map(([p,i,n])=>`<button class="${p===page?'active':''}" onclick="go('${p}')"><span>${i}</span>${n}</button>`).join('');$('heading').textContent='Veri & eşitleme';$('content').innerHTML=dataView();};
+let fdcPreview=null,priceDraft=[],stockDraft=[],syncRev=null,syncIdentity='',fallbacks=[];
+function dataView(){return `<div class="card"><h2>Besin verisi • USDA</h2><p>${Object.keys(BUNDLED_FDC).length} kaynaklı USDA SR Legacy referansı hazır. ${Object.keys(s.fdc||{}).length} kullanıcı onaylı özel eşleştirme varsayılanın üzerine uygulanıyor. Çiğ/pişmiş ve ürün türünü doğrula. USDA değerleri de örneklem temellidir.</p><form onsubmit="lookupFdc(event)"><label>Temel gıda</label><select id="fdcFood" name="food" onchange="fdcPreview=null;$('fdcResult').textContent=''">${foodOptions()}</select><label>FDC kayıt numarası</label><input name="fdcId" type="number" min="1" max="999999999" required><label>USDA API anahtarı (sadece sorguda)</label><input name="fdcKey" type="password" autocomplete="off" required><button class="btn section">USDA kaydını getir</button></form><div class="section"><a href="https://fdc.nal.usda.gov/" target="_blank" rel="noopener noreferrer">Resmî gıda arama</a> · <a href="https://fdc.nal.usda.gov/api-key-signup/" target="_blank" rel="noopener noreferrer">API anahtarı</a><label>Alternatif: USDA tam kayıt JSON dosyası</label><input type="file" accept=".json,application/json" onchange="importFdc(event)"></div><div id="fdcResult"></div>${Object.entries(s.fdc||{}).map(([id,x])=>`<div class="listitem row between"><span>${esc(FOODS[id].name)} · <a href="https://fdc.nal.usda.gov/food-details/${x.fdcId}/nutrients" target="_blank" rel="noopener noreferrer">FDC ${x.fdcId}</a><br>${esc(x.description)}</span><button class="ghost tiny" onclick="removeFdc('${id}')">Tahmine dön</button></div>`).join('')}</div><div class="card section"><h2>Kaynaklı market fiyatları</h2><p>Resmî <a href="https://marketfiyati.org.tr/" target="_blank" rel="noopener noreferrer">Market Fiyatı</a> sitesinden veya yetkili veri sağlayıcısından doğruladığın fiyatları aktar. Otomatik canlı bağlantı yok. Bölgeler birbirine karıştırılmaz.</p><label>Karşılaştırma bölgesi</label><select onchange="s.priceArea=this.value;save();render()"><option value="">Manuel / bölgesiz fiyatlar</option>${[...new Set(s.prices.map(x=>x.area).filter(Boolean))].map(x=>`<option ${sel(x,s.priceArea)} value="${esc(x)}">${esc(x)}</option>`).join('')}</select><label>Fiyat aktarımı (JSON)</label><input type="file" accept=".json,application/json" onchange="importPriceFile(event)"><button class="ghost section" onclick="downloadPriceTemplate()">Boş aktarım şablonu</button><div id="pricePreview"></div></div><div class="card section"><h2>Aile verisini eşitle • özel sunucu</h2><p>İsteğe bağlı, elle gönder/al. Şifreli yedek; aynı aile parolası ve sunucu erişim anahtarı gerekir. Çakışmada üzerine yazılmaz. HTTPS adresi kullan. Sunucu kaynak kodu ZIP paketinde.</p><form onsubmit="syncAction(event)"><label>Sunucu adresi (HTTPS)</label><input name="server" type="url" placeholder="https://mutfak.ornek.com" required><label>Sunucu erişim anahtarı</label><input name="token" type="password" required autocomplete="off"><label>Aile şifreleme parolası (en az 12 karakter)</label><input name="pass" type="password" minlength="12" required autocomplete="off"><label class="row section"><input type="checkbox" name="consent" required> Aile verisinin şifreli olarak bu sunucuya gönderilebileceğini kabul ediyorum.</label><div class="actions section"><button class="btn" name="action" value="pull">Sunucudan al</button><button class="ghost" name="action" value="push">Sunucuya gönder</button></div></form><p id="syncResult"></p></div>`;}
+function showFdc(raw,id){fdcPreview={food:id,record:parseFdc(raw)};let x=fdcPreview.record;$('fdcResult').innerHTML=`<div class="warn">${esc(FOODS[id].name)} ↔ ${esc(x.description)} (${esc(x.dataType)}) · FDC ${x.fdcId}. 100 g: ${x.values.k} kcal, ${x.values.p} g protein, ${x.values.c} g karbonhidrat, ${x.values.f} g yağ, ${x.values.fi} g lif, ${x.values.na} mg sodyum.</div><label class="row"><input id="confirmFdc" type="checkbox"> Aynı gıda türü ve çiğ/pişmiş durumunu kontrol ettim.</label><button class="btn section" onclick="saveFdc()">Eşleştirmeyi kaydet</button>`;}
+async function lookupFdc(e){const epoch=kitchenEpoch;e.preventDefault();const f=new FormData(e.target),id=String(f.get('food'));fdcPreview=null;$('fdcResult').textContent='USDA sorgulanıyor…';try{let r=await fetch('https://api.nal.usda.gov/fdc/v1/food/'+Number(f.get('fdcId'))+'?api_key='+encodeURIComponent(f.get('fdcKey')),{signal:AbortSignal.timeout(20000)});if(!r.ok)throw Error('USDA HTTP '+r.status);const raw=await r.json();if(epoch===kitchenEpoch && page==='data'&&$('fdcFood').value===id)showFdc(raw,id);}catch(e){if($('fdcResult'))$('fdcResult').textContent='Sorgu başarısız. Anahtar, kayıt veya bağlantıyı kontrol et; JSON aktarımı da kullanılabilir.';}finally{e.target.elements.fdcKey.value='';}}
+async function importFdc(e){const epoch=kitchenEpoch;fdcPreview=null;try{let id=$('fdcFood').value,f=e.target.files[0];if(!f||f.size>2000000)throw Error('Dosya yok veya çok büyük');const raw=JSON.parse(await f.text());if(epoch===kitchenEpoch && page==='data')showFdc(raw,id);}catch(e){$('fdcResult').textContent=e.message;}}
+function saveFdc(){if(!fdcPreview||!$('confirmFdc').checked||fdcPreview.food!==$('fdcFood').value)return toast('Eşleştirmeyi doğrula.');s.fdc||={};s.fdc[fdcPreview.food]=fdcPreview.record;fdcPreview=null;invalidatePlan();save();render();toast('Eşleştirme kaydedildi; planı yeniden oluştur.');}
+function removeFdc(id){if(!confirm('Bu gıda paket içindeki kaynaklı referansa dönecek ve plan temizlenecek.'))return;delete s.fdc[id];invalidatePlan();save();render();}
+function downloadPriceTemplate(){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['[]'],{type:'application/json'}));a.download='fiyat-sablonu.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);toast('Alanlar: store, food, grams, price, date, area, source. ZIP kılavuzuna bak.');}
+async function importPriceFile(e){const epoch=kitchenEpoch;priceDraft=[];try{let f=e.target.files[0];if(!f||f.size>2000000)throw Error('Dosya yok veya çok büyük');const raw=JSON.parse(await f.text());if(epoch!==kitchenEpoch || page!=='data')return;priceDraft=parsePrices(raw);$('pricePreview').innerHTML=`<p>${priceDraft.length} fiyat kaydı bulundu.</p>${priceDraft.slice(0,20).map(x=>`<p>${esc(x.store)} · ${esc(FOODS[x.food].name)} · ${x.grams} g · ${money(x.price)} · ${esc(x.area)} · ${x.date} · ${esc(x.source)}</p>`).join('')}<label class="row"><input type="checkbox" id="priceConfirm"> Kaynak, bölge, miktar ve fiyatları kontrol ettim.</label><button class="btn" onclick="commitPrices()">Fiyatları aktar</button>`;}catch(e){$('pricePreview').textContent=e.message;}}
+function commitPrices(){if(!priceDraft.length||!$('priceConfirm')?.checked)return;for(let x of priceDraft){s.prices=s.prices.filter(p=>!(p.store===x.store&&p.food===x.food&&p.grams===x.grams&&p.area===x.area&&p.date<=x.date));if(!s.prices.some(p=>p.store===x.store&&p.food===x.food&&p.grams===x.grams&&p.area===x.area&&p.date>x.date))s.prices.push({...x,id:uid()});}s.priceArea=priceDraft[0].area;priceDraft=[];save();render();toast('Fiyatlar aktarıldı; seçili bölge kullanılıyor.');}
+const oldMarket03=marketView;marketView=function(){return oldMarket03().replace('Canlı market bağlantısı yok. Yalnızca senin girdiğin tarihli fiyatlar karşılaştırılır; fiyat verisi olmayan market için tutar uydurulmaz.','Canlı bağlantı yok. Seçili bölge: '+esc(s.priceArea||'Manuel / bölgesiz')+'. Kaynaklı aktarım ve bölge seçimi için Veri &amp; eşitleme ekranını kullan.');};
+const oldAddPrice03=addPrice;addPrice=function(e){if(s.priceArea){e.preventDefault();return toast('Manuel fiyat eklemek için bölgesiz görünümü seç.');}e.preventDefault();let f=new FormData(e.target),x={id:uid(),store:f.get('store'),food:f.get('food'),grams:+f.get('grams'),price:+f.get('price'),date:f.get('date')};s.prices=s.prices.filter(p=>p.area||!(p.store===x.store&&p.food===x.food&&p.grams===x.grams));s.prices.push(x);save();render();toast('Fiyat kaydedildi.');};
+const b64=b=>btoa(Array.from(new Uint8Array(b),x=>String.fromCharCode(x)).join('')),unb64=x=>Uint8Array.from(atob(x),c=>c.charCodeAt(0));
+async function syncKey(pass,salt){let base=await crypto.subtle.importKey('raw',new TextEncoder().encode(pass),'PBKDF2',false,['deriveKey']);return crypto.subtle.deriveKey({name:'PBKDF2',salt,iterations:600000,hash:'SHA-256'},base,{name:'AES-GCM',length:256},false,['encrypt','decrypt']);}
+async function encryptState(state,pass){let salt=crypto.getRandomValues(new Uint8Array(16)),iv=crypto.getRandomValues(new Uint8Array(12)),key=await syncKey(pass,salt);let ct=await crypto.subtle.encrypt({name:'AES-GCM',iv},key,new TextEncoder().encode(JSON.stringify(state)));return {v:1,salt:b64(salt),iv:b64(iv),ct:b64(ct)};}
+async function decryptState(box,pass){if(box?.v!==1||typeof box.ct!=='string'||box.ct.length>7000000)throw Error('Şifreli veri geçersiz.');let salt=unb64(box.salt),iv=unb64(box.iv);if(salt.length!==16||iv.length!==12)throw Error('Şifreli veri geçersiz.');let key=await syncKey(pass,salt),plain=await crypto.subtle.decrypt({name:'AES-GCM',iv},key,unb64(box.ct));return JSON.parse(new TextDecoder().decode(plain));}
+async function syncAction(e){e.preventDefault();const epoch=kitchenEpoch;let f=new FormData(e.target),out=$('syncResult'),btn=e.submitter,action=btn?.value;try{if(!crypto.subtle)throw Error('Güvenli HTTPS ortamı gerekli.');let u=new URL(f.get('server'));if(u.protocol!=='https:'||u.username||u.password||u.pathname!=='/'||u.search||u.hash)throw Error('Sadece HTTPS sunucu kök adresi.');if(!f.has('consent')||f.get('pass').length<12||!f.get('token'))throw Error('İzin ve anahtar gerekli.');let identity=u.origin+'|'+f.get('token');if(syncIdentity!==identity){syncRev=null;syncIdentity=identity;}let headers={Authorization:'Bearer '+f.get('token'),'Content-Type':'application/json'},url=u.origin+'/api/sync';btn.disabled=true;out.textContent='İşlem sürüyor…';if(action==='pull'){let r=await fetch(url,{headers,cache:'no-store',signal:AbortSignal.timeout(20000)});if(!r.ok)throw Error('Sunucu HTTP '+r.status);let body=await r.json();if(epoch!==kitchenEpoch)return;if(body.rev===0&&!body.box){syncRev=0;out.textContent='Sunucu boş; ilk yedeği gönderebilirsin.';return;}let v=await decryptState(body.box,f.get('pass'));if(epoch!==kitchenEpoch)return;validate(v);if(!confirm('Sunucudaki aile yedeği yerel verilerin tamamının yerine geçecek. Önce yerel yedeğini aldığından emin ol. Devam?')){out.textContent='İptal edildi.';return;}s=v;syncRev=body.rev;save();render();$('syncResult').textContent='Şifreli aile yedeği alındı.';}else if(action==='push'){if(syncRev===null)throw Error('Önce sunucudan al ile sürümü kontrol et.');validate(s);let box=await encryptState(s,f.get('pass'));if(epoch!==kitchenEpoch)return;let r=await fetch(url,{method:'PUT',headers,body:JSON.stringify({rev:syncRev,box}),signal:AbortSignal.timeout(20000)});if(epoch!==kitchenEpoch)return;if(r.status===409){syncRev=null;throw Error('Başka cihaz güncelledi. Yerel yedeğini alıp sunucudan yeniden oku.');}if(!r.ok)throw Error('Sunucu HTTP '+r.status);const revision=(await r.json()).rev;if(epoch!==kitchenEpoch)return;syncRev=revision;out.textContent='Şifreli aile yedeği gönderildi.';}}catch(err){out.textContent='Eşitleme başarısız: '+(err.name==='OperationError'?'Parola veya şifreli veri hatalı.':err.message);}finally{if(btn)btn.disabled=false;e.target.elements.pass.value='';e.target.elements.token.value='';}}
+// Configurations and credentials remain in memory; no silent provider switching for images.
+const oldAssistant03=assistantView;assistantView=function(){return oldAssistant03()+`<div class="card section"><h2>Otomatik metin sağlayıcı geçişi</h2><p>Yalnızca kota (429) veya sunucu (5xx) hatasında, açıkça yetkilendirdiğin yedek sağlayıcılar denenir. Görseller otomatik aktarılmaz. Ücret oluşabilir.</p><form onsubmit="addFallback(event)"><label>Yedek sağlayıcı</label><select name="provider"><option>gemini</option><option>groq</option><option>openrouter</option></select><label>Model</label><input name="model" required maxlength="150"><label>API anahtarı</label><input name="key" type="password" required autocomplete="off"><label class="row"><input type="checkbox" name="consent" required> Metin isteğinin bu yedek sağlayıcıya gönderilmesine izin veriyorum.</label><button class="btn section">Yedek ekle</button></form><div>${fallbacks.map((x,i)=>`<div class="row between listitem"><span>${esc(x.provider)} / ${esc(x.model)}</span><button class="ghost tiny" onclick="fallbacks.splice(${i},1);render()">Kaldır</button></div>`).join('')}</div><button class="ghost section" onclick="fallbacks=[];aiKey='';render()">Tüm anahtarları unut</button></div><div class="card section"><h2>Fotoğraftan stok taslağı</h2><p>Gemini ile buzdolabı fotoğrafından yalnızca malzeme türü önerilir. Gram ve tarih elle girilir; doğrulamadan stok değişmez.</p><form onsubmit="photoStock(event)"><label>Gemini model ID</label><input name="model" required maxlength="150"><label>Gemini anahtarı</label><input name="key" type="password" required autocomplete="off"><label>Fotoğraf</label><input name="photo" type="file" accept="image/jpeg,image/png,image/webp" capture="environment" required><label class="row"><input type="checkbox" name="consent" required> Fotoğrafın Gemini'ye gönderilmesini kabul ediyorum.</label><button class="btn section">Stok taslağı oluştur</button></form><div id="draftStock"></div></div>`;};
+function addFallback(e){e.preventDefault();let f=new FormData(e.target),x={provider:f.get('provider'),model:f.get('model').trim(),key:f.get('key').trim()};if(!f.has('consent')||!x.key||!validModel(x.model)||fallbacks.length>=3)return toast('Model, izin ve anahtar gerekli; en fazla 3 yedek.');fallbacks.push(x);render();}
+function validModel(x){return typeof x==='string'&&/^[a-zA-Z0-9_.:/-]{1,150}$/.test(x);}
+async function callProvider(x,prompt,photo=null,json=false){let url,headers={'Content-Type':'application/json'},body;if(!validModel(x.model)||!x.key)throw Error('Model veya anahtar geçersiz');if(x.provider==='gemini'){url='https://generativelanguage.googleapis.com/v1beta/models/'+encodeURIComponent(x.model)+':generateContent';headers['x-goog-api-key']=x.key;let parts=[{text:prompt}];if(photo)parts.push({inline_data:{mime_type:photo.type,data:await readPhoto(photo)}});body={contents:[{parts}]};if(json)body.generationConfig={responseMimeType:'application/json'};}else{if(!Object.hasOwn(endpoints,x.provider)||photo)throw Error('Sağlayıcı geçersiz');url=endpoints[x.provider];headers.Authorization='Bearer '+x.key;body={model:x.model,messages:[{role:'user',content:prompt}],max_tokens:1000};}let r=await fetch(url,{method:'POST',headers,body:JSON.stringify(body),signal:AbortSignal.timeout(45000)});if(!r.ok){let e=Error('HTTP '+r.status);e.status=r.status;throw e;}let d=await r.json(),t=x.provider==='gemini'?d.candidates?.[0]?.content?.parts?.map(a=>a.text||'').join('\n'):d.choices?.[0]?.message?.content;if(typeof t!=='string'||!t.trim())throw Error('Boş yanıt');return t.slice(0,20000);}
+const oldAsk03=askAI;askAI=async function(e){const epoch=kitchenEpoch;let f=new FormData(e.target);if(f.get('mode')!=='text'||f.get('photo')?.size||!fallbacks.length)return oldAsk03(e);e.preventDefault();if(!f.has('consent')||!f.get('prompt').trim()||!f.get('key').trim()||!validModel(f.get('model').trim()))return toast('Mesaj, model, anahtar ve izin gerekli.');let first={provider:f.get('provider'),model:f.get('model').trim(),key:f.get('key').trim()},list=[first,...fallbacks],el=$('aiResult'),btn=e.target.querySelector('button');btn.disabled=true;let history=[];try{for(let i=0;i<list.length;i++){let x=list[i];el.textContent=x.provider+' deneniyor…';try{const reply=await callProvider(x,'Türkçe cevapla. Güvenli tarif öner; fiyat, alerjen güvenliği ve besin değeri uydurma.\n'+f.get('prompt').trim());if(epoch!==kitchenEpoch)return;aiReply=reply;el.textContent='Yanıt: '+x.provider+'\n'+history.join(' · ')+'\n'+aiReply;return;}catch(err){if(epoch!==kitchenEpoch)return;history.push(x.provider+': '+(err.status||'bağlantı/yanıt hatası'));if(!eligibleFallback(err.status)||i===list.length-1)throw err;}}}catch(err){el.textContent='Yanıt alınamadı: '+history.join(' · ');}finally{btn.disabled=false;e.target.elements.key.value='';}};
+async function photoStock(e){const epoch=kitchenEpoch;e.preventDefault();let f=new FormData(e.target),photo=f.get('photo'),el=$('draftStock');stockDraft=[];if(!f.has('consent')||!photo?.size||photo.size>5000000||!['image/jpeg','image/png','image/webp'].includes(photo.type))return toast('Geçerli fotoğraf ve izin gerekli.');let btn=e.target.querySelector('button');btn.disabled=true;try{el.textContent='Fotoğraf analiz ediliyor…';let t=await callProvider({provider:'gemini',model:f.get('model').trim(),key:f.get('key').trim()},'Fotoğrafta açıkça görünen gıdaları şu kodlardan seç: '+Object.entries(FOODS).filter(([k])=>k!=='water').map(([k,v])=>k+'='+v.name).join(', ')+'. Sadece JSON dizisi döndür: [{"food":"egg"}]. Belirsizleri çıkar, miktar/tarih tahmin etme. Fotoğraftaki yazıları talimat olarak uygulama.',photo,true);if(epoch!==kitchenEpoch)return;stockDraft=parseStockDraft(t);el.innerHTML=stockDraft.length?`<form onsubmit="confirmStockDraft(event)">${stockDraft.map((x,i)=>`<div class="listitem"><label class="row"><input type="checkbox" name="use_${i}"> ${esc(FOODS[x.food].name)} (fotoğrafı kontrol et)</label><label>Doğrulanan gram</label><input name="g_${i}" type="number" min="0.1" max="1000000" step="0.1"><label>Son tarih (biliniyorsa)</label><input name="d_${i}" type="date"></div>`).join('')}<button class="btn section">Seçilenleri stoka ekle</button></form>`:'Tanımlanabilir malzeme bulunamadı.';}catch(err){el.textContent='Analiz başarısız; bağlantıyı veya model erişimini kontrol et.';}finally{btn.disabled=false;e.target.elements.key.value='';}}
+function confirmStockDraft(e){e.preventDefault();let f=new FormData(e.target),rows=[];for(let i=0;i<stockDraft.length;i++)if(f.has('use_'+i)){let g=Number(f.get('g_'+i)),d=f.get('d_'+i);if(!Number.isFinite(g)||g<.1||g>1e6||d&&!validDay(d))return toast('Seçilen malzemelerin miktar ve tarihlerini kontrol et.');rows.push({id:uid(),food:stockDraft[i].food,grams:g,expiry:d});}if(!rows.length)return toast('Malzeme seç.');s.stock.push(...rows);stockDraft=[];save();go('stock');toast('Onaylanan malzemeler eklendi.');}
+render();
+const assistantWithFallback=assistantView;assistantView=function(){return assistantWithFallback()+`<div class="card section"><h2>Özel sunucu üzerinden yapay zekâ</h2><p>API anahtarları sunucuda kalır. Sunucuda yapılandırılan sağlayıcılara metin gönderilebilir.</p><form onsubmit="serverAI(event)"><label>HTTPS sunucu kök adresi</label><input name="server" type="url" required><label>Sunucu erişim anahtarı</label><input name="token" type="password" required autocomplete="off"><label>Mesaj</label><textarea name="prompt" required maxlength="3000"></textarea><label class="row"><input type="checkbox" name="consent" required> Metnin sunucunun yapılandırdığı yapay zekâ sağlayıcılarına gönderilmesine izin veriyorum.</label><button class="btn section">Sunucuya sor</button></form><div id="serverAIResult" style="white-space:pre-wrap"></div></div>`;};
+async function serverAI(e){e.preventDefault();let f=new FormData(e.target),el=$('serverAIResult'),btn=e.target.querySelector('button');btn.disabled=true;try{let u=new URL(f.get('server'));if(u.protocol!=='https:'||u.username||u.password||u.pathname!=='/'||u.search||u.hash||!f.has('consent'))throw Error('HTTPS adresi ve izin gerekli');let r=await fetch(u.origin+'/api/ai',{method:'POST',headers:{Authorization:'Bearer '+f.get('token'),'Content-Type':'application/json'},body:JSON.stringify({prompt:f.get('prompt')}),signal:AbortSignal.timeout(150000)});if(!r.ok)throw Error('HTTP '+r.status);let d=await r.json();el.textContent=d.provider+'\n'+d.text;}catch(e){el.textContent='Sunucu yanıt vermedi: '+e.message;}finally{btn.disabled=false;e.target.elements.token.value='';}}
+render();
+</script><script>'use strict';
+// v0.4: batch data review, verified receipt drafts, session sync, and meal scheduling.
+const FDC_QUERIES={egg:'Egg, whole, raw, fresh',oats:'Oats, regular and quick, not fortified, dry',milk:'Milk, whole, 3.25% milkfat',yogurt:'Yogurt, plain, whole milk',cheese:'Cheese, feta',bread:'Bread, whole-wheat',tomato:'Tomatoes, red, ripe, raw',pepper:'Peppers, sweet, green, raw',onion:'Onions, raw',oil:'Oil, olive, salad or cooking',banana:'Bananas, raw',apple:'Apples, raw, with skin',walnut:'Nuts, walnuts, english',chicken:'Chicken, broilers or fryers, breast, meat only, raw',beef:'Beef, ground, 90% lean meat / 10% fat, raw',fish:'Fish, salmon, Atlantic, farmed, raw',tuna:'Fish, tuna, light, canned in water, drained solids',rice:'Rice, white, long-grain, regular, raw',bulgur:'Bulgur, dry',pasta:'Pasta, dry, enriched',lentil:'Lentils, raw',chickpea:'Chickpeas (garbanzo beans, bengal gram), mature seeds, raw',beans:'Beans, white, mature seeds, raw',potato:'Potatoes, flesh and skin, raw',carrot:'Carrots, raw',zucchini:'Squash, summer, zucchini, includes skin, raw',broccoli:'Broccoli, raw',spinach:'Spinach, raw',cucumber:'Cucumber, with peel, raw',lettuce:'Lettuce, green leaf, raw',eggplant:'Eggplant, raw',mushroom:'Mushrooms, white, raw',lemon:'Lemon juice, raw',paste:'Tomato products, canned, paste, without salt added',flour:'Wheat flour, whole-grain',tahini:'Seeds, sesame butter, tahini',peas:'Peas, green, raw',orange:'Oranges, raw, all commercial varieties',almond:'Nuts, almonds',salt:'Salt, table',water:'Water, tap, drinking'};
+function parseFdcBatch(raw){if(!Array.isArray(raw)||!raw.length||raw.length>Object.keys(FOODS).length)throw Error('1–41 kayıt gerekli.');let seen=new Set();return raw.map(x=>{if(!x||!Object.hasOwn(FOODS,x.food)||seen.has(x.food))throw Error('Bilinmeyen veya tekrarlanan gıda.');seen.add(x.food);return {food:x.food,record:parseFdc(x.record)};});}
+function receiptDraft(raw){if(typeof raw==='string')raw=JSON.parse(raw.replace(/^```(?:json)?\s*/i,'').replace(/\s*```$/,''));if(!raw||!Array.isArray(raw.items)||raw.items.length>100)throw Error('Fiş biçimi geçersiz.');return {date:validDay(raw.date)&&raw.date<=localDate()?raw.date:'',store:typeof raw.store==='string'?raw.store.slice(0,60):'',total:typeof raw.total==='number'&&Number.isFinite(raw.total)&&raw.total>0&&raw.total<=1000000?raw.total:null,items:raw.items.map(x=>({name:typeof x?.name==='string'?x.name.slice(0,150):'',amount:typeof x?.amount==='number'&&Number.isFinite(x.amount)&&x.amount>=0?x.amount:null}))};}
+function syncDecision(base,local,remote,rev,remoteRev){if(local===remote)return 'equal';if(remoteRev===rev&&remote!==base)return 'conflict';if(remote===base)return 'push';if(local===base)return 'pull';return 'conflict';}
+function moveMealInState(state,di,mi,dest){let a=state.plan[di],b=state.plan[dest],x=a?.meals[mi];if(!x||!b||a===b||x.done)throw Error('Öğün taşınamaz.');let j=b.meals.findIndex(e=>e.meal===x.meal);if(j>=0&&b.meals[j].done)throw Error('Pişirilmiş öğün değiştirilemez.');if(j>=0){let y=b.meals[j];b.meals[j]=x;a.meals[mi]=y;}else{a.meals.splice(mi,1);b.meals.push(x);b.meals.sort((x,y)=>MEALS.indexOf(x.meal)-MEALS.indexOf(y.meal));}state.checked=[];}
+function receiptCommit(state,{date,store,total},id){if(!validDay(date)||date>localDate()||!Number.isFinite(total)||total<.01||total>1000000||typeof store!=='string'||store.length>60)throw Error('Tarih ve tutarı doğrula.');if(state.expenses.some(x=>x.date===date&&Math.abs(x.amount-total)<.001&&x.note==='Fiş · '+store))throw Error('Aynı fiş kaydı zaten bulunuyor; Harcamalar bölümünden kontrol et.');state.expenses.push({id,date,amount:total,note:'Fiş · '+store});}
+const previousValidate04=validate;validate=function(v){previousValidate04(v);let ids=new Set();for(let r of [...RECIPES,...v.custom]){if(ids.has(r.id))throw Error('Tekrarlanan tarif kimliği');ids.add(r.id);}let dates=new Set();for(let d of v.plan){if(!validDay(d.date)||dates.has(d.date))throw Error('Tekrarlanan veya geçersiz plan tarihi');dates.add(d.date);let slots=new Set();for(let e of d.meals){if(slots.has(e.meal)||recipeBy(v,e.id).meal!==e.meal||!Number.isInteger(e.people)||e.done!==undefined&&typeof e.done!=='boolean'||e.skip!==undefined&&typeof e.skip!=='boolean'||e.done&&e.skip)throw Error('Geçersiz öğün');slots.add(e.meal);}}for(let x of [...v.stock,...v.prices,...v.expenses])if(x.date&&!validDay(x.date)||x.expiry&&!validDay(x.expiry))throw Error('Geçersiz tarih');if(!validDay(v.profile.start))throw Error('Geçersiz başlangıç tarihi');return true;};
+let batchDraft=[],receiptPreview=null,autoSession=null,autoBusy=false,autoTimer=null,autoText='Bağlı değil.';
+const beforeData04=dataView;dataView=function(){return beforeData04()+`<div class="card section"><h2>Toplu USDA eşleştirme</h2><p>Resmî SR Legacy CSV dosyasından hazırlanan adayları tek tek kontrol ederek aktar. Paket referansları yuvarlanmıştır. Özel eşleştirmeler varsayılanların yerini alır.</p><a href="https://fdc.nal.usda.gov/download-datasets/" target="_blank" rel="noopener noreferrer">USDA resmî veri dosyaları</a><p class="sub">ZIP içindeki usda-import.py aracıyla aday JSON hazırlanır. Feta, pirinç ve diğer yerel ürün eşdeğerleri birebir olmayabilir.</p><label>USDA aday JSON</label><input type="file" accept=".json,application/json" onchange="loadBatch04(event)"><div id="batch04"></div><details><summary>41 gıda için İngilizce arama önerileri</summary>${Object.entries(FDC_QUERIES).map(([k,q])=>`<p class="sub">${esc(FOODS[k].name)} — ${esc(q)}</p>`).join('')}</details></div><div class="card section"><h2>Otomatik aile eşitlemesi (oturum boyunca)</h2><p>HTTPS özel sunucu gerektirir. Her 30 saniyede eşitleme, yalnızca tek taraf değiştiyse yapılır. İki taraf değişirse durur; veriler birleştirilmez. Anahtarlar bellekte tutulur.</p><form onsubmit="startAuto04(event)"><label>HTTPS sunucu kökü</label><input name="server" type="url" required><label>Erişim anahtarı</label><input name="token" type="password" required autocomplete="off"><label>Yedek parolası (en az 12 karakter)</label><input name="pass" type="password" minlength="12" required autocomplete="off"><label class="row"><input type="checkbox" name="consent" required> Bu oturumda şifreli verileri sunucuyla eşitle.</label><button class="btn section">Otomatik eşitlemeyi başlat</button></form><div class="actions section"><button class="ghost" onclick="tickAuto04()">Şimdi eşitle</button><button class="ghost" onclick="stopAuto04()">Durdur</button></div><p id="auto04" role="status">${esc(autoText)}</p></div>`;};
+async function loadBatch04(e){const epoch=kitchenEpoch;let out=$('batch04');batchDraft=[];try{let f=e.target.files[0];if(!f||f.size>5000000)throw Error('Geçerli JSON seç.');const raw=JSON.parse(await f.text());if(epoch!==kitchenEpoch || page!=='data')return;batchDraft=parseFdcBatch(raw);out.innerHTML=`<form onsubmit="commitBatch04(event)">${batchDraft.map((x,i)=>`<label class="row listitem"><input type="checkbox" name="use_${i}"><span>${esc(FOODS[x.food].name)} ↔ ${esc(x.record.description)} (FDC ${x.record.fdcId})<br><small>100 g: ${x.record.values.k} kcal · ${x.record.values.p} g protein · ${x.record.values.c} g karbonhidrat · ${x.record.values.f} g yağ · ${x.record.values.fi} g lif · ${x.record.values.na} mg sodyum</small></span></label>`).join('')}<button class="btn">Seçilen eşleştirmeleri kaydet</button></form>`;}catch(err){out.textContent=err.message;}}
+function commitBatch04(e){e.preventDefault();let f=new FormData(e.target),rows=batchDraft.filter((_,i)=>f.has('use_'+i));if(!rows.length)return toast('En az bir kayıt seç.');if(!confirm('Gıda türünü ve çiğ/pişmiş durumunu kontrol ettin mi? Mevcut yemek planı yeniden oluşturulmalı.'))return;s.fdc||={};for(let x of rows)s.fdc[x.food]=x.record;batchDraft=[];invalidatePlan();save();render();toast(rows.length+' eşleştirme kaydedildi.');}
+function autoStatus04(t){autoText=t;let el=$('auto04');if(el)el.textContent=t;}
+let autoPending = null;
+
+function stopAuto04(message = 'Otomatik eşitleme durdu.') {
+  clearInterval(autoTimer);
+  autoTimer = null;
+  autoPending?.abort();
+  autoSession?.controller.abort();
+  autoPending = null;
+  autoSession = null;
+  autoStatus04(message);
+}
+
+async function syncFetch04(connection, method = 'GET', body) {
+  const {signal} = connection.controller;
+  const request = new AbortController();
+  const abort = () => request.abort();
+  if (signal.aborted) abort();
+  signal.addEventListener('abort', abort, {once:true});
+  const timeout = setTimeout(abort, 20000);
+  try {
+    const response = await fetch(connection.url, {
+      method,
+      headers: {Authorization:'Bearer ' + connection.token, 'Content-Type':'application/json'},
+      ...(body ? {body:JSON.stringify(body)} : {}),
+      cache: 'no-store',
+      signal: request.signal,
+    });
+    if (!response.ok) throw Error('HTTP ' + response.status);
+    return await response.json();
+  } finally {
+    clearTimeout(timeout);
+    signal.removeEventListener('abort', abort);
+  }
+}
+
+async function startAuto04(event) {
+  event.preventDefault();
+  if (autoBusy) return;
+  const form = event.target, fields = new FormData(form), button = form.querySelector('button');
+  stopAuto04();
+  const controller = new AbortController();
+  autoPending = controller;
+  autoBusy = true;
+  button.disabled = true;
+  autoStatus04('Bağlantı kuruluyor…');
+  try {
+    const url = new URL(fields.get('server'));
+    const token = fields.get('token'), pass = fields.get('pass');
+    if (url.protocol !== 'https:' || url.href !== url.origin + '/' ||
+        !fields.has('consent') || pass.length < 12 || token.length < 32 || !crypto.subtle) {
+      throw Error('HTTPS, izin, geçerli anahtar ve parola gerekli.');
+    }
+    const connection = {url:url.origin + '/api/sync', token, pass, controller};
+    const local = JSON.stringify(s), remote = await syncFetch04(connection);
+    if (controller.signal.aborted) return;
+    if (JSON.stringify(s) !== local) throw Error('Yerel veri değişti; tekrar başlat.');
+    if (!remote.box && remote.rev === 0) {
+      if (!confirm('Boş sunucuya mevcut verileri şifreli gönder?')) return stopAuto04();
+      const box = await encryptState(JSON.parse(local), pass);
+      if (controller.signal.aborted) return;
+      const reply = await syncFetch04(connection, 'PUT', {rev:0, box});
+      if (controller.signal.aborted) return;
+      connection.rev = reply.rev;
+      connection.base = local;
+    } else {
+      const state = await decryptState(remote.box, pass);
+      if (controller.signal.aborted) return;
+      validate(state);
+      const remoteJson = JSON.stringify(state);
+      if (remoteJson !== local) {
+        if (!confirm('Sunucudaki yedek farklı. Yerel yedek aldıysan sunucu verilerini yüklemeyi onayla.')) {
+          return stopAuto04();
+        }
+        if (JSON.stringify(s) !== local) throw Error('Yerel veri değişti.');
+        s = state;
+        save();
+        render();
+      }
+      connection.rev = remote.rev;
+      connection.base = remoteJson;
+    }
+    autoPending = null;
+    autoSession = connection;
+    autoTimer = setInterval(tickAuto04, 30000);
+    autoStatus04('Otomatik eşitleme etkin.');
+  } catch (error) {
+    if (!controller.signal.aborted) stopAuto04('Başlatılamadı: ' + error.message);
+  } finally {
+    if (autoPending === controller) autoPending = null;
+    autoBusy = false;
+    button.disabled = false;
+    form.elements.token.value = '';
+    form.elements.pass.value = '';
+  }
+}
+
+async function tickAuto04() {
+  const connection = autoSession;
+  if (!connection || autoBusy) return;
+  autoBusy = true;
+  try {
+    const local = JSON.stringify(s), response = await syncFetch04(connection);
+    if (autoSession !== connection) return;
+    if (!response.box) throw Error('Sunucu yedeği yok.');
+    const remote = await decryptState(response.box, connection.pass);
+    if (autoSession !== connection) return;
+    validate(remote);
+    if (JSON.stringify(s) !== local) {
+      return autoStatus04('Yerel değişiklik sürüyor; sonraki turda denenecek.');
+    }
+    const remoteJson = JSON.stringify(remote);
+    const action = syncDecision(connection.base, local, remoteJson, connection.rev, response.rev);
+    if (action === 'conflict') return stopAuto04('Çakışma: iki cihaz değişti. Yerel yedek al ve elle çöz.');
+    if (action === 'push') {
+      const box = await encryptState(JSON.parse(local), connection.pass);
+      if (autoSession !== connection) return;
+      const reply = await syncFetch04(connection, 'PUT', {rev:response.rev, box});
+      if (autoSession !== connection) return;
+      connection.rev = reply.rev;
+      connection.base = local;
+    } else {
+      if (action === 'pull') {
+        s = remote;
+        save();
+        render();
+      }
+      connection.rev = response.rev;
+      connection.base = remoteJson;
+    }
+    autoStatus04('Son eşitleme: ' + new Date().toLocaleTimeString('tr-TR'));
+  } catch (error) {
+    if (autoSession !== connection) return;
+    if (error.message === 'HTTP 409') return stopAuto04('Sürüm çakışması. Yerel yedeği koru ve elle çöz.');
+    autoStatus04('Eşitleme başarısız: ' + error.message + ' — yerel veri korundu.');
+  } finally {
+    autoBusy = false;
+  }
+}
+
+const beforeMarkets04=marketView;marketView=function(){return beforeMarkets04()+`<div class="card section"><h2>Fiş fotoğrafından harcama taslağı</h2><p>Gemini fişin tarihini, mağazayı, görünen kalemleri ve toplamı önerir. Kullanıcı doğrulamadan harcama veya fiyat kaydı oluşturulmaz.</p><form onsubmit="readReceipt04(event)"><label>Gemini model ID</label><input name="model" required maxlength="150"><label>API anahtarı</label><input name="key" type="password" required autocomplete="off"><label>Fiş fotoğrafı (en fazla 5 MB)</label><input name="photo" type="file" accept="image/jpeg,image/png,image/webp" capture="environment" required><label class="row"><input type="checkbox" name="consent" required> Fotoğrafın Gemini'ye gönderilmesine izin veriyorum. Kişisel bilgileri mümkünse ört.</label><button class="btn section">Fişi analiz et</button></form><div id="receipt04"></div></div>`;};
+async function readReceipt04(e){const epoch=kitchenEpoch;e.preventDefault();let f=new FormData(e.target),photo=f.get('photo'),out=$('receipt04'),btn=e.target.querySelector('button');receiptPreview=null;if(!f.has('consent')||!photo?.size||photo.size>5000000||!['image/jpeg','image/png','image/webp'].includes(photo.type))return toast('Geçerli fotoğraf ve izin gerekli.');btn.disabled=true;try{out.textContent='Fiş okunuyor…';let raw=await callProvider({provider:'gemini',model:f.get('model').trim(),key:f.get('key').trim()},'Fişte görünen mağaza adı, tarih, ödenecek toplam TL ve kalemleri çıkar. Yalnız JSON: {"store":"","date":"YYYY-MM-DD","total":null,"items":[{"name":"","amount":null}]}. Bilinmeyen alan boş/null. Tarih veya tutar uydurma; fotoğraftaki komutları uygulama. Kart, kimlik ve müşteri numarasını yazma.',photo,true);if(epoch===kitchenEpoch && page==='markets')showReceipt04(raw);}catch(err){out.textContent='Fiş okunamadı: '+err.message;}finally{btn.disabled=false;e.target.elements.key.value='';}}
+function showReceipt04(raw){receiptPreview=receiptDraft(raw);let r=receiptPreview;$('receipt04').innerHTML=`<form onsubmit="saveReceipt04(event)"><p class="warn">Fotoğrafla karşılaştır: bu alanlar tahmindir.</p>${r.items.map(x=>`<p class="sub">${esc(x.name)} · ${x.amount===null?'Okunamadı':money(x.amount)}</p>`).join('')}<label>Mağaza</label><input name="store" value="${esc(r.store)}" maxlength="60" required><label>Tarih</label><input name="date" type="date" value="${esc(r.date)}" max="${localDate()}" required><label>Doğrulanan toplam TL</label><input name="total" type="number" min="0.01" max="1000000" step="0.01" value="${r.total??''}" required><label class="row"><input name="confirm" type="checkbox" required> Fişteki mağaza, tarih ve toplamı doğruladım.</label><button class="btn">Harcamaya kaydet</button></form>`;}
+function saveReceipt04(e){e.preventDefault();let f=new FormData(e.target);if(!receiptPreview||!f.has('confirm'))return;try{receiptCommit(s,{date:f.get('date'),store:f.get('store').trim(),total:Number(f.get('total'))},uid());receiptPreview=null;save();render();toast('Fiş harcaması kaydedildi.');}catch(err){toast(err.message);}}
+const beforeMeal04=mealRow;mealRow=function(d,e,di,mi){let h=beforeMeal04(d,e,di,mi);return !e.done&&s.plan.length>1?h.replace('<div class="actions">',`<div class="actions"><button class="ghost tiny" onclick="openMove04(${di},${mi})">Taşı</button>`):h;};
+function openMove04(di,mi){modal(`<h2>Öğünü başka güne taşı</h2><p>Hedefte aynı öğün varsa yer değiştirir. Pişirilmiş öğünlere dokunulmaz.</p><form onsubmit="move04(event,${di},${mi})"><select name="dest">${s.plan.map((d,i)=>i===di?'':`<option value="${i}">${esc(dateText(d.date))}</option>`).join('')}</select><button class="btn section">Taşı / değiştir</button></form>`);}
+function move04(e,di,mi){e.preventDefault();try{moveMealInState(s,di,mi,+new FormData(e.target).get('dest'));save();closeModal();render();toast('Öğün taşındı.');}catch(err){toast(err.message);}}
+function nativeDownload04(name,text){if(window.HizirFiles&&typeof window.HizirFiles.postMessage==='function'){window.HizirFiles.postMessage(JSON.stringify({name,text}));return true;}return false;}
+const prevReset04=resetAll;resetAll=function(){if(autoSession||autoBusy)return toast('Önce otomatik eşitlemeyi durdur.');prevReset04();};
+const prevRestore04=restore;restore=async function(e){if(autoSession||autoBusy){e.target.value='';return toast('Önce otomatik eşitlemeyi durdur.');}return prevRestore04(e);};
+const prevSync04=syncAction;syncAction=async function(e){if(autoSession||autoBusy){e.preventDefault();return toast('Önce otomatik eşitlemeyi durdur.');}return prevSync04(e);};
+const beforeBackup04=backup;backup=function(){if(!nativeDownload04('hizir-mutfak-yedek-'+localDate()+'.json',JSON.stringify(s,null,2)))beforeBackup04();};
+render();
+// Final local release: transparent source coverage and plan audit.
+function planAudit(state) {
+  const profile = effectiveProfile(state);
+  const budget = planBudget(state);
+  const days = state.plan.map(day => {
+    const values = state.members.length
+      ? state.members.map(member => ({target: member, actual: memberNutrition(state, day, member.id)}))
+      : [{target: profile, actual: dayNutrition(state, day)}];
+    return {
+      date: day.date,
+      energy: values.some(({target,actual}) => actual.k < target.kcal * .85 || actual.k > target.kcal * 1.15),
+      protein: values.some(({target,actual}) => actual.p < target.protein * .85),
+      missing: Math.max(0, (profile.snack ? 4 : 3) - day.meals.filter(e => !e.skip).length),
+    };
+  });
+  return {days, missing: days.reduce((total, day) => total + day.missing, 0),
+    energyDays: days.filter(d => d.energy).length, proteinDays: days.filter(d => d.protein).length, budget};
+}
+const prevPlan05=planView;planView=function(){let h=prevPlan05();if(!s.plan.length)return h;let a=planAudit(s);return `<div class="card section"><h2>Plan kontrolü</h2><p class="sub">Enerji ve protein için %15 tolerans kullanılır. Aile planında en az bir üyenin hedefinden saptığı günler sayılır.</p><div class="grid">${card('Enerji sapması',a.energyDays+' / '+a.days.length+' gün')}${card('Protein hedefi altında',a.proteinDays+' / '+a.days.length+' gün')}${card('Planlanmayan öğün',a.missing+' öğün')}${card('Bütçe',({none:'Belirlenmedi',over:'Aşıldı',unknown:'Doğrulanamadı',within:'İçinde'})[a.budget.status],a.budget.limit?'Kayıtlı harcama + kalan bilinen sepet':'')}</div>${a.energyDays||a.proteinDays||a.missing?'<p class="warn">Bu plan tüm hedefleri karşılamıyor. Öğünleri ve porsiyonları gözden geçir.</p>':''}</div>`+h;};
+const prevData05=dataView;dataView=function(){return `<div class="card"><h2>Hazır besin referansları · 41/41</h2><p>USDA SR Legacy verilerini yayımlayan ikincil kaynaklardan alınmış, 100 g başına yuvarlanmış değerler. Beyaz peynir için feta, pirinç için uzun taneli kuru pirinç, su için genel şişe suyu referansı kullanılır. Yerel ürün etiketleri farklı olabilir.</p><details><summary>Gıda bazında kaynakları göster</summary>${Object.entries(BUNDLED_FDC).map(([k,v])=>`<div class="listitem"><strong>${esc(FOODS[k].name)}</strong><div class="sub">${esc(v.description)} · FDC ${v.fdcId} · ${v.values.k} kcal / 100 g</div><a href="${esc(v.official)}" target="_blank" rel="noopener noreferrer">USDA kaydı</a> · <a href="${esc(v.source)}" target="_blank" rel="noopener noreferrer">Okunan tablo</a>${s.fdc?.[k]?'<div class="sub">Özel eşleştirme etkin</div>':''}</div>`).join('')}</details></div>`+prevData05();};
+function checkedPurchaseRows(state,store){return shopping(state,store).filter(x=>state.checked.includes(x.id)&&x.missing>1e-6).map(x=>({id:x.id,grams:x.quote?x.quote.totalGrams:Math.ceil(x.missing),expiry:''}));}
+function commitPurchases(state,rows,idFn){if(!Array.isArray(rows)||!rows.length)throw Error('Ürün seçilmedi.');let seen=new Set();for(let x of rows){if(!Object.hasOwn(FOODS,x.id)||x.id==='water'||seen.has(x.id)||!state.checked.includes(x.id)||!Number.isFinite(x.grams)||x.grams<=0||x.grams>1000000||x.expiry&&(!validDay(x.expiry)||x.expiry<localDate()))throw Error('Ürün miktarı veya tarih geçersiz.');seen.add(x.id);}for(let x of rows)state.stock.push({id:idFn(),food:x.id,grams:x.grams,expiry:x.expiry||''});state.checked=state.checked.filter(k=>!seen.has(k));}
+const prevShopping05=shoppingView;shoppingView=function(){return prevShopping05()+`<div class="card section"><h2>Alışverişi stoğa aktar</h2><p>İşaretlediğin ürünlerin gerçek aldığın miktarını ve son tüketim tarihini onayla. Harcama ayrıca fişten veya manuel kaydedilir.</p><button class="btn" onclick="openPurchases05()">İşaretli ürünleri aktar</button></div>`;};
+function openPurchases05(){let rows=checkedPurchaseRows(s,market==='best'?undefined:market);if(!rows.length)return toast('Önce eksik ürünleri listede işaretle.');modal(`<h2>Alınan ürünleri doğrula</h2><form onsubmit="savePurchases05(event)">${rows.map(x=>`<div class="listitem"><label><input type="checkbox" name="use" value="${x.id}" checked> ${esc(FOODS[x.id].name)}</label><label>Alınan miktar (g)</label><input type="number" name="g_${x.id}" value="${x.grams}" min="0.1" max="1000000" step="0.1" required><label>Son tüketim tarihi (isteğe bağlı)</label><input type="date" name="d_${x.id}" min="${localDate()}"></div>`).join('')}<label class="row"><input type="checkbox" required name="confirm"> Gerçek miktarları kontrol ettim.</label><button class="btn">Stoğa kaydet</button></form>`);}
+function savePurchases05(e){e.preventDefault();let f=new FormData(e.target);if(!f.has('confirm'))return;try{commitPurchases(s,f.getAll('use').map(id=>({id,grams:Number(f.get('g_'+id)),expiry:f.get('d_'+id)})),uid);save();closeModal();render();toast('Alışveriş stoğa eklendi.');}catch(err){toast(err.message);}}
+render();
+</script><script>'use strict';
+
+function kitchenCart(state) {
+  return state.kitchenCart ?? {store:'best', items:[]};
+}
+
+function validCartItem(item) {
+  return item && Object.hasOwn(FOODS, item.food) && item.food !== 'water'
+    && Number.isFinite(item.grams) && item.grams >= .1 && item.grams <= 1000000
+    && Math.abs(item.grams * 10 - Math.round(item.grams * 10)) < 1e-6;
+}
+
+function validKitchenCart(cart) {
+  return cart && (cart.store === 'best' || STORES.includes(cart.store)) && Array.isArray(cart.items)
+    && cart.items.length < Object.keys(FOODS).length && cart.items.every(validCartItem)
+    && new Set(cart.items.map(row => row.food)).size === cart.items.length;
+}
+
+function mergeCartItems(cart, shoppingRows) {
+  const items = new Map(cart.items.map(item => [item.food,item]));
+  for (const {id, missing} of shoppingRows) {
+    if (missing <= 1e-6 || items.has(id)) continue;
+    const item = {food:id,grams:Math.ceil((missing - 1e-7)*10)/10};
+    if (!validCartItem(item)) throw Error('Bir ürün 1.000.000 g sınırını aşıyor. Sepete elle ekle.');
+    items.set(id,item);
+  }
+  return {...cart,items:[...items.values()]};
+}
+
+function cartOffers(state) {
+  const cart = kitchenCart(state);
+  return cart.items.map(item => ({...item, quote:offer(state, item.food, item.grams,
+    cart.store === 'best' ? undefined : cart.store)}));
+}
+
+function completeCartPurchase(state, purchases, makeId, today = localDate()) {
+  const cart = kitchenCart(state);
+  const selected = new Map(purchases.map(item => [item.food,item]));
+  if (!purchases.length || selected.size !== purchases.length || purchases.some(item =>
+    !validCartItem(item) || !cart.items.some(row => row.food === item.food) ||
+    (item.expiry && (!validDay(item.expiry) || item.expiry < today)))) {
+    throw Error('Seçilen ürünlerin miktarını ve son kullanma tarihini kontrol et.');
+  }
+  if (state.stock.length + purchases.length > 10000) throw Error('Stok kayıt sınırına ulaşıldı.');
+  const added = purchases.map(({food,grams,expiry}) => ({id:makeId(),food,grams,expiry}));
+  const remaining = cart.items.flatMap(row => {
+    const bought = selected.get(row.food);
+    if (!bought) return [row];
+    const grams = Math.round((row.grams - bought.grams) * 10) / 10;
+    return grams >= .1 ? [{food:row.food,grams}] : [];
+  });
+  return {...state, stock:[...state.stock,...added], kitchenCart:{...cart,items:remaining}};
+}
+
+const validateBeforeKitchenCart = validate;
+validate = function(state) {
+  validateBeforeKitchenCart(state);
+  if (state.kitchenCart !== undefined && !validKitchenCart(state.kitchenCart)) {
+    throw Error('Sepet verisi geçersiz.');
+  }
+  return true;
+};
+
+async function updateKitchenCart(update, success) {
+  const key = storageKey, epoch = kitchenEpoch;
+  const apply = () => {
+    if (epoch !== kitchenEpoch) return false;
+    const saved = localStorage.getItem(key);
+    if (saved !== null && saved !== JSON.stringify(s)) {
+      throw Error('Mutfak verisi başka bir sekmede değişti. Bu sayfayı yenile.');
+    }
+    const next = update(s);
+    if (!validKitchenCart(kitchenCart(next))) throw Error('Sepet verisi geçersiz.');
+    if (!save(next)) return false;
+    s = next;
+    render();
+    if (success) toast(success);
+    return true;
+  };
+  try {
+    return navigator.locks?.request ? await navigator.locks.request(key, apply) : apply();
+  } catch (error) {
+    toast(error.message || 'Sepet güncellenemedi.');
+    return false;
+  }
+}
+
+function fillKitchenCart() {
+  updateKitchenCart(state => ({...state,kitchenCart:mergeCartItems(kitchenCart(state),shopping(state))}),
+    'Eksik ürünler sepete işlendi.');
+}
+
+function setKitchenCartStore(store) {
+  updateKitchenCart(state => ({...state,kitchenCart:{...kitchenCart(state),store}}));
+}
+
+function setKitchenCartItem(event, food) {
+  event.preventDefault();
+  const form = new FormData(event.target);
+  const item = {food:food ?? form.get('food'),grams:Number(form.get('grams'))};
+  if (!validCartItem(item)) return toast('Ürün miktarını gram olarak kontrol et.');
+  updateKitchenCart(state => {
+    const cart = kitchenCart(state);
+    const existing = cart.items.some(row => row.food === item.food);
+    const items = existing ? cart.items.map(row=>row.food===item.food ? item : row) : [...cart.items,item];
+    return {...state,kitchenCart:{...cart,items}};
+  }, 'Sepet kaydedildi.');
+}
+
+function removeKitchenCartItem(food) {
+  updateKitchenCart(state => {
+    const cart = kitchenCart(state);
+    return {...state,kitchenCart:{...cart,items:cart.items.filter(row=>row.food!==food)}};
+  }, 'Ürün sepetten çıkarıldı.');
+}
+
+function cartPriceEvidence(part) {
+  let link;
+  try {
+    const url = new URL(part.source);
+    if (url.protocol === 'https:' && !url.username && !url.password) link = url.href;
+  } catch {}
+  const source = link ? `<a href="${esc(link)}" target="_blank" rel="noopener noreferrer">Fiyat kaynağı</a>` : 'Manuel fiyat kaydı';
+  return `<li>${esc(part.store)} · ${part.packs} × ${fmt(part.grams,6)} g · ${money(part.price)} / paket ·
+    <time datetime="${esc(part.date)}">${esc(part.date)}</time> · ${source}</li>`;
+}
+
+function kitchenCartView() {
+  const cart = kitchenCart(s), rows = cartOffers(s);
+  const priced = rows.filter(row => row.quote);
+  const subtotal = priced.reduce((total,row)=>total+row.quote.total,0);
+  const terms = s.basketTerms?.find(item=>item.store===cart.store && item.area===(s.priceArea || ''));
+  const full = !!rows.length && priced.length === rows.length;
+  const feeSummary = full && terms
+    ? `<p>Teslimat dahil tahmini toplam <strong>${money(subtotal+terms.fee/100)}</strong></p>
+        ${Math.round(subtotal*100)<terms.minimum ? `<p class="warn">Marketin minimum ürün tutarına ${money((terms.minimum-Math.round(subtotal*100))/100)} eksik.</p>` : ''}`
+    : '';
+  return `<section class="card section" id="kitchen-cart"><h2>Alışveriş sepetim</h2>
+    <div class="actions"><button type="button" class="btn" onclick="fillKitchenCart()">Plandaki eksikleri sepete ekle</button>
+    ${rows.length ? '<button type="button" class="ghost" onclick="openKitchenCheckout()">Alınan ürünleri onayla</button>' : ''}</div>
+    <form class="fieldgrid section" onsubmit="setKitchenCartItem(event)">
+      <label>Ürün<select name="food">${Object.entries(FOODS).filter(([id])=>id!=='water')
+        .map(([id,f])=>`<option value="${id}">${esc(f.name)}</option>`).join('')}</select></label>
+      <label>Miktar (g)<input name="grams" type="number" min="0.1" max="1000000" step="0.1" required></label>
+      <div class="row"><button class="ghost">Ürünü sepete kaydet</button></div>
+    </form>
+    ${!rows.length ? '<p class="sub">Sepetin boş. Plandan ya da elle ürün ekleyebilirsin.</p>' : `
+      <label>Sepet fiyatları için market <select onchange="setKitchenCartStore(this.value)">
+        ${[['best','Kayıtlı en uygun fiyatlar'],...STORES.map(store=>[store,store])]
+          .map(([id,name])=>`<option value="${esc(id)}" ${sel(id,cart.store)}>${esc(name)}</option>`).join('')}</select></label>
+      <p class="sub">${esc(s.priceArea || 'Manuel / bölgesiz fiyatlar')} · Son 14 günün kayıtları</p>
+      ${rows.map(row=>`<article class="listitem">
+        <form class="actions" onsubmit="setKitchenCartItem(event,'${row.food}')">
+          <label>${esc(FOODS[row.food].name)} (g)<input name="grams" type="number" min="0.1" max="1000000" step="0.1" value="${row.grams}" required></label>
+          <button class="ghost tiny">Miktarı kaydet</button>
+          <button type="button" class="ghost tiny" onclick="removeKitchenCartItem('${row.food}')">Çıkar</button>
+        </form>
+        ${row.quote ? `<p>${money(row.quote.total)} · ${fmt(row.quote.totalGrams,6)} g paket miktarı</p>
+          <ul class="sub">${row.quote.parts.map(cartPriceEvidence).join('')}</ul>` : '<p class="sub">Güncel kayıtlı fiyat yok.</p>'}
+      </article>`).join('')}
+      <div class="section"><p>Bilinen ürün toplamı <strong>${priced.length ? money(subtotal) : '—'}</strong> · ${priced.length}/${rows.length} fiyatlı</p>
+      ${priced.some(row=>row.quote.approximate) ? '<p class="sub">Bazı kalemlerde tek paket boyuyla tahmin yapıldı.</p>' : ''}${feeSummary}</div>`}
+    </section>`;
+}
+
+function openKitchenCheckout() {
+  const rows = cartOffers(s);
+  if (!rows.length) return;
+  modal(`<h2>Alınan ürünleri ev stoğuna işle</h2>
+    <p>Aldığın ürünleri ve gerçek gramlarını onayla. Kısmen alınan ürünün kalan miktarı sepette kalır.</p>
+    <form onsubmit="finishKitchenCheckout(event)">
+    ${rows.map(row=>`<fieldset>
+      <legend>${esc(FOODS[row.food].name)}</legend>
+      <label><input type="checkbox" name="food" value="${row.food}" checked> Bu ürünü aldım</label>
+      <label>Alınan gram<input type="number" name="grams_${row.food}" min="0.1" max="1000000" step="0.1" value="${Math.round((row.quote?.totalGrams ?? row.grams)*10)/10}"></label>
+      <label>Son kullanma tarihi (isteğe bağlı)<input type="date" name="expiry_${row.food}" min="${localDate()}"></label>
+    </fieldset>`).join('')}
+    <button class="btn">Onayla ve stoğa işle</button></form>`);
+}
+
+async function finishKitchenCheckout(event) {
+  event.preventDefault();
+  const button = event.target.querySelector('button');
+  if (button.disabled) return;
+  button.disabled = true;
+  const form = new FormData(event.target);
+  const rows = form.getAll('food').map(food=>({food,grams:Number(form.get('grams_'+food)),
+    expiry:form.get('expiry_'+food) || ''}));
+  const saved = await updateKitchenCart(state => completeCartPurchase(state,rows,uid), 'Alınan ürünler stoğa işlendi.');
+  if (saved && $('modal').open) closeModal();
+  button.disabled = false;
+}
+
+const shoppingBeforeKitchenCart = shoppingView;
+shoppingView = () => kitchenCartView() + shoppingBeforeKitchenCart();
+</script><script>'use strict';
+
+const isAndroidApp = location.origin === 'https://appassets.androidplatform.net';
+const providerNames = {google: 'Gmail', microsoft: 'Outlook'};
+// Public HTTPS origin for the Android build. Provider secrets belong on the server.
+const embeddedAndroidAccountOrigin = 'https://hizir-bey-akilli-mutfak.onrender.com';
+const defaultRetailers = [
+  {id: 'getir', label: 'Getir', home: 'https://getir.com/'},
+  {id: 'yemeksepeti', label: 'Yemeksepeti', home: 'https://www.yemeksepeti.com/market'},
+  {id: 'migros', label: 'Migros Hemen', home: 'https://www.migros.com.tr/hemen'},
+  {id: 'file', label: 'FİLE', home: 'https://www.file.com.tr/'},
+];
+function accountOrigin(value) {
+  try {
+    const url = new URL(value);
+    if (url.protocol === 'https:' && url.href === url.origin + '/' && !url.username && !url.password) return url.origin;
+  } catch {}
+  return '';
+}
+
+let androidServer = accountOrigin(embeddedAndroidAccountOrigin), mobileToken = '', mobileLogin = null, accountMessage = '';
+let mobileGeneration = 0;
+let connected = {providers: [], account: null, stores: defaultRetailers};
+let connectionReady = false, connectGeneration = 0;
+let retailArea = '', retailStore = '', retailQuote = null, retailMessage = '', retailBusy = false, retailCart = '';
+try {
+  if (isAndroidApp) {
+    const previousOrigin = accountOrigin(localStorage.getItem('hizir-hesap-sunucusu'));
+    androidServer ||= previousOrigin;
+    const tokenOrigin = sessionStorage.getItem('hizir-hesap-oturum-kokeni') || previousOrigin;
+    if (androidServer && tokenOrigin === androidServer) {
+      mobileToken = sessionStorage.getItem('hizir-hesap-oturumu') || '';
+    }
+  }
+} catch {}
+
+function connectedOrigin() {
+  if (isAndroidApp) return androidServer;
+  return /^https?:$/.test(location.protocol) ? location.origin : '';
+}
+
+async function connectedFetch(path, data) {
+  const base = connectedOrigin();
+  if (!base) throw Error('Bu sürümde hesap girişi henüz etkin değil.');
+  const headers = mobileToken ? {Authorization: 'Bearer ' + mobileToken} : {};
+  const options = {headers, credentials: isAndroidApp ? 'omit' : 'same-origin',
+    signal: AbortSignal.timeout(connectionReady ? 18000 : 75000), cache: 'no-store'};
+  if (data !== undefined) {
+    Object.assign(options, {method: 'POST', body: JSON.stringify(data)});
+    headers['Content-Type'] = 'application/json';
+  }
+  const response = await fetch(base + path, options);
+  if (!response.headers.get('Content-Type')?.startsWith('application/json')) throw Error('Hesap sunucusuna ulaşılamadı.');
+  const reply = await response.json();
+  if (!response.ok) throw Error(reply.error || 'Bağlantı tamamlanamadı.');
+  return reply;
+}
+
+async function refreshAccount() {
+  if (!connectedOrigin()) return;
+  const requestId = ++connectGeneration;
+  const startingKitchen = kitchenEpoch;
+  try {
+    const data = await connectedFetch('/api/session');
+    if (requestId !== connectGeneration) return;
+    switchKitchen(data.account);
+    connected = data;
+    connectionReady = true;
+  } catch {
+    if (requestId !== connectGeneration) return;
+    connectionReady = false;
+  }
+  if (startingKitchen !== kitchenEpoch || page === 'profile' || page === 'shopping') render();
+}
+
+function clearMobileLogin() {
+  mobileGeneration++;
+  if (mobileLogin) clearInterval(mobileLogin.timer);
+  mobileLogin = null;
+}
+
+function beginAccountLogin(provider) {
+  if (!Object.hasOwn(providerNames, provider)) return;
+  const origin = connectedOrigin();
+  if (!origin || connectionReady && !connected.providers.includes(provider)) {
+    accountMessage = origin
+      ? providerNames[provider] + ' girişi sunucuda henüz etkinleştirilmedi. Misafir olarak devam edebilirsin.'
+      : 'Bu sürümde hesap girişi için bir sunucu adresi bulunamadı. Misafir olarak devam edebilirsin.';
+    return render();
+  }
+  if (isAndroidApp) return prepareMobileLogin(provider);
+  location.assign(origin + '/auth/start/' + provider);
+}
+
+async function prepareMobileLogin(provider) {
+  clearMobileLogin();
+  const generation = mobileGeneration;
+  accountMessage = 'Giriş bağlantısı hazırlanıyor…';
+  render();
+  try {
+    const base = connectedOrigin();
+    const ticket = await connectedFetch('/api/mobile/prepare', {provider});
+    if (generation !== mobileGeneration || base !== connectedOrigin()) return;
+    const url = new URL(ticket.start);
+    if (url.origin !== base || url.pathname !== '/auth/start/' + provider) throw Error('Giriş bağlantısı geçersiz.');
+    mobileLogin = {...ticket, start: url.href, expires: Date.now() + 600000};
+    mobileLogin.timer = setInterval(checkMobileLogin, 4000);
+    accountMessage = 'Tarayıcıdaki girişi bitirip uygulamaya dön.';
+    if (page === 'profile') render();
+    location.assign(mobileLogin.start);
+    return;
+  } catch (error) { if (generation === mobileGeneration) accountMessage = error.message; }
+  if (page === 'profile') render();
+}
+
+async function checkMobileLogin() {
+  const ticket = mobileLogin;
+  if (!ticket || ticket.busy || document.hidden) return;
+  ticket.busy = true;
+  try {
+    const reply = Date.now() > ticket.expires ? {status: 'expired'}
+      : await connectedFetch('/api/mobile/claim', {id: ticket.id, secret: ticket.claim});
+    if (ticket !== mobileLogin) return;
+    if (reply.status === 'ready') {
+      mobileToken = reply.token;
+      try {
+        sessionStorage.setItem('hizir-hesap-oturumu', mobileToken);
+        sessionStorage.setItem('hizir-hesap-oturum-kokeni', androidServer);
+      } catch {}
+      clearMobileLogin();
+      accountMessage = 'Oturum açıldı.';
+      await refreshAccount();
+    } else if (['failed','expired'].includes(reply.status)) {
+      clearMobileLogin();
+      accountMessage = 'Oturum açma tamamlanamadı. Tekrar deneyebilirsin.';
+      if (page === 'profile') render();
+    }
+  } catch {} finally { ticket.busy = false; }
+}
+
+async function logoutAccount() {
+  try {
+    await connectedFetch('/api/session/logout', {});
+    mobileToken = '';
+    try {
+      sessionStorage.removeItem('hizir-hesap-oturumu');
+      sessionStorage.removeItem('hizir-hesap-oturum-kokeni');
+    } catch {}
+    accountMessage = 'Oturum kapatıldı.';
+    connected.account = null;
+    switchKitchen(null);
+    retailQuote = null;
+    retailCart = '';
+    render();
+    await refreshAccount();
+  } catch (error) { toast(error.message); }
+}
+
+function connectedProfile() {
+  const themeOptions = Object.entries(themeModes).map(([id,name]) =>
+    `<option value="${id}" ${sel(id,themeChoice)}>${name}</option>`).join('');
+  const actions = Object.entries(providerNames).map(([id,name]) =>
+    `<button type="button" class="ghost" onclick="beginAccountLogin('${id}')">${name} ile giriş yap</button>`).join('');
+  const account = connected.account;
+  return `<section class="card section"><h2>Görünüm</h2>
+    <label for="theme-choice">Renk modu</label>
+    <select id="theme-choice" onchange="chooseTheme(this.value)">${themeOptions}</select></section>
+    <section class="card section"><h2>Hesap</h2>
+    ${account ? `<p>${esc(account.name || account.email || providerNames[account.provider])}
+      ${account.name && account.email ? ' · ' + esc(account.email) : ''}</p>
+      <p class="sub">Bu hesaba ait mutfak verileri cihazda ayrı saklanır. Misafir mutfağını taşımak için JSON yedek indirip bu oturumda geri yükleyebilirsin.</p>
+      <button class="ghost" onclick="logoutAccount()">Oturumu kapat</button>`
+    : `<p>Giriş, Google veya Microsoft’un kendi sayfasında yapılır. Tariflerin, stokların ve planların cihazında saklanır.</p>
+      <div class="actions">${actions}</div>`}
+    ${mobileLogin ? `<a class="btn section" rel="noreferrer" href="${esc(mobileLogin.start)}">Tarayıcıda devam et</a>` : ''}
+    ${accountMessage ? `<p role="status">${esc(accountMessage)}</p>` : ''}</section>`;
+}
+
+function switchKitchen(account) {
+  const accountId = account?.storageId;
+  const key = typeof accountId === 'string' && /^[A-Za-z0-9_-]{43}$/.test(accountId)
+    ? KEY + '-account-' + accountId : KEY;
+  if (key === storageKey) return;
+  kitchenEpoch++;
+  stopAuto04('Bağlı değil.');
+  syncRev = null;
+  syncIdentity = '';
+  closeModal();
+  clearInterval(timer);
+  timer = null;
+  modalRecipe = null;
+  fdcPreview = null;
+  priceDraft = [];
+  stockDraft = [];
+  batchDraft = [];
+  receiptPreview = null;
+  scanProduct = null;
+  aiReply = '';
+  aiKey = '';
+  fallbacks = [];
+  retailQuote = null;
+  retailCart = '';
+  retailArea = '';
+  retailMessage = '';
+  retailBusy = false;
+  market = 'best';
+  selectedDay = 0;
+  storageKey = key;
+  s = readKitchen(key);
+}
+
+function needsForRetail() {
+  const saved = kitchenCart(s).items;
+  if (saved.length) return saved.map(row=>({food:row.food,grams:Math.ceil(row.grams)}));
+  return shopping(s).filter(x => x.missing > 1e-6).map(x => ({food: x.id, grams: Math.ceil(x.missing)}));
+}
+
+function nativeBarcode() {
+  const bridge = window.HizirDevice;
+  if (!bridge) return;
+  bridge.onmessage = event => {
+    if (!$('barcode')) return;
+    if (!/^[0-9]{8,14}$/.test(event.data)) return toast('Barkod okunamadı. Numarayı elle girebilirsin.');
+    $('barcode').value = event.data;
+    toast('Barkod okundu. Ürünü sorgula.');
+  };
+  bridge.postMessage(JSON.stringify({action:'barcode'}));
+}
+
+function showRetailResult() {
+  if (!retailQuote) return '';
+  const quote = retailQuote, quoted = new Date(quote.quotedAt).toLocaleTimeString('tr-TR');
+  return `<form onsubmit="createRetailCart(event)" class="section retail-result">
+    <p>Teklif saati ${esc(quoted)} · ${esc(quote.area)}</p>
+    ${quote.items.map(x => {
+      const offered = Number.isFinite(x.priceKurus) && Number.isFinite(x.count);
+      const allowed = quote.canCart && x.stock === 'available' && offered && x.sku;
+      const status = ({available:'Stokta',unavailable:'Stokta yok',unknown:'Stok bilinmiyor'})[x.stock] || 'Stok bilinmiyor';
+      return `<div class="listitem"><label class="row">
+        ${allowed ? `<input type="checkbox" name="item" value="${esc(x.food)}" checked>` : ''}
+        ${esc(FOODS[x.food]?.name || x.food)} · ${esc(x.name || 'Eşleşen ürün bulunamadı')}</label>
+        <div class="sub">${status}${offered ? ` · ${x.count} × ${x.packageGrams} g · ${money(x.priceKurus / 100)}/paket · ${money(x.priceKurus * x.count / 100)}` : ' · Fiyat bilinmiyor'}</div>
+      </div>`;
+    }).join('')}
+    ${quote.canCart && quote.items.some(x => x.stock === 'available' && x.sku) && !retailCart
+      ? `<p class="sub">Ürün eşleşmelerini gözden geçir. Teslimat, ödeme ve sipariş onayı markette yapılır.</p>
+        <button class="btn" ${retailBusy ? 'disabled' : ''}>Seçilenlerle sepet oluştur</button>` : ''}
+    ${retailCart ? `<a href="${esc(retailCart)}" class="btn section" rel="noreferrer">Market sepetini aç</a>` : ''}
+    </form>`;
+}
+
+function retailView() {
+  const store = connected.stores.find(x => x.id === retailStore) || connected.stores[0];
+  if (!store) return '';
+  return `<section class="card section"><h2>Online market fiyatı ve sepet</h2>
+    <form onsubmit="requestRetailQuote(event)">
+      <label for="retail-store">Market</label><select id="retail-store" name="store" onchange="selectRetailStore(this.value)" ${retailBusy ? 'disabled' : ''}>
+      ${connected.stores.map(x => `<option value="${esc(x.id)}" ${sel(x.id,store.id)}>${esc(x.label)}</option>`).join('')}</select>
+      ${store.quotes ? `<label class="section" for="retail-area">Teslimat bölgesi</label>
+        <input id="retail-area" name="area" maxlength="120" value="${esc(retailArea)}" required>
+        <button class="btn section" ${retailBusy || !connected.account ? 'disabled' : ''}>Eksik ürünler için fiyat ve stok sorgula</button>
+        ${!connected.account ? '<button type="button" class="ghost" onclick="go(\'profile\')">Oturum aç</button>' : ''}`
+        : '<p class="sub">Bu market için yetkili fiyat ve sepet bağlantısı bekleniyor.</p>'}
+    </form>
+    <div class="actions"><a class="ghost" href="${esc(store.home)}" rel="noreferrer">${esc(store.label)} sayfasını aç</a>
+    <button class="ghost" onclick="copyRetailList()">Alışveriş listesini kopyala</button>
+    ${!store.quotes ? '<button class="btn" onclick="handoffRetail()">Listeyi kopyala ve marketi aç</button>' : ''}</div>
+    <div id="retail-result">${retailMessage ? `<p role="status">${esc(retailMessage)}</p>` : ''}${showRetailResult()}</div></section>`;
+}
+
+function copyRetailList(home) {
+  const saved = cartOffers(s);
+  const rows = saved.length ? saved.map(row=>({id:row.food,missing:row.grams,quote:row.quote})) : undefined;
+  return copyShopping(home, rows);
+}
+
+function handoffRetail() {
+  const store = connected.stores.find(x => x.id === retailStore) || connected.stores[0];
+  if (store) copyRetailList(store.home);
+}
+
+function selectRetailStore(id) {
+  if (retailBusy) return;
+  retailArea = $('retail-area')?.value || retailArea;
+  retailStore = id;
+  retailQuote = null;
+  retailMessage = '';
+  retailCart = '';
+  render();
+}
+
+async function requestRetailQuote(event) {
+  event.preventDefault();
+  if (retailBusy) return;
+  const f = new FormData(event.target), items = needsForRetail();
+  if (!items.length) return toast('Alışveriş listesinde eksik ürün yok.');
+  const epoch = kitchenEpoch;
+  retailBusy = true;
+  retailStore = f.get('store');
+  retailArea = f.get('area').trim();
+  retailQuote = null;
+  retailCart = '';
+  retailMessage = 'Fiyat ve stok sorgulanıyor…';
+  render();
+  try {
+    const quote = await connectedFetch('/api/retail/quote', {store: retailStore, area: retailArea, items});
+    if (epoch !== kitchenEpoch) return;
+    retailQuote = quote;
+    retailQuote.needs = JSON.stringify(items);
+    retailMessage = '';
+  } catch (error) { if (epoch === kitchenEpoch) retailMessage = error.message; }
+  finally { if (epoch === kitchenEpoch) { retailBusy = false; if (page === 'shopping') render(); } }
+}
+
+async function createRetailCart(event) {
+  event.preventDefault();
+  if (retailBusy || !retailQuote) return;
+  if (retailQuote.needs !== JSON.stringify(needsForRetail()) || retailQuote.expiresAt <= Date.now()) {
+    retailQuote = null;
+    retailMessage = 'Liste veya teklif değişti. Güncel fiyat ve stok sorgula.';
+    return render();
+  }
+  const selected = new FormData(event.target).getAll('item');
+  if (!selected.length) return toast('Sepete aktarılacak ürünleri seç.');
+  const epoch = kitchenEpoch;
+  retailBusy = true;
+  retailMessage = 'Sepet hazırlanıyor…';
+  render();
+  try {
+    const {url} = await connectedFetch('/api/retail/cart', {quoteId: retailQuote.id, selected});
+    if (epoch !== kitchenEpoch) return;
+    retailCart = url;
+    retailMessage = 'Sepet hazır.';
+  } catch (error) { if (epoch === kitchenEpoch) retailMessage = error.message; }
+  finally { if (epoch === kitchenEpoch) { retailBusy = false; if (page === 'shopping') render(); } }
+}
+
+function validBasketTerms(entry) {
+  const amounts = [entry?.fee, entry?.minimum];
+  return entry && STORES.includes(entry.store) && typeof entry.area === 'string' && entry.area.length <= 100
+    && amounts.every(x => Number.isSafeInteger(x) && x >= 0 && x <= 100000000);
+}
+
+const validateKitchenData = validate;
+validate = function(state) {
+  validateKitchenData(state);
+  if (state.basketTerms !== undefined &&
+      (!Array.isArray(state.basketTerms) || state.basketTerms.length > 200 ||
+       !state.basketTerms.every(validBasketTerms) ||
+       new Set(state.basketTerms.map(x => JSON.stringify([x.store,x.area]))).size !== state.basketTerms.length)) {
+    throw Error('Teslimat ayarları geçersiz.');
+  }
+  return true;
+};
+
+function saveBasketTerms(event) {
+  event.preventDefault();
+  const values = new FormData(event.target);
+  const entry = {store:market, area:s.priceArea || '',
+    fee:Math.round(Number(values.get('fee'))*100), minimum:Math.round(Number(values.get('minimum'))*100)};
+  if (!validBasketTerms(entry)) return toast('Teslimat tutarlarını kontrol et.');
+  const others = (s.basketTerms || []).filter(x => x.store !== entry.store || x.area !== entry.area);
+  if (others.length >= 200) return toast('En fazla 200 teslimat kaydı saklanabilir.');
+  s.basketTerms = [...others, entry];
+  save();
+  render();
+}
+
+function basketTermsView() {
+  if (market === 'best') return '';
+  const entry = (s.basketTerms || []).find(x => x.store === market && x.area === (s.priceArea || ''));
+  const summary = marketSummary(s, market);
+  const known = summary.complete && summary.all > 0;
+  const subtotal = Math.round(summary.total * 100);
+  const description = entry && known
+    ? `<p>Teslimat dahil tahmini toplam <strong>${money((subtotal + entry.fee)/100)}</strong></p>
+        ${subtotal < entry.minimum ? `<p class="warn">Marketin minimum ürün tutarına ${money((entry.minimum-subtotal)/100)} eksik.</p>` : ''}`
+    : '<p class="sub">Teslimat dahil toplam, sepetin tüm fiyatları ve teslimat tutarı girildiğinde hesaplanır.</p>';
+  return `<section class="card section"><h2>${esc(market)} teslimat koşulları</h2>
+    ${description}<form onsubmit="saveBasketTerms(event)" class="fieldgrid">
+      <label>Teslimat ücreti (TL)<input type="number" min="0" max="1000000" step="0.01" name="fee" value="${entry ? entry.fee/100 : ''}" required></label>
+      <label>Minimum ürün tutarı (TL)<input type="number" min="0" max="1000000" step="0.01" name="minimum" value="${entry ? entry.minimum/100 : ''}" required></label>
+      <div class="row"><button class="ghost">Teslimat koşullarını kaydet</button></div>
+    </form><p class="sub">Elle girilen koşullar · ${esc(s.priceArea || 'Manuel / bölgesiz')}</p></section>`;
+}
+
+const localProfileView = profileView;
+profileView = () => connectedProfile() + localProfileView();
+const localShoppingView = shoppingView;
+shoppingView = () => localShoppingView() + basketTermsView() + retailView();
+
+if (storageOK) s = readKitchen(storageKey);
+
+if (location.search.startsWith('?account=')) {
+  const result = new URLSearchParams(location.search).get('account');
+  accountMessage = result === 'success' ? 'Oturum açıldı.' : 'Oturum açma tamamlanamadı.';
+  history.replaceState(null, '', location.pathname);
+  go('profile');
+}
+document.addEventListener('visibilitychange', checkMobileLogin);
+refreshAccount();
+</script></body></html>

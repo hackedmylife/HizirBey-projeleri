@@ -3,7 +3,7 @@
 const isAndroidApp = location.origin === 'https://appassets.androidplatform.net';
 const providerNames = {google: 'Gmail', microsoft: 'Outlook'};
 // Public HTTPS origin for the Android build. Provider secrets belong on the server.
-const embeddedAndroidAccountOrigin = '';
+const embeddedAndroidAccountOrigin = 'https://hizir-bey-akilli-mutfak.onrender.com';
 const defaultRetailers = [
   {id: 'getir', label: 'Getir', home: 'https://getir.com/'},
   {id: 'yemeksepeti', label: 'Yemeksepeti', home: 'https://www.yemeksepeti.com/market'},
@@ -44,7 +44,7 @@ async function connectedFetch(path, data) {
   if (!base) throw Error('Bu sürümde hesap girişi henüz etkin değil.');
   const headers = mobileToken ? {Authorization: 'Bearer ' + mobileToken} : {};
   const options = {headers, credentials: isAndroidApp ? 'omit' : 'same-origin',
-    signal: AbortSignal.timeout(18000), cache: 'no-store'};
+    signal: AbortSignal.timeout(connectionReady ? 18000 : 75000), cache: 'no-store'};
   if (data !== undefined) {
     Object.assign(options, {method: 'POST', body: JSON.stringify(data)});
     headers['Content-Type'] = 'application/json';
@@ -83,7 +83,9 @@ function beginAccountLogin(provider) {
   if (!Object.hasOwn(providerNames, provider)) return;
   const origin = connectedOrigin();
   if (!origin || connectionReady && !connected.providers.includes(provider)) {
-    accountMessage = providerNames[provider] + ' girişi bu sürümde henüz etkin değil. Misafir olarak devam edebilirsin.';
+    accountMessage = origin
+      ? providerNames[provider] + ' girişi sunucuda henüz etkinleştirilmedi. Misafir olarak devam edebilirsin.'
+      : 'Bu sürümde hesap girişi için bir sunucu adresi bulunamadı. Misafir olarak devam edebilirsin.';
     return render();
   }
   if (isAndroidApp) return prepareMobileLogin(provider);
