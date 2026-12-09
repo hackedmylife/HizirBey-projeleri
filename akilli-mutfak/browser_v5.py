@@ -2,6 +2,7 @@ from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from threading import Thread
+from urllib.parse import urlsplit
 import os
 
 from playwright.sync_api import sync_playwright
@@ -17,9 +18,11 @@ class Fixture(SimpleHTTPRequestHandler):
         pass
 
     def do_GET(self):
-        if self.path == "/":
+        path = urlsplit(self.path).path
+        if path == "/":
             self.path = "/index.html"
-        if self.path[1:] not in ALLOWED:
+            path = self.path
+        if path[1:] not in ALLOWED:
             return self.send_error(404)
         super().do_GET()
 
@@ -36,11 +39,21 @@ def main():
                 origin = f"http://127.0.0.1:{site.server_port}"
                 home = origin + "/index.html"
                 calls = []
+                sign_in_routes = []
                 active_account = {"name":"Deneme Hesabı","provider":"google","storageId":"A"*43}
                 offline = False
 
                 def mock(route):
+                    nonlocal active_account
                     request = route.request
+                    if request.url in [origin + "/auth/start/google", origin + "/auth/start/microsoft"]:
+                        provider = request.url.rsplit("/", 1)[-1]
+                        sign_in_routes.append(provider)
+                        active_account = {
+                            "name": "Test " + provider, "provider": provider,
+                            "storageId": ("G" if provider == "google" else "M") * 43,
+                        }
+                        return route.fulfill(status=303, headers={"Location": origin + "/index.html?account=success"})
                     if request.url == origin + "/api/session":
                         if offline:
                             return route.abort()
@@ -143,6 +156,16 @@ def main():
                 page.evaluate("refreshAccount()")
                 assert page.evaluate("s.profile.name==='Misafir mutfağı'")
                 print("PASS iki hesap ve misafir mutfağının verisi ayrı korunuyor")
+
+                page.evaluate("go('profile')")
+                assert page.locator("#account-server").count() == 0
+                for provider, label in [("google", "Gmail ile giriş yap"), ("microsoft", "Outlook ile giriş yap")]:
+                    page.get_by_role("button", name=label, exact=True).click()
+                    page.get_by_text("Test " + provider, exact=True).wait_for()
+                    assert sign_in_routes[-1] == provider
+                    active_account = None
+                    page.evaluate("refreshAccount()")
+                print("PASS sunucu adresi alanı olmadan iki doğrudan giriş düğmesi ve örnek yönlendirme")
 
                 page.evaluate("""() => {
                     s.prices = shopping(s).filter(row => row.missing > 0).map(row => ({

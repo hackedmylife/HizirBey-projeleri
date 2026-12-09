@@ -60,6 +60,6 @@ try {
   $apk = 'android\app\build\outputs\apk\debug\app-debug.apk'
   if (!(Test-Path $apk)) { throw 'APK missing after build.' }
   Run (Join-Path $sdk 'build-tools\35.0.0\apksigner.bat') @('verify','--verbose',$apk)
-  Copy-Item $apk 'Hizir-Bey-Akilli-Mutfak-v0.5.3-debug.apk' -Force
-  Write-Host 'APK built and signature verified: Hizir-Bey-Akilli-Mutfak-v0.5.3-debug.apk'
+  Copy-Item $apk 'Hizir-Bey-Akilli-Mutfak-v0.5.4-debug.apk' -Force
+  Write-Host 'APK built and signature verified: Hizir-Bey-Akilli-Mutfak-v0.5.4-debug.apk'
 } catch { Write-Host $_ -ForegroundColor Red; exit 1 }

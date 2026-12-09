@@ -7,7 +7,7 @@ if not defined ANDROID_HOME if not defined ANDROID_SDK_ROOT if not exist "androi
 call gradle -p android assembleDebug
 if errorlevel 1 (echo APK derlemesi basarisiz. Yukaridaki hatayi kontrol edin. & pause & exit /b 1)
 if not exist "android\app\build\outputs\apk\debug\app-debug.apk" (echo APK bulunamadi. & pause & exit /b 1)
-copy /Y "android\app\build\outputs\apk\debug\app-debug.apk" "Hizir-Bey-Akilli-Mutfak-v0.5.3-debug.apk" >nul
+copy /Y "android\app\build\outputs\apk\debug\app-debug.apk" "Hizir-Bey-Akilli-Mutfak-v0.5.4-debug.apk" >nul
 if errorlevel 1 (echo APK kopyalanamadi. & pause & exit /b 1)
-echo APK hazir: Hizir-Bey-Akilli-Mutfak-v0.5.3-debug.apk
+echo APK hazir: Hizir-Bey-Akilli-Mutfak-v0.5.4-debug.apk
 pause

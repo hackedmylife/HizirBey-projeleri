@@ -44,6 +44,7 @@ public final class HizirSmoke extends Instrumentation {
             waitFor("typeof chooseTheme === 'function' && typeof go === 'function'");
             notes.append("PASS Device WebView started with the packaged application\n");
             verifyTheme();
+            verifyAccountButtons();
             verifyKitchenCart();
             verifyBarcodeDecoder();
             verifyCameraLaunch();
@@ -110,6 +111,14 @@ public final class HizirSmoke extends Instrumentation {
                 + "return out.stock[0].grams===70.5 && out.kitchenCart.items[0].grams===100;"
                 + "})()");
         notes.append("PASS Android WebView shows the cart and handles a partial purchase in a fixture\n");
+    }
+
+    private void verifyAccountButtons() throws Exception {
+        evaluate("go('profile')");
+        waitFor("!document.querySelector('#account-server') && [...document.querySelectorAll('button')]"
+                + ".some(b => b.textContent === 'Gmail ile giriş yap') && [...document.querySelectorAll('button')]"
+                + ".some(b => b.textContent === 'Outlook ile giriş yap')");
+        notes.append("PASS Android shows direct Gmail and Outlook buttons without a server address field\n");
     }
 
     private void verifyBarcodeDecoder() throws Exception {

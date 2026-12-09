@@ -1,22 +1,36 @@
 'use strict';
 
 const isAndroidApp = location.origin === 'https://appassets.androidplatform.net';
-const providerNames = {google: 'Google', microsoft: 'Microsoft / Outlook'};
+const providerNames = {google: 'Gmail', microsoft: 'Outlook'};
+// Public HTTPS origin for the Android build. Provider secrets belong on the server.
+const embeddedAndroidAccountOrigin = '';
 const defaultRetailers = [
   {id: 'getir', label: 'Getir', home: 'https://getir.com/'},
   {id: 'yemeksepeti', label: 'Yemeksepeti', home: 'https://www.yemeksepeti.com/market'},
   {id: 'migros', label: 'Migros Hemen', home: 'https://www.migros.com.tr/hemen'},
   {id: 'file', label: 'FİLE', home: 'https://www.file.com.tr/'},
 ];
-let androidServer = '', mobileToken = '', mobileLogin = null, accountMessage = '';
+function accountOrigin(value) {
+  try {
+    const url = new URL(value);
+    if (url.protocol === 'https:' && url.href === url.origin + '/' && !url.username && !url.password) return url.origin;
+  } catch {}
+  return '';
+}
+
+let androidServer = accountOrigin(embeddedAndroidAccountOrigin), mobileToken = '', mobileLogin = null, accountMessage = '';
 let mobileGeneration = 0;
 let connected = {providers: [], account: null, stores: defaultRetailers};
 let connectionReady = false, connectGeneration = 0;
 let retailArea = '', retailStore = '', retailQuote = null, retailMessage = '', retailBusy = false, retailCart = '';
 try {
   if (isAndroidApp) {
-    androidServer = localStorage.getItem('hizir-hesap-sunucusu') || '';
-    mobileToken = sessionStorage.getItem('hizir-hesap-oturumu') || '';
+    const previousOrigin = accountOrigin(localStorage.getItem('hizir-hesap-sunucusu'));
+    androidServer ||= previousOrigin;
+    const tokenOrigin = sessionStorage.getItem('hizir-hesap-oturum-kokeni') || previousOrigin;
+    if (androidServer && tokenOrigin === androidServer) {
+      mobileToken = sessionStorage.getItem('hizir-hesap-oturumu') || '';
+    }
   }
 } catch {}
 
@@ -27,7 +41,7 @@ function connectedOrigin() {
 
 async function connectedFetch(path, data) {
   const base = connectedOrigin();
-  if (!base) throw Error('Önce hesap sunucusunu ayarla.');
+  if (!base) throw Error('Bu sürümde hesap girişi henüz etkin değil.');
   const headers = mobileToken ? {Authorization: 'Bearer ' + mobileToken} : {};
   const options = {headers, credentials: isAndroidApp ? 'omit' : 'same-origin',
     signal: AbortSignal.timeout(18000), cache: 'no-store'};
@@ -65,27 +79,15 @@ function clearMobileLogin() {
   mobileLogin = null;
 }
 
-async function setAndroidServer(event) {
-  event.preventDefault();
-  try {
-    const url = new URL(new FormData(event.target).get('address'));
-    if (url.protocol !== 'https:' || url.href !== url.origin + '/' || url.username || url.password) throw Error();
-    clearMobileLogin();
-    switchKitchen(null);
-    mobileToken = '';
-    androidServer = url.origin;
-    try {
-      localStorage.setItem('hizir-hesap-sunucusu', androidServer);
-      sessionStorage.removeItem('hizir-hesap-oturumu');
-    } catch {}
-    connectionReady = false;
-    connected = {providers: [], account: null, stores: defaultRetailers};
-    retailQuote = null;
-    retailCart = '';
-    accountMessage = '';
-    await refreshAccount();
-    if (!connectionReady) toast('Hesap sunucusuna bağlanılamadı.');
-  } catch { toast('Geçerli bir HTTPS sunucu adresi gir.'); }
+function beginAccountLogin(provider) {
+  if (!Object.hasOwn(providerNames, provider)) return;
+  const origin = connectedOrigin();
+  if (!origin || connectionReady && !connected.providers.includes(provider)) {
+    accountMessage = providerNames[provider] + ' girişi bu sürümde henüz etkin değil. Misafir olarak devam edebilirsin.';
+    return render();
+  }
+  if (isAndroidApp) return prepareMobileLogin(provider);
+  location.assign(origin + '/auth/start/' + provider);
 }
 
 async function prepareMobileLogin(provider) {
@@ -102,6 +104,9 @@ async function prepareMobileLogin(provider) {
     mobileLogin = {...ticket, start: url.href, expires: Date.now() + 600000};
     mobileLogin.timer = setInterval(checkMobileLogin, 4000);
     accountMessage = 'Tarayıcıdaki girişi bitirip uygulamaya dön.';
+    if (page === 'profile') render();
+    location.assign(mobileLogin.start);
+    return;
   } catch (error) { if (generation === mobileGeneration) accountMessage = error.message; }
   if (page === 'profile') render();
 }
@@ -116,7 +121,10 @@ async function checkMobileLogin() {
     if (ticket !== mobileLogin) return;
     if (reply.status === 'ready') {
       mobileToken = reply.token;
-      try { sessionStorage.setItem('hizir-hesap-oturumu', mobileToken); } catch {}
+      try {
+        sessionStorage.setItem('hizir-hesap-oturumu', mobileToken);
+        sessionStorage.setItem('hizir-hesap-oturum-kokeni', androidServer);
+      } catch {}
       clearMobileLogin();
       accountMessage = 'Oturum açıldı.';
       await refreshAccount();
@@ -132,7 +140,10 @@ async function logoutAccount() {
   try {
     await connectedFetch('/api/session/logout', {});
     mobileToken = '';
-    try { sessionStorage.removeItem('hizir-hesap-oturumu'); } catch {}
+    try {
+      sessionStorage.removeItem('hizir-hesap-oturumu');
+      sessionStorage.removeItem('hizir-hesap-oturum-kokeni');
+    } catch {}
     accountMessage = 'Oturum kapatıldı.';
     connected.account = null;
     switchKitchen(null);
@@ -146,25 +157,20 @@ async function logoutAccount() {
 function connectedProfile() {
   const themeOptions = Object.entries(themeModes).map(([id,name]) =>
     `<option value="${id}" ${sel(id,themeChoice)}>${name}</option>`).join('');
-  const actions = connected.providers.filter(p => Object.hasOwn(providerNames,p)).map(p => isAndroidApp
-    ? `<button class="ghost" onclick="prepareMobileLogin('${p}')">${providerNames[p]} ile giriş</button>`
-    : `<a class="ghost" href="/auth/start/${p}">${providerNames[p]} ile giriş</a>`).join('');
-  const server = isAndroidApp ? `<form onsubmit="setAndroidServer(event)" class="section">
-    <label for="account-server">Hesap sunucusunun HTTPS adresi</label>
-    <input id="account-server" name="address" type="url" value="${esc(androidServer)}" required>
-    <button class="ghost section">Bağlan</button></form>` : '';
+  const actions = Object.entries(providerNames).map(([id,name]) =>
+    `<button type="button" class="ghost" onclick="beginAccountLogin('${id}')">${name} ile giriş yap</button>`).join('');
   const account = connected.account;
   return `<section class="card section"><h2>Görünüm</h2>
     <label for="theme-choice">Renk modu</label>
     <select id="theme-choice" onchange="chooseTheme(this.value)">${themeOptions}</select></section>
-    <section class="card section"><h2>Hesap</h2>${server}
+    <section class="card section"><h2>Hesap</h2>
     ${account ? `<p>${esc(account.name || account.email || providerNames[account.provider])}
       ${account.name && account.email ? ' · ' + esc(account.email) : ''}</p>
       <p class="sub">Bu hesaba ait mutfak verileri cihazda ayrı saklanır. Misafir mutfağını taşımak için JSON yedek indirip bu oturumda geri yükleyebilirsin.</p>
       <button class="ghost" onclick="logoutAccount()">Oturumu kapat</button>`
-    : `<p>Google veya Outlook hesabınla Hızır Bey’e giriş yap. Tariflerin, stokların ve planların cihazında saklanır.</p>
-      <div class="actions">${actions || `<p class="sub">${connectionReady ? 'Hesap sağlayıcıları sunucuda yapılandırılmayı bekliyor.' : 'Hesap girişi için Hızır Bey web sunucusu gerekli.'}</p>`}</div>`}
-    ${mobileLogin ? `<a class="btn section" rel="noreferrer" href="${esc(mobileLogin.start)}">Tarayıcıda giriş yap</a>` : ''}
+    : `<p>Giriş, Google veya Microsoft’un kendi sayfasında yapılır. Tariflerin, stokların ve planların cihazında saklanır.</p>
+      <div class="actions">${actions}</div>`}
+    ${mobileLogin ? `<a class="btn section" rel="noreferrer" href="${esc(mobileLogin.start)}">Tarayıcıda devam et</a>` : ''}
     ${accountMessage ? `<p role="status">${esc(accountMessage)}</p>` : ''}</section>`;
 }
 

@@ -2,7 +2,7 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 import json
 import os
-html=Path('Hizir-Bey-Akilli-Mutfak-v0.5.3.html').read_text(encoding='utf-8')
+html=Path('Hizir-Bey-Akilli-Mutfak-v0.5.4.html').read_text(encoding='utf-8')
 with sync_playwright() as p:
  b=p.chromium.launch(executable_path=os.getenv('HIZIR_CHROMIUM') or ('/usr/bin/chromium' if Path('/usr/bin/chromium').is_file() else None),headless=True,args=['--no-sandbox']);c=b.new_context(viewport={'width':393,'height':852},locale='tr-TR');page=c.new_page();errors=[];page.on('pageerror',lambda e:errors.append(str(e)));page.on('dialog',lambda d:d.accept());page.set_content(html.replace("<head>","<head><script>let testStorage={};Object.defineProperty(window,'localStorage',{value:{getItem:k=>testStorage[k]??null,setItem:(k,v)=>testStorage[k]=v}})</script>"));page.wait_for_selector('#nav button');
  page.evaluate("s.plan=generate(s).plan;go('plan');save();void 0");a=page.evaluate('s.plan[0].meals[0].id');z=page.evaluate('s.plan[1].meals[0].id');page.get_by_role('button',name='Taşı',exact=True).first.click();page.locator('#modal select').select_option('1');page.get_by_role('button',name='Taşı / değiştir').click();assert page.evaluate('s.plan[0].meals[0].id')==z;assert page.evaluate('s.plan[1].meals[0].id')==a;print('PASS move meal UI')
